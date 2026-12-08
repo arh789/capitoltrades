@@ -670,3 +670,17 @@ Three examples from the [historical comparison](</D:/Sync/Python Projects/web sc
 The recurring pattern in the dialogue is **“What did this way of counting make invisible?”** Starting with issuers can hide a change in one filer’s behaviour. Starting with purchases can hide a selling-led change. Starting with predefined policy groups can verify a group you already suspected, but cannot establish that it was the only or strongest exception. The [profile-change report](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md:411>) addresses the first problem; the others remain checks on how findings are selected and described.
 
 **The dotted links are the unanswered part.** The file demonstrates changes in reported relationships—not holdings, motives, coordination or government priorities. Its [proposed test](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md:5>) is to reconstruct two equal-sized watchlists as of the same date: one using policy records and news alone, the other adding disclosures **only once public**. Did the second list identify an issue earlier, what did it displace, and how often was it wrong? That is the difference between finding an interesting trading pattern and showing it was useful.
+
+## 2026-12-08 — Project Git repository
+
+**User**
+
+inspect github. locate the new repo for this project. it will be the location for this project's git. implement git.
+
+**Codex**
+
+Git is set up in the [local Capitol Trades folder](</D:/Sync/Python Projects/web scraping/capitoltrades>) and connected to your private repository, [arh789/capitoltrades](https://github.com/arh789/capitoltrades). I verified that local `main` and GitHub `main` match and the working tree is clean.
+
+The [initial commit, `27af563`](https://github.com/arh789/capitoltrades/commit/27af563bc12cbd3243fa6d25fec9901bb0a9acae), contains the collector, analysis scripts, tests, Selenium notebook, dashboard template, README and metaanalysis. This setup exchange is also recorded in the project notes.
+
+**The historical disclosure data is not backed up by Git.** The SQLite databases, generated dashboard, reports and run manifests remain on disk. To reproduce this exact historical dataset from a fresh clone, keep a separate backup of `capitoltrades.sqlite`; a new scrape may return different records.
