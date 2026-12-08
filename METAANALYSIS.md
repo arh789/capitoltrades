@@ -5013,3 +5013,134 @@ Nevertheless, the structure has considerable explanatory and generative potentia
 **The larger object of investigation is potentially the changing role of the state in financing, enabling and underwriting a capital-intensive transformation of the economy.**
 
 That is where I would now centre the investigation.
+
+
+## 2026-12-08 — Sectoral distribution of disclosed buying and selling
+
+**User**
+
+in what economic sectors is buying and selling mostly taking place
+
+**ChatGPT**
+
+**By transaction frequency, buying and selling are concentrated in information technology, healthcare, industrials and consumer discretionary businesses. By disclosed financial magnitude, government securities and public financing dominate purchases.**
+
+I classified the 2,520 buy/sell disclosures published during September–November 2026 into economic sectors, separating government securities and investment funds from conventional corporate sectors.
+
+## 1. Buying and selling by economic sector
+
+Number of disclosed transactions — September–November 2026
+
+<!-- Original paired bar chart represented as a Markdown table. -->
+
+| Sector | Purchases | Sales |
+|---|---:|---:|
+| Information technology | 203 | 242 |
+| Healthcare | 127 | 216 |
+| Industrials | 115 | 167 |
+| Consumer discretionary | 111 | 162 |
+| Financials | 114 | 104 |
+| Public / municipal financing | 152 | 60 |
+| Consumer staples | 56 | 80 |
+| Communication services | 45 | 82 |
+| Funds and pooled investments | 50 | 47 |
+| Materials | 41 | 42 |
+| Real estate | 36 | 39 |
+| Energy | 10 | 28 |
+| Utilities | 17 | 16 |
+| US Treasury securities | 18 | 12 |
+
+128 disclosures involving unclassified or private entities are excluded from the chart.
+
+The most pronounced asymmetry is between public financing and the corporate economy. Public financing exhibits substantially more purchases than sales, whilst most major corporate sectors exhibit more sales than purchases.
+
+## 2. Buying and selling by financial magnitude
+
+Transaction frequency alone conceals where the larger financial commitments are occurring.
+
+The following values are sums of the lower bounds of reported transaction value ranges, in US dollars.
+
+| Sector or instrument | Purchases | Sales |
+|---|---:|---:|
+| Public and municipal financing | **$14.80m** | $6.45m |
+| US Treasury securities | **$6.34m** | $6.40m |
+| Funds and pooled investments | $3.73m | $2.68m |
+| Financials | $2.58m | $2.02m |
+| Information technology | $1.44m | $2.56m |
+| Industrials | $353k | $2.97m |
+| Healthcare | $351k | $1.16m |
+| Consumer discretionary | $342k | **$26.52m** |
+| Consumer staples | $280k | $729k |
+| Communication services | $101k | $1.12m |
+| Materials | $97k | $445k |
+| Real estate | $92k | $137k |
+| Energy | $38k | $897k |
+| Utilities | $31k | $100k |
+| Unclassified and private entities | $4.48m | $820k |
+| **Total** | **$35.05m** | **$54.98m** |
+
+**Composition of disclosed purchase magnitude**
+
+<!-- Original pie chart represented as a Markdown table. -->
+
+| Sector | US$ millions, reported lower bounds |
+|---|---:|
+| Public financing | 14.799 |
+| Treasury securities | 6.335 |
+| Funds | 3.728 |
+| Financials | 2.58 |
+| Technology | 1.441 |
+| Other corporate sectors | 1.685 |
+| Unclassified | 4.481 |
+
+**Public financing and Treasury securities together account for 60.3% of the aggregate purchase lower-bound value.**
+
+However, the exceptionally large consumer discretionary sale figure is misleading. A single disclosure involving Greenbrier Hotel LLC, reported by James Justice II, has a value range of $25–50 million.
+
+Excluding that [individual disclosure](https://www.capitoltrades.com/trades/10000066900) reduces aggregate sale lower-bound value to approximately $30 million and consumer discretionary sales to $1.52 million.
+
+## 3. Where is participation broadest?
+
+| Sector | Distinct buying profiles | Distinct selling profiles |
+|---|---:|---:|
+| Information technology | 23 | 24 |
+| Communication services | 8 | 27 |
+| Financials | 14 | 18 |
+| Healthcare | 11 | 18 |
+| Consumer discretionary | 10 | 17 |
+| Industrials | 11 | 13 |
+| Consumer staples | 10 | 12 |
+| Public financing | 11 | 8 |
+| US Treasury securities | 10 | 4 |
+
+Communication services exhibits particularly broad selling participation relative to buying participation.
+
+Public financing and Treasury securities exhibit the opposite relationship.
+
+## 4. What larger structure does this expose?
+
+```text
+Disclosed financial activity
+│
+├── Corporate economy
+│   ├── Technology          — more sales than purchases
+│   ├── Healthcare          — more sales than purchases
+│   ├── Industrials         — more sales than purchases
+│   ├── Consumer businesses — more sales than purchases
+│   ├── Communications      — more sales than purchases
+│   └── Energy              — more sales than purchases
+│
+└── Government-related financing
+    ├── Municipal securities — more purchases than sales
+    └── Treasury securities  — broader buying participation
+```
+
+This introduces a potentially more consequential hypothesis than the earlier productive-capacity interpretation:
+
+**Is disclosed financial activity becoming increasingly oriented towards government-backed or publicly issued debt, relative to exposure to the corporate economy?**
+
+That could represent infrastructure financing, defensive capital allocation, income seeking, or some combination of these.
+
+The distinction between these explanations should become a major object of investigation.
+
+**Methodological limitation:** the database does not contain authoritative sector classifications. I manually classified issuers using their names, tickers and known business activities, covering 94.9% of the latest disclosures. The classifications are provisional. This analysis establishes the latest distribution of disclosed activity, not yet its historical sectoral trajectory or changes in actual holdings.
