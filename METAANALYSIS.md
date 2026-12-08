@@ -3343,3 +3343,25 @@ Reuse the existing collector and any analytical functionality that satisfies the
 The pseudocode specifies logical operations, not a requirement to create a separate module, database table or permanent output for every function. Community detection, baseline selection and persistence thresholds remain configurable rather than fixed methodological assumptions.
 
 **The engineering deliverable is a composable analytical instrument through which the agent can interrogate structural change, not a predetermined report describing what has changed.**
+
+## 2026-12-08 — Final analysis in ChatGPT under human supervision
+
+**User**
+
+final analysis will be carried out using chatgpt under human supervision. how does this change things?
+
+**Codex**
+
+It clarifies **who uses the pipeline and what counts as finished**. The journal already assigns interpretation to a research agent and judgement to a human. You’ve identified that agent as ChatGPT. The main design implication is that **ChatGPT must be able to ask a follow-up question of the evidence during the analysis**. Producing tables that support only the first answer would leave that job unfinished. [Journal’s engineering boundary](https://github.com/arh789/capitoltrades/blob/1d4565d936915a97bc4aa84e8df11d189835f15e/METAANALYSIS.md#L2753)
+
+| Responsibility | What it means in practice |
+|---|---|
+| **The pipeline calculates.** | It supplies reproducible counts, exact membership, comparisons across periods, and links to the underlying disclosures. Each result identifies its unit, date basis and cutoff so ChatGPT can explain what was measured. |
+| **ChatGPT investigates and interprets.** | It chooses comparisons, notices unexpected patterns, proposes competing explanations and uses the pipeline to test them. It can tell you which observations support an interpretation and which weaken it. |
+| **You supervise the research.** | You set the question, challenge assumptions and decide which explanations warrant pursuit. ChatGPT should take enough initiative that you can challenge its reasoning without having to invent every comparison yourself. |
+
+**The practical change is the handoff.** The GitHub repository contains the code and journal, while the disclosure database is local. The intended ChatGPT session needs a usable path to both the verified data and the analytical operations. A copy of the dashboard or Markdown report alone would constrain the analysis to examples selected in advance. [Local project README](</D:/Sync/Python Projects/web scraping/capitoltrades/README.md:1>)
+
+I’d make the first acceptance test a **supervised research exchange**. Start with *“Where did shared buying increase while the number of buyers stayed flat?”* Let ChatGPT find a candidate and explain why it matters. Then challenge it: *“Does that still hold using trade dates, and who is left if you remove the most active filer?”* Success means ChatGPT can recalculate from the same snapshot, show the people and disclosure IDs, and revise its interpretation if the pattern disappears.
+
+That test puts the engineering effort in the right place: making evidence easy to interrogate and conclusions easy for you to challenge.
