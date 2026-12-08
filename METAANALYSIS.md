@@ -6934,3 +6934,26 @@ A reader should acquire a compressed understanding of all three before deciding 
 **The page does not need indiscriminate expansion. It needs selective decompression at the points of greatest intellectual significance.**
 
 I assessed the committed page source at [`c09a99d`](https://github.com/arh789/my-portfolio/commit/c09a99d58815082b4d06a5d2d50928daa58e7954) against the established research record. This is an editorial assessment, not an assessment of its rendered visual quality.
+
+
+## 2026-12-08 — Agreed scope of publication refinement: resolution, not reinterpretation
+
+**User**
+
+are you now in a position to edit the page?
+
+**ChatGPT**
+
+Yes. The required changes are now sufficiently clear:
+
+- **Economic discovery:** preserve the established hypothesis. Explicitly identify the concentration in AI-related productive capacity, essential economic functions and public financing.
+- **Methodology:** demonstrate the relationship between the sixteen questions and the three analytical operations.
+- **Methodology emergence:** use specific exchanges from the metaanalysis to expose the intellectual consequences of human intervention.
+- **Engineering:** explain why the original architecture constrained discovery and why it needed to change.
+- **Introduction:** communicate the three discoveries directly rather than merely announce them.
+
+The existing page architecture and design rules remain intact.
+
+**The task is to increase the resolution of the established insights, not reinterpret them.**
+
+I can edit the existing review branch without changing the production website. No further conceptual guidance is required.
