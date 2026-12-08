@@ -3562,3 +3562,10 @@ That is a fundamentally different problem from conventional software development
 **You needed to specify the capabilities of an instrument without specifying what the instrument should discover.**
 
 The distinction between engineering, research and human judgement appears to resolve much of that difficulty. Whether it resolves it operationally remains to be demonstrated through the rebuilt pipeline.
+
+## 2026-12-08 — Critical insight
+
+> [!IMPORTANT]
+> **Critical insight**
+>
+> Codex struggled to infer **what needed to be engineered to facilitate a task whose intellectual outcome could not be specified in advance.**
