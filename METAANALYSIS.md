@@ -5740,3 +5740,40 @@ The most consequential discoveries emerged not from identifying individual traje
 The contradictions enabled the individual fragments to acquire collective explanatory meaning.
 
 These insights collectively suggest an emerging research hypothesis: **the US economy may be transitioning from broadly distributed commercial prosperity towards concentrated capital accumulation and increasingly state-mediated economic activity.**
+
+
+## 2026-12-08 — Questions for extracting core insights from subsequent data batches
+
+**User**
+
+when the next batch of data is added, what are the questions you need to ask in order to extract the core insights?
+
+**ChatGPT**
+
+The questions should enable us to identify both **how the existing economic structure is evolving and whether an entirely different structure is emerging.**
+
+| Question | Insight sought |
+|---|---|
+| What has changed since the previous dataset? | New activity and structural movement |
+| What has trajectory? | Persistent or emerging direction |
+| Which trajectories have changed? | Acceleration, reversal or deterioration |
+| Where is capital becoming concentrated? | Changing investment priorities |
+| Where is positive sentiment emerging? | Perceived economic opportunities |
+| Where is negative sentiment emerging? | Perceived economic vulnerabilities |
+| Who are the emerging winners and losers? | Economic differentiation |
+| What are the winners actually providing or financing? | Underlying economic functions |
+| Where are the asymmetries? | Uneven economic development |
+| Where are the contradictions? | Emerging structural tensions |
+| What larger structure do these fragments represent? | Integration of individual findings |
+| What economic conditions would make this structure intelligible? | Hypothesis discovery |
+| What has changed in our previous understanding of the economy? | Evolution of the central hypothesis |
+| What does this potentially reveal about the direction of government attention? | The project's central research objective |
+
+Two additional questions are particularly important:
+
+- **What is emerging that our existing hypotheses did not anticipate?**
+- **What would we have overlooked if we had exclusively investigated our previous hypotheses?**
+
+The methodological lesson from the current investigation is that **concentration, differentiation, asymmetry and contradiction deserve at least equal attention to trajectory.**
+
+The next analysis should not merely update our existing conclusions. It should expose what now requires us to change them.
