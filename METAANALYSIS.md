@@ -6957,3 +6957,28 @@ The existing page architecture and design rules remain intact.
 **The task is to increase the resolution of the established insights, not reinterpret them.**
 
 I can edit the existing review branch without changing the production website. No further conceptual guidance is required.
+
+
+## 2026-12-09 — Publication opening: make the methodological discovery explicit
+
+The opening must expose the research objective, methodological discovery and economic discovery in sequence before presenting technical detail. The human specified that the original sixteen questions were exploratory research questions, not predetermined methodological requirements. The three-question compression is a retrospective judgement, not a prospectively validated recovery result; the early-warning research objective likewise remains unvalidated.
+
+Approved opening:
+
+> Can financial disclosures from members of the U.S. Congress help us identify where government attention is moving before that direction is widely recognised?
+>
+> During the investigation, sixteen exploratory research questions were reduced to three:
+>
+> - Where is activity disproportionately concentrated?
+> - Where are trajectories asymmetric?
+> - Where do trajectories appear to contradict one another?
+>
+> **What emerged**
+>
+> The disclosures point to three concentrations: government debt, financing essential economic functions, and AI-related productive capacity and automation.
+>
+> **Aggregate growth may conceal broad structural deterioration.**
+
+Implementation: [my-portfolio commit 7cdb296](https://github.com/arh789/my-portfolio/commit/7cdb2968dfb1f995693d9ffc77e434c00db9dfa3), pushed to main. The hero uses a compact semantic list, with the existing finding panel preserved and its concluding hypothesis emphasised separately. Source attribution follows the principal opening. Existing dataset statistics, chapter navigation, limitations, titles, route, metadata descriptions, tags, project positioning and body chapters were retained. Only the page, its CSS module and the registry's Capitol Trades lastModified (2026-12-09) were changed.
+
+The commit diff was inspected. Local clone/build is blocked by DNS and repository access in this execution environment. The production build runs the discovery generator automatically; tracked discovery outputs have not been regenerated or committed locally, in accordance with the repository rule against manually editing them. Both Vercel deployment checks were pending at the initial post-push inspection. Rendered desktop/mobile, live metadata and discovery acceptance tests remain outstanding until independently verified.
