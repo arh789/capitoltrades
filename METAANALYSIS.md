@@ -694,3 +694,282 @@ commit and push
 **Codex**
 
 Committed and pushed the journal update to [arh789/capitoltrades on `main`](https://github.com/arh789/capitoltrades/commits/main/). No code changes were pending. I verified that local and remote `main` match and the working tree is clean.
+
+
+## 2026-12-08 — GitHub repository inspection
+
+**User**
+
+inpsect github and locate the relevant repo. inspect it. report findings.
+
+**ChatGPT**
+
+## 1. Repository identification
+
+The relevant repository is [arh789/capitoltrades](https://github.com/arh789/capitoltrades).
+
+| Attribute | State |
+|---|---|
+| Repository | `capitoltrades` |
+| Owner | `arh789` |
+| Visibility | Private |
+| Default branch | `main` |
+| Archived | No |
+| Administrative access | Available |
+| Reported repository size | 0 KB |
+
+The reported size suggests that the repository may have been created but not yet populated. This requires verification against the branch, file and commit records.
+
+**Correction following inspection:** the repository is populated. GitHub's reported size of 0 KB is misleading, probably because the repository was created only minutes ago.
+
+There are nine tracked files, two commits and one branch. The repository was created today, 8 December 2026, at 11:33 am Sydney time.
+
+| Commit | Description |
+|---|---|
+| [`27af563`](https://github.com/arh789/capitoltrades/commit/27af563bc12cbd3243fa6d25fec9901bb0a9acae) | Track Capitol Trades collection and disclosure analysis |
+| [`ccd2416`](https://github.com/arh789/capitoltrades/commit/ccd2416186f2efc1cd6a0ffa3cfe49622b25237e) | Record verified Git setup in the project journal |
+
+## 2. Repository contents
+
+| File | Size | Function |
+|---|---:|---|
+| [METAANALYSIS.md](https://github.com/arh789/capitoltrades/blob/main/METAANALYSIS.md) | 83.0 KB | Research dialogue, methodological development, findings and critiques |
+| [README.md](https://github.com/arh789/capitoltrades/blob/main/README.md) | 5.1 KB | Operational documentation |
+| [collect_trades.py](https://github.com/arh789/capitoltrades/blob/main/collect_trades.py) | 8.3 KB | Selenium collection and SQLite persistence |
+| [trajectory.py](https://github.com/arh789/capitoltrades/blob/main/trajectory.py) | 13.9 KB | Issuer and issue-level longitudinal analysis |
+| [profile_changes.py](https://github.com/arh789/capitoltrades/blob/main/profile_changes.py) | 21.2 KB | Individual profile and relational trajectory analysis |
+| [dashboard.template.html](https://github.com/arh789/capitoltrades/blob/main/dashboard.template.html) | 11.9 KB | Interactive offline research dashboard |
+| [test_trajectory.py](https://github.com/arh789/capitoltrades/blob/main/test_trajectory.py) | 3.4 KB | Regression and methodological tests |
+| [nancy_pelosi_selenium.ipynb](https://github.com/arh789/capitoltrades/blob/main/nancy_pelosi_selenium.ipynb) | 8.6 KB | Original collection proof of concept |
+| `.gitignore` | 365 B | Exclusion of local data, generated reports and environment files |
+
+The metaanalysis is the largest individual file and constitutes approximately 58% of the tracked file contents. It is a substantial record of the project's intellectual development rather than merely operational documentation.
+
+## 3. Established research objective
+
+The metaanalysis explicitly establishes the question:
+
+> Can publicly disclosed congressional trades help us identify where government attention is moving before that direction is widely recognised?
+
+The operational success criterion is more demanding than identifying unusual congressional trading activity.
+
+**Does incorporating congressional trade disclosures into a research pipeline identify emerging issues earlier than a pipeline using public policy records and news alone?**
+
+The distinction is important. This is primarily an information-discovery and early-warning research project, not a stock-picking system or a mechanism for establishing misconduct.
+
+## 4. Current pipeline architecture
+
+<!-- Original interactive visual represented in Markdown; labels and data preserved. -->
+
+```mermaid
+flowchart TD
+    A["Capitol Trades public disclosures<br/>Politician, issuer, owner, trade date, publication date, transaction type, size and price"]
+    B["collect_trades.py<br/>Collection, deduplication, revision history and validation"]
+    C["capitoltrades.sqlite<br/>Preserved disclosure dataset — stored locally"]
+    D["Issuer analysis<br/>trajectory.py<br/>Participation, direction, concentration and persistence"]
+    E["Profile analysis<br/>profile_changes.py<br/>Behaviour, novelty, turnover and overlap"]
+    F["Interactive dashboard<br/>Issuer and issue watchlist"]
+    G["Profile-change report<br/>Relational findings and supporting disclosures"]
+    H["Human interpretation<br/>Identify objects with trajectory and formulate research questions"]
+    A --> B --> C
+    C --> D --> F --> H
+    C --> E --> G --> H
+```
+
+The collection infrastructure is designed defensively. It checks pagination, reconciles trade counts, rejects duplicate identifiers, preserves revisions, hashes collected records and prevents failed collections from publishing partial trade updates.
+
+The analytical infrastructure uses relatively simple tools: Python, SQLite, set operations and descriptive statistics. The decision not to introduce a graph engine, machine learning or complex statistical modelling is deliberate and documented.
+
+## 5. Established dataset
+
+The metaanalysis records the following results from the preserved dataset.
+
+| | |
+|---|---:|
+| Eligible disclosures | 36,060 |
+| Reporting profiles | 207 |
+| Comparable month-ends | 30 |
+| | June 2024 – November 2026 |
+| Profile/month observations | 4,613 |
+
+The underlying dataset is not tracked by Git. These figures come from the recorded analysis rather than an independently repeated database query during this inspection.
+
+## 6. Findings already established
+
+### Aggregate trajectory
+
+**Active reporting profiles**
+
+Non-overlapping three-month disclosure windows
+
+| Period | Buying profiles | Selling profiles | Either side |
+|---|---:|---:|---:|
+| Nov 24 | 48 | 49 | 62 |
+| Feb 25 | — | — | — |
+| May 25 | — | — | — |
+| Aug 25 | — | — | — |
+| Nov 25 | 57 | 63 | 79 |
+| Feb 26 | 62 | 63 | 79 |
+| May 26 | 56 | 64 | 83 |
+| Aug 26 | 70 | 70 | 95 |
+| Nov 26 | 48 | 55 | 68 |
+
+Selected windows recorded in the metaanalysis; missing periods are not estimated.
+
+**Breadth of issuer coverage**
+
+| Period | Issuers bought | Issuers sold |
+|---|---:|---:|
+| Nov 25 | 757 | 838 |
+| Feb 26 | 673 | 668 |
+| May 26 | 706 | 592 |
+| Aug 26 | 1037 | 630 |
+| Nov 26 | 535 | 510 |
+
+The apparent expansion in buying during mid-2026 was substantially dependent on one reporting profile.
+
+**Sensitivity to Alan Armstrong's reporting profile**
+
+| Period | All profiles | Excluding Armstrong |
+|---|---:|---:|
+| May 26 | 706 | 706 |
+| Aug 26 | 1037 | 650 |
+| Nov 26 | 535 | 520 |
+
+Removing that profile reverses the direction of the apparent mid-year expansion in issuer coverage.
+
+This is one of the project's most consequential methodological findings: an accurately calculated aggregate can support a misleading interpretation.
+
+### Object-level trajectories
+
+**Changes in disclosed buying participation**
+
+| Period | Public energy financing | JPMorgan Chase | Amazon | Visa |
+|---|---:|---:|---:|---:|
+| Feb 26 | 0 | 9 | 8 | 6 |
+| May 26 | 2 | 3 | 5 | 4 |
+| Aug 26 | 4 | 2 | 4 | 2 |
+| Nov 26 | 5 | 1 | 2 | 1 |
+
+Distinct reporting buyers per three-month window
+
+Public energy financing represents a verified countertrajectory to the aggregate contraction. However, the group was predefined rather than discovered through analysis of the disclosure relationships.
+
+### Relational trajectories
+
+The profile analysis has established changes that the original issuer-centred pipeline could not identify.
+
+| Object | Earlier window | Later window | Finding |
+|---|---:|---:|---|
+| Honeywell sellers | 4 | 4 | Complete participant turnover |
+| Visa sellers | 4 | 4 | Complete participant turnover |
+| Honeywell–Visa shared sellers | 2 | 2 | Complete membership turnover without increased overlap |
+| Accenture–TSMC shared buyers | 1 | 4 | Increased overlap |
+| Energy-financing buyers | 4 | 5 | Increasing participation |
+| Energy-financing sellers | 0 | 3 | Emergence of two-sided activity |
+
+All three later energy-financing sellers also appeared among the five buyers within that basket. The correct count is therefore five distinct participants, not eight.
+
+These findings establish that **the relationships between entities can have trajectory independently of the entities themselves.**
+
+## 7. Evolution of the methodology
+
+The metaanalysis documents a progression through several distinct analytical stages.
+
+```text
+Congressional trade disclosures
+│
+├── Data acquisition
+│   ├── Individual politician
+│   ├── All available disclosures
+│   └── Historical preservation
+│
+├── Issuer-centred analysis
+│   ├── Participation
+│   ├── Direction
+│   ├── Persistence
+│   └── Concentration
+│
+├── Critique of issuer-centred bias
+│   ├── Who participates?
+│   ├── Whose behaviour changes?
+│   └── What does aggregation conceal?
+│
+├── Profile-centred analysis
+│   ├── First-observed relationships
+│   ├── Returning relationships
+│   ├── Continuing relationships
+│   └── Relationships no longer observed
+│
+├── Relational analysis
+│   ├── Changing overlap
+│   ├── Membership turnover
+│   ├── Convergence
+│   └── Divergence
+│
+├── Methodological controls
+│   ├── Purchase/sale symmetry
+│   ├── Concentration sensitivity
+│   ├── Alternative baselines
+│   ├── Publication-date visibility
+│   └── Separation of observation and inference
+│
+└── Unresolved research objective
+    ├── Discovery of unexpected policy areas
+    ├── Incremental information value
+    └── Early recognition of government attention
+```
+
+The project has progressively moved from measuring the activity of predetermined objects towards identifying **what constitutes an object worth investigating in the first place**.
+
+## 8. Strengths and weaknesses
+
+| Dimension | Assessment |
+|---|---|
+| Data collection integrity | Strong design |
+| Traceability to individual disclosures | Strong |
+| Historical replay | Implemented, subject to snapshot limitations |
+| Issuer trajectory analysis | Implemented |
+| Individual behaviour analysis | Implemented |
+| Relational turnover analysis | Implemented |
+| Purchase/sale symmetry | Partially implemented; further reporting requirements established |
+| Emergent group discovery | Partial |
+| Holdings and exposure inference | Unsupported by existing data |
+| Policy early-warning validation | Not performed |
+| Historical data reproducibility from Git | Incomplete |
+
+One particular weakness is that the four predefined issue baskets cover only **3.9% of the replayed disclosures**. The remaining issuers are analysed individually, but the pipeline has limited ability to discover previously unrecognised thematic groupings among them.
+
+Another is that the current historical replay reconstructs visibility using publication dates from a later snapshot. It does not constitute an independently preserved record of everything actually visible at each historical cutoff.
+
+## 9. What now wants to emerge
+
+The project appears to be approaching a transition from **object trajectory detection to object discovery through trajectory**.
+
+The distinction is:
+
+| Existing approach | Emerging approach |
+|---|---|
+| Define an issuer and measure change | Identify change and determine which entities constitute it |
+| Define an issue basket | Identify issuers becoming related |
+| Count participating profiles | Identify changes in participant composition |
+| Rank predetermined objects | Surface previously unrecognised objects |
+| Investigate what the analyst already suspects | Generate questions the analyst did not know to ask |
+
+The existing profile-change analysis provides much of the necessary foundation without requiring substantial additional infrastructure.
+
+The metaanalysis also establishes an important constraint against overengineering:
+
+> Don’t add another tool until there is a specific finding it would help distinguish from a plausible alternative.
+
+That constraint should remain central. The immediate opportunity is to extract more information from the existing disclosure relationships, rather than prematurely constructing a policy forecasting system.
+
+## 10. Inspection limitations
+
+I inspected the nine tracked files, repository metadata, branch records and commit history. I made no repository modifications. There are no recorded issues or pull requests.
+
+The principal blocker is that the SQLite databases, generated reports, rendered dashboard and run manifests are deliberately excluded from Git. Consequently, I could inspect the implementation and documented findings but could not independently reproduce the historical results or execute the full regression suite against its original dataset. The workflow-list endpoint was also unavailable.
+
+For accuracy, the metaanalysis constitutes approximately **54%**, rather than the initially estimated 58%, of the tracked file contents.
+
+**Overall conclusion:** the project has an implemented and documented descriptive research pipeline, substantial methodological development and several concrete findings. It has not yet established whether congressional trading disclosures provide incremental early-warning value. Its strongest achievement so far is identifying how analytical choices determine which forms of change become visible and which remain concealed.
