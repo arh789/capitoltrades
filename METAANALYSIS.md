@@ -2755,3 +2755,118 @@ Verify these capabilities against the existing database and documented findings.
 The pipeline exposes structural change. The research agent interprets it and discovers hypotheses. The human determines which hypotheses warrant pursuit.
 
 **Build the smallest set of intermediate representations from which the greatest range of relevant analytical perspectives can be calculated cheaply.**
+
+
+## 2026-12-08 — Computational and engineering tasks required of Codex
+
+**User**
+
+what tasks does codex need to be able to perform to achieve this
+
+**ChatGPT**
+
+Codex needs to be able to perform the following computational and engineering tasks. These are operational capabilities, rather than separate subsystems that necessarily need to be built.
+
+## 1. Data preparation
+
+| Task | Means |
+|---|---|
+| Inspect database structure and contents | SQLite |
+| Extract and normalise disclosure records | SQL, Python |
+| Reconcile object identities | Deterministic matching and mapping tables |
+| Normalise dates and transaction attributes | Python |
+| Identify missing, ambiguous and inconsistent values | Data validation |
+| Preserve original evidence and provenance | Stable identifiers and source references |
+
+## 2. Temporal representation
+
+| Task | Means |
+|---|---|
+| Partition observations into time windows | SQL, Python |
+| Construct object–relationship matrices | SciPy sparse |
+| Separate purchases and sales | Matrix filtering |
+| Represent frequency and transaction magnitude | Weighted matrices and value intervals |
+| Aggregate across alternative time windows | Matrix and set operations |
+| Reconstruct historical states without future information | Publication-date filtering |
+
+## 3. Trajectory calculation
+
+| Task | Means |
+|---|---|
+| Calculate object and relationship time series | NumPy |
+| Calculate absolute and relative changes | Array differencing |
+| Calculate acceleration and deceleration | Successive differencing |
+| Identify emergence, persistence and reversal | Temporal comparisons |
+| Calculate historical deviations | Descriptive statistics |
+| Identify converging and diverging trajectories | Time-series comparison |
+
+## 4. Structural analysis
+
+| Task | Means |
+|---|---|
+| Construct issuer–issuer networks | Sparse matrix multiplication |
+| Construct profile–profile networks | Sparse matrix multiplication |
+| Calculate purchase–sale relationships | Cross-matrix multiplication |
+| Calculate relationship strength and similarity | Shared counts, Jaccard, cosine |
+| Identify changes in relationship membership | Set and bitset operations |
+| Identify structural formation and dissolution | Network differencing |
+| Identify merging, splitting and reorganisation | Community and membership comparison |
+| Identify higher-order relationships | Multi-set intersections |
+| Identify transaction synchronisation | Temporal grouping |
+
+## 5. Structural decomposition
+
+| Task | Means |
+|---|---|
+| Identify concentration and dominant contributors | Distribution and degree analysis |
+| Recalculate structures with selected participants removed | Subset analysis |
+| Distinguish membership change from magnitude change | Set comparison |
+| Compare transaction-date and publication-date structures | Alternative temporal projections |
+| Identify dependence on observation-window selection | Window sensitivity analysis |
+| Distinguish observed inactivity from insufficient coverage | Coverage validation |
+
+## 6. Information representation and retrieval
+
+| Task | Means |
+|---|---|
+| Persist reusable intermediate representations | SQLite and sparse matrix files |
+| Retrieve objects and relationships by arbitrary criteria | Indexed queries |
+| Intersect different analytical dimensions | SQL joins and vectorised filtering |
+| Retrieve constituent members of discovered structures | Set membership queries |
+| Trace structures to original disclosures | Evidence joins |
+| Generate specialised representations on demand | Reusable Python functions |
+| Expose results in machine-readable form | SQLite, JSON and structured arrays |
+
+## 7. Engineering verification
+
+| Task | Means |
+|---|---|
+| Verify source-data integrity | Hashing and reconciliation |
+| Verify computational correctness | Regression fixtures |
+| Verify absence of temporal leakage | Historical cutoff tests |
+| Verify preservation of exact membership | Independent set calculations |
+| Measure computational performance | Benchmarking |
+| Verify reproducibility | Input hashes and run manifests |
+
+## The fundamental skillset
+
+These tasks reduce to a relatively small number of computational capabilities:
+
+```text
+Core computational capabilities
+│
+├── Relational data manipulation
+├── Sparse matrix construction and algebra
+├── Set algebra
+├── Temporal differencing
+├── Descriptive statistics
+├── Network topology analysis
+├── Multidimensional filtering and intersection
+└── Evidence retrieval and verification
+```
+
+The most important capability is not any individual calculation. It is **the ability to compose these operations without requiring additional engineering whenever the researcher formulates a new question.**
+
+Codex needs to build reusable computational primitives, not a fixed sequence of analytical conclusions.
+
+The engineering task is complete when those primitives collectively expose the available structural information at sufficiently low computational and retrieval cost for productive agentic research.
