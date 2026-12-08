@@ -1138,3 +1138,310 @@ The measure of progress should increasingly become:
 My inference is that your frustration is not primarily with the quality of the implementation. It is with the discrepancy between the pipeline's growing technical capabilities and its demonstrated capacity to generate new knowledge.
 
 The pipeline needs to become an instrument of discovery, rather than an increasingly elaborate instrument of confirmation.
+
+
+## 2026-12-08 — Independent raw-data analysis: identifiable objects with trajectory
+
+**User**
+
+what identifiable objects in the database have trajectory?
+
+**ChatGPT**
+
+The database contains several distinct types of object with identifiable trajectory. Some are individual companies, but others are relationships between companies, reporting profiles, groups of securities and changes in the composition of disclosed activity.
+
+I have independently analysed the raw SQLite database across eleven non-overlapping three-month windows, from March 2024 through November 2026, separating purchases from sales and counting distinct reporting profiles rather than simply counting transactions.
+
+**The most interesting preliminary finding is that a structure is forming around semiconductor, computing and technology infrastructure companies, whilst several established technology companies are experiencing declining buying participation. There is also a striking concentration of selling activity around specific entertainment companies on particular trade dates.**
+
+Neither finding requires a predefined policy basket.
+
+## 1. Individual issuers with trajectory
+
+The following sequences represent distinct reporting profiles across four consecutive three-month disclosure windows.
+
+### Rising buying participation
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | Accenture | TSMC | NVIDIA | Snowflake | Marvell |
+|---|---:|---:|---:|---:|---:|
+| Feb 26 | 2 | 3 | 8 | 0 | 0 |
+| May 26 | 4 | 5 | 4 | 0 | 3 |
+| Aug 26 | 4 | 4 | 6 | 1 | 1 |
+| Nov 26 | 5 | 6 | 7 | 3 | 3 |
+
+| Issuer | Feb | May | Aug | Nov | Trajectory |
+|---|---:|---:|---:|---:|---|
+| Accenture | 2 | 4 | 4 | 5 | Sustained expansion |
+| TSMC | 3 | 5 | 4 | 6 | Uneven expansion |
+| NVIDIA | 8 | 4 | 6 | 7 | Recovery |
+| Snowflake | 0 | 0 | 1 | 3 | Emergence |
+| Marvell | 0 | 3 | 1 | 3 | Renewed participation |
+| Bank of Nova Scotia | 1 | 1 | 0 | 3 | Recent emergence |
+| Procter & Gamble | 5 | 4 | 3 | 5 | Recovery |
+
+Accenture is particularly interesting because buying participation has increased whilst selling participation has contracted sharply. Its disclosed sellers went from six to one in the latest comparison.
+
+### Rising selling participation
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | Warner Bros Discovery | Verizon | Electronic Arts | Nike | Honeywell Aerospace |
+|---|---:|---:|---:|---:|---:|
+| Feb 26 | 1 | 3 | 0 | 1 | 0 |
+| May 26 | 3 | 4 | 1 | 2 | 0 |
+| Aug 26 | 1 | 1 | 1 | 0 | 2 |
+| Nov 26 | 7 | 6 | 4 | 4 | 4 |
+
+| Issuer | Feb | May | Aug | Nov |
+|---|---:|---:|---:|---:|
+| Warner Bros Discovery | 1 | 3 | 1 | 7 |
+| Verizon | 3 | 4 | 1 | 6 |
+| Electronic Arts | 0 | 1 | 1 | 4 |
+| Nike | 1 | 2 | 0 | 4 |
+| Honeywell Aerospace | 0 | 0 | 2 | 4 |
+| Chipotle | 3 | 2 | 1 | 4 |
+| Walmart | 3 | 0 | 3 | 5 |
+| Starbucks | 4 | 2 | 1 | 4 |
+
+Warner Bros Discovery and Verizon exhibited the two largest increases in distinct selling profiles across the entire issuer population in the latest window.
+
+### Declining buying participation
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | JPMorgan | Amazon | Visa | UnitedHealth | Apple |
+|---|---:|---:|---:|---:|---:|
+| Feb 26 | 9 | 8 | 6 | 6 | 10 |
+| May 26 | 3 | 5 | 3 | 7 | 5 |
+| Aug 26 | 2 | 4 | 2 | 3 | 8 |
+| Nov 26 | 1 | 2 | 1 | 0 | 3 |
+
+UnitedHealth is a noteworthy addition to the previously identified declining objects. Its buying participation has fallen to zero, whilst three profiles continued to disclose sales in the latest window.
+
+## 2. Emergent structures between issuers
+
+Rather than defining industry baskets, I calculated changes in shared reporting profiles across issuer pairs, then inspected the groups forming from those relationships.
+
+### Computing and semiconductor infrastructure
+
+<!-- Original network visual represented in Mermaid. -->
+
+```mermaid
+graph TD
+    A["Marvell"]
+    B["Microsoft"]
+    C["NVIDIA"]
+    D["TSMC"]
+    E["Accenture"]
+    A --- B
+    A --- C
+    A --- D
+    A --- E
+    B --- C
+    B --- D
+    B --- E
+    C --- D
+    C --- E
+    D --- E
+    F["3 shared buying profiles across all five issuers"]
+```
+
+| Issuer relationship | Feb | May | Aug | Nov |
+|---|---:|---:|---:|---:|
+| Microsoft–TSMC | 3 | 2 | 1 | 4 |
+| Accenture–TSMC | 2 | 2 | 1 | 4 |
+| NVIDIA–TSMC | 2 | 2 | 2 | 4 |
+| Marvell–Microsoft | 0 | 1 | 0 | 3 |
+| Marvell–NVIDIA | 0 | 1 | 1 | 3 |
+| Marvell–TSMC | 0 | 1 | 1 | 3 |
+| All five issuers | 0 | 0 | 0 | 3 |
+
+The three reporting profiles connecting all five companies are Gil Cisneros, Harriet Hageman and Ro Khanna.
+
+The structure also connects Abbott Laboratories and Verizon through the same three profiles, although their thematic relationship is considerably less obvious.
+
+Crucially, the total number of buyers across the five technology companies has not increased significantly: **13 → 15 → 14 → 13**.
+
+What has changed is the internal structure of participation.
+
+Removing Hageman's substantial November filing still leaves two profiles connecting all five companies. However, restricting the analysis to transactions actually executed during September–November reduces that number to one.
+
+**Assessment:** emerging convergence in disclosed activity, partly attributable to delayed disclosure and broad portfolio activity. A candidate for further investigation, not yet a demonstrated sector-wide shift.
+
+### Consumer-facing businesses
+
+<!-- Original network visual represented in Mermaid. -->
+
+```mermaid
+graph TD
+    C["3 shared sellers"]
+    C --- A["Apple"]
+    C --- B["Lowe's"]
+    C --- D["Starbucks"]
+    C --- E["Home Depot"]
+    C --- F["P&G"]
+    C --- G["TJX"]
+    C --- H["Walmart"]
+```
+
+Kevin Hern, Pete Sessions and Ro Khanna disclosed sales across all seven issuers in the latest window.
+
+| Measurement | Feb | May | Aug | Nov |
+|---|---:|---:|---:|---:|
+| Distinct sellers across group | 15 | 10 | 14 | 12 |
+| Sold five or more issuers | 1 | 1 | 1 | 3 |
+| Sold all seven issuers | 1 | 0 | 1 | 3 |
+
+Unlike the computing group, all three central profiles still appear across at least five of these seven companies when restricted to actual September–November trade dates.
+
+There is a plausible emerging contrast between purchasing computing infrastructure companies and selling consumer-facing companies.
+
+However, that interpretation needs testing against the portfolios of the participants and the wider issuer population before it can be considered a broader economic trajectory.
+
+## 3. Synchronous transaction events
+
+This is a particularly interesting analytical dimension that the existing pipeline has not sufficiently exploited.
+
+I searched the entire comparable dataset for multiple reporting profiles executing the same type of transaction in the same issuer on the same date.
+
+**Warner Bros Discovery is the strongest instance in the dataset.**
+
+| Trade date | Issuer | Distinct selling profiles |
+|---|---|---:|
+| 7 October 2026 | Warner Bros Discovery | 6 |
+| 5 August 2026 | Electronic Arts | 3 |
+
+The Warner Bros transactions were disclosed separately during November by the reporting profiles of Nancy Pelosi, David Kustoff, Julie Johnson, Gil Cisneros, Steve Cohen and Thomas Kean Jr.
+
+No other issuer-and-side combination in the analysed period exceeded three distinct profiles trading on the same date.
+
+Supporting disclosures include [20003803822](https://www.capitoltrades.com/trades/20003803822), [20003804114](https://www.capitoltrades.com/trades/20003804114) and [20003804179](https://www.capitoltrades.com/trades/20003804179).
+
+The Warner Bros and Electronic Arts cases may reflect corporate actions or other common transaction mechanisms. The database alone cannot determine this.
+
+Nevertheless, **temporal synchronisation is itself an identifiable object**. It is distinct from increasing participation, and the pipeline should distinguish it from independently dispersed transactions.
+
+## 4. Individual reporting profiles with trajectory
+
+Several reporting profiles exhibit substantial changes in the breadth and direction of their disclosed activity.
+
+| Reporting profile | Side | Feb | May | Aug | Nov |
+|---|---|---:|---:|---:|---:|
+| Kevin Hern | Sell | 1 | 17 | 7 | 69 |
+| Pete Sessions | Sell | 0 | 1 | 1 | 29 |
+| Maria Elvira Salazar | Sell | 0 | 1 | 5 | 29 |
+| April McClain Delaney | Sell | 13 | 15 | 17 | 33 |
+| Gil Cisneros | Buy | 210 | 138 | 71 | 114 |
+| Josh Gottheimer | Buy | 3 | 20 | 14 | 5 |
+| Michael McCaul | Buy | 42 | 84 | 76 | 30 |
+
+These figures represent distinct issuers, not transaction counts.
+
+**Emerging selling breadth**
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | Kevin Hern | Pete Sessions | Maria Elvira Salazar | April McClain Delaney |
+|---|---:|---:|---:|---:|
+| Feb 26 | 1 | 0 | 0 | 13 |
+| May 26 | 17 | 1 | 1 | 15 |
+| Aug 26 | 7 | 1 | 5 | 17 |
+| Nov 26 | 69 | 29 | 29 | 33 |
+
+Kevin Hern's latest selling activity spans 28 distinct trade dates. Pete Sessions' spans 13. These are therefore not simply instances of numerous transactions occurring on one day.
+
+April McClain Delaney and Maria Elvira Salazar exhibit the clearest sustained expansion in selling breadth among these examples.
+
+The next question is whether these changing reporting profiles are becoming connected to one another through particular issuer groups.
+
+## 5. Changes in transaction magnitude
+
+I also examined transactions whose reported value ranges begin at US$100,000 or more.
+
+**Profiles reporting larger transactions**
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | Buying profiles | Selling profiles |
+|---|---:|---:|
+| Feb 26 | 22 | 13 |
+| May 26 | 17 | 22 |
+| Aug 26 | 22 | 22 |
+| Nov 26 | 16 | 22 |
+
+Participation in larger sales has remained stable across the last three windows, despite the latest contraction in aggregate selling participation.
+
+Several objects emerge from the larger-transaction subset:
+
+| Object | Side | Aug | Nov |
+|---|---|---:|---:|
+| Indiana Finance Authority | Buy | 0 | 2 |
+| KKR Private Equity Conglomerate | Buy | 1 | 2 |
+| US Treasury notes | Sell | 1 | 3 |
+| Alphabet | Sell | 0 | 2 |
+| Amazon | Sell | 0 | 2 |
+| California Community Choice Financing Authority | Sell | 0 | 2 |
+
+These are sparse observations, but they expose another region of the information space that treating all transactions equivalently conceals.
+
+## 6. What is emerging from the database?
+
+```text
+Congressional disclosure trajectories
+│
+├── Computing infrastructure
+│   ├── Semiconductors
+│   ├── Cloud computing
+│   ├── Enterprise technology
+│   └── Increasing shared buying participation
+│
+├── Consumer-facing businesses
+│   ├── Retail
+│   ├── Restaurants
+│   ├── Consumer goods
+│   └── Increasing shared selling participation
+│
+├── Established corporate incumbents
+│   ├── Banking
+│   ├── Payment processing
+│   ├── Healthcare
+│   └── Declining buying participation
+│
+├── Entertainment companies
+│   └── Synchronous selling events
+│
+├── Public and private financing
+│   ├── Municipal financing
+│   ├── Energy financing
+│   ├── Treasury securities
+│   └── Private equity
+│
+└── Reporting profile behaviour
+    ├── Expanding selling breadth
+    ├── Contracting buying breadth
+    ├── Portfolio overlap
+    └── Diverging activity
+```
+
+## 7. Which objects warrant further investigation?
+
+| Object | Nature of trajectory | Research priority |
+|---|---|---|
+| Computing infrastructure | Emerging relational convergence | High |
+| Consumer-facing businesses | Emerging shared selling activity | High |
+| Warner Bros Discovery | Exceptional transaction synchronisation | High — establish cause |
+| Kevin Hern–Pete Sessions–Ro Khanna | Shared selling relationships | High |
+| Maria Elvira Salazar | Sustained selling expansion | High |
+| Accenture | Diverging purchase and sale participation | High |
+| UnitedHealth | Disappearance of buying participation | High |
+| Larger financing transactions | Emerging but sparse participation | Exploratory |
+
+**Methodological limitations:** I analysed 34,821 buy/sell disclosures covering 2,986 issuer names and 204 reporting profiles within eleven complete, comparable windows. I selected three-month windows, used displayed names as identifiers and constructed the thematic groups retrospectively from observed overlap. These groups have not been independently validated statistically or against external events. The database remains unmodified.
+
+The most productive finding from this exercise is that **a trajectory need not manifest as increasing participation in an identifiable object. It can manifest as the formation of the object itself.**
+
+The computing and consumer-business groups illustrate this. Aggregate participation is relatively stable or declining, whilst relationships within those groups are becoming more concentrated.
+
+That is information the original issuer-centred analysis was poorly positioned to discover.
