@@ -3569,3 +3569,100 @@ The distinction between engineering, research and human judgement appears to res
 > **Critical insight**
 >
 > Codex struggled to infer **what needed to be engineered to facilitate a task whose intellectual outcome could not be specified in advance.**
+
+
+## 2026-12-08 — Questions guiding supervised research
+
+**User**
+
+what questions do you need to answer?
+
+**ChatGPT**
+
+The questions need to progress from observable changes in the data towards the discovery of potentially consequential economic and political phenomena.
+
+## 1. What is changing?
+
+- Which reporting profiles are changing their disclosed behaviour?
+- Which issuers are experiencing changing participation?
+- Which relationships are strengthening, weakening, forming or dissolving?
+- Which collective structures are emerging or disappearing?
+- How is the structure of the entire network changing?
+
+## 2. How is it changing?
+
+- What has trajectory?
+- Which trajectories are accelerating, decelerating or reversing?
+- Which previously independent trajectories are converging?
+- Which previously aligned trajectories are diverging?
+- Where is structural change occurring without aggregate change?
+- Which changes are persistent, recurrent or unprecedented within the dataset?
+
+## 3. What is changing alongside it?
+
+- What is being purchased whilst something else is being sold?
+- Which reporting profiles are simultaneously changing their behaviour?
+- Which issuers are becoming connected through changing participation?
+- Where do changes in participation, transaction magnitude, concentration and timing intersect?
+- What other structures emerge when these relationships are followed?
+
+## 4. What larger structures do these changes constitute?
+
+- What common characteristics connect the constituent objects?
+- What economic functions do they perform?
+- What larger structures become apparent when the individual trajectories are considered collectively?
+- Which fragments cannot be explained by the emerging structure?
+- What additional structures might explain those fragments?
+
+## 5. What phenomena might these structures represent?
+
+- What underlying economic transformations could produce these observations?
+- What mechanisms might connect them?
+- What might be changing in the allocation of capital?
+- What economic activities are gaining or losing relative importance?
+- What competing interpretations offer the greatest explanatory and generative potential?
+
+## 6. What hypotheses emerge?
+
+- What would become intelligible if a particular interpretation were correct?
+- What else should be observable in the database?
+- What previously unconsidered relationships should we investigate?
+- What consequential developments might these structures anticipate?
+- What observations would distinguish competing hypotheses?
+
+## 7. What does this potentially reveal about government attention?
+
+- Which emerging economic phenomena might require government intervention?
+- Which policy areas might consequently gain importance?
+- Which previously overlooked government priorities should we investigate?
+- When did the supporting structures first become observable?
+- Could these disclosures have directed our attention towards those priorities earlier than other public information?
+
+---
+
+The research process should be recursive rather than strictly sequential.
+
+```text
+What is changing?
+        │
+        ▼
+What larger structure does it constitute?
+        │
+        ▼
+What might that structure represent?
+        │
+        ▼
+What hypotheses does it generate?
+        │
+        ▼
+What else should we look for?
+        │
+        ▼
+What additional structures emerge?
+        │
+        └── Repeat
+```
+
+The first six stages can be substantially pursued using the existing database. The seventh can generate policy hypotheses from those findings, but establishing early-warning value requires independent evidence.
+
+**The central analytical challenge is to discover the questions that the data makes worth asking, rather than merely answer the questions we already know to ask.**
