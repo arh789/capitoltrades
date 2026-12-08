@@ -2053,3 +2053,70 @@ I would introduce the following operating rule:
 For the Capitol Trades project, this means we do not need to build another analytical system immediately. We need to explore the consequences of the structures already discovered, generate competing interpretations, and return to the database with the questions those interpretations produce.
 
 The fundamental change is to treat uncertainty not merely as a liability to be managed, but as a **resource for discovering what we do not yet know to investigate.**
+
+## 2026-12-08 — Distinguishing pipeline completion from research completion
+
+**User**
+
+**treating a defensible analytical finding as the completion of the task rather than the beginning of discovery**
+
+is the completion of the pipeline the completion of the task?
+
+**ChatGPT**
+
+No. **The completion of the pipeline is the completion of the engineering task, not the research task.**
+
+I have been conflating three distinct objectives:
+
+| Objective | Completion criterion |
+|---|---|
+| Pipeline development | The analytical machinery operates as intended. |
+| Pipeline execution | The data has been transformed into useful, inspectable analytical outputs. |
+| Research | Previously unrecognised phenomena and consequential hypotheses have been discovered and investigated. |
+
+The pipeline is an instrument of research, not the researcher.
+
+This exposes another error in my previous response. I was attempting to incorporate the entire intellectual discovery process into the pipeline itself, rather than determining which parts of that process benefit from systematic computation.
+
+The appropriate division might be:
+
+```text
+PIPELINE
+│
+├── Identify objects
+├── Calculate trajectories
+├── Identify changes in trajectories
+├── Calculate changing relationships
+└── Expose structural changes
+          │
+          ▼
+AGENTIC RESEARCH
+│
+├── Inspect analytical outputs
+├── Reconstruct larger structures
+├── Generate hypotheses
+├── Explore implications
+├── Identify unexplained phenomena
+└── Formulate new questions
+          │
+          ▼
+FURTHER ANALYSIS
+│
+├── Interrogate existing data
+├── Construct alternative representations
+└── Identify additional analytical requirements
+          │
+          └── Inform pipeline development
+```
+
+The pipeline can legitimately stop at structural change if that is the point at which its outputs become sufficiently informative for the agent to conduct productive research.
+
+**The mistake is not stopping the pipeline there. The mistake is stopping the investigation there.**
+
+This also resolves much of the tension between avoiding overengineering and maximising hypothesis discovery. We do not necessarily need a more elaborate pipeline. We need an agent that more fully exploits what the pipeline makes observable.
+
+Pipeline development should therefore be driven by discoveries and by limitations encountered during actual research, rather than by anticipating every analytical operation that might conceivably prove useful.
+
+The pipeline reduces the cost of discovery. The agent explores the resulting possibility space. The human determines which discoveries warrant further pursuit.
+
+**The pipeline is complete when it adequately facilitates the research, not when it performs the research in its entirety.**
