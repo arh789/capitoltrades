@@ -5777,3 +5777,42 @@ Two additional questions are particularly important:
 The methodological lesson from the current investigation is that **concentration, differentiation, asymmetry and contradiction deserve at least equal attention to trajectory.**
 
 The next analysis should not merely update our existing conclusions. It should expose what now requires us to change them.
+
+
+## 2026-12-08 — Methodological compression: concentration, asymmetry and contradiction
+
+**User**
+
+given those questions and the answers they provided in this thread, if we were to ask only these questions:
+
+Examine **concentration, asymmetry and contradiction between trajectories**;
+
+what percentage of the total information insight would you have been able to extract?
+
+**ChatGPT**
+
+Approximately **75–80% of the total intellectual insight**, potentially **90% of the core economic insight**.
+
+Retrospectively, the seven principal economic insights can be mapped against those three analytical operations:
+
+| Insight | Discovery mechanism | Recoverability |
+|---|---|---|
+| Concentrated economic expansion | Concentration | High |
+| Decoupling of production and consumption | Contradiction | High |
+| Defensive capital allocation | Asymmetry | High |
+| Economic necessity versus commercial profitability | Asymmetry and investigation of financing purposes | Partial |
+| Technological differentiation | Asymmetry and contradiction | High |
+| Increasing dependence on the state | Concentration and semantic interpretation | Partial |
+| Historical recurrence | External historical comparison | Low |
+
+The percentages are retrospective estimates of explanatory coverage, not empirically measured information recovery.
+
+The important methodological finding is that we could potentially reduce sixteen research questions to three:
+
+- **Concentration:** Where is economic activity disproportionately accumulating?
+- **Asymmetry:** Where are economic objects experiencing disproportionately different trajectories?
+- **Contradiction:** Where do trajectories appear economically incompatible?
+
+Trajectory is the foundational measurement. **Concentration, asymmetry and contradiction are the mechanisms through which that measurement acquires explanatory value.**
+
+This suggests substantial methodological compression with relatively little loss of core insight.
