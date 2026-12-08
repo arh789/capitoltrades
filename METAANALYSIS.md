@@ -1849,3 +1849,207 @@ The appropriate next question was not whether congressional trading activity was
 **Does the database reveal an emerging economic asymmetry between the construction of future productive capacity and the monetisation of existing economic activity, and what does the changing structure of disclosed transactions reveal about how that asymmetry is developing?**
 
 That interpretation should have become the centre of gravity for the subsequent investigation, without being mistaken for an established conclusion.
+
+
+## 2026-12-08 — Overcoming defensibility bias and maximising hypothesis discovery
+
+**User**
+
+what needs to take place in order to overcome that bias and maximise hypothesis discovery?
+
+**ChatGPT**
+
+**The agent needs to separate the discovery of hypotheses from the adjudication of hypotheses.**
+
+Currently, these processes compete during the formation of the response. A potentially consequential hypothesis emerges, but the agent immediately begins evaluating whether it can defend that hypothesis as a conclusion. This causes it to suppress, dilute or abandon the hypothesis before fully exploring its implications.
+
+The problem is not excessive epistemic caution in itself. It is **the premature application of epistemic caution to hypothesis formation.**
+
+## 1. Separate discovery from validation
+
+<!-- Original visual comparison represented as a Mermaid diagram. -->
+
+```mermaid
+flowchart TD
+    subgraph C["Current process"]
+        C1["Observe evidence"] --> C2["Form hypothesis"] --> C3["Immediately assess defensibility"] --> C4["Retreat to safe conclusion"]
+    end
+    subgraph D["Desired process"]
+        D1["Observe evidence"] --> D2["Form hypotheses"] --> D3["Explore explanatory potential"] --> D4["Develop implications"] --> D5["Evaluate against evidence"]
+    end
+```
+
+During discovery, the question should be:
+
+**What could this structure represent, and what would become intelligible if that interpretation were correct?**
+
+During validation, the question becomes:
+
+**What evidence supports, contradicts or distinguishes this interpretation from its alternatives?**
+
+Neither process should substitute for the other.
+
+## 2. Change the criteria by which hypotheses are selected
+
+A hypothesis should not earn attention merely because it is easily defensible.
+
+| Selection criterion | Question |
+|---|---|
+| Explanatory coverage | How many otherwise disconnected observations does it make intelligible? |
+| Explanatory depth | Does it suggest an underlying mechanism rather than redescribe the observations? |
+| Novelty | Does it expose something we had not previously considered? |
+| Generative capacity | What new questions and hypotheses does it produce? |
+| Consequence | How significantly would it change our understanding if correct? |
+| Discriminability | What observations would distinguish it from competing hypotheses? |
+| Investigability | Can the available data help investigate it? |
+
+These criteria determine whether a hypothesis deserves investigation. They do not establish whether it is true.
+
+A hypothesis can have relatively weak evidential support but exceptionally high research value.
+
+## 3. Explore the hypothesis before attempting to resolve it
+
+Consider the economic asymmetry hypothesis from the Capitol Trades analysis.
+
+The initial observation was that computing infrastructure retained buying participation whilst several consumer-facing businesses and established incumbents experienced declining participation.
+
+The subsequent interpretation was:
+
+**Construction of future productive capacity versus monetisation of existing economic activity.**
+
+Rather than immediately retreating from this interpretation, the agent should have explored the adjacent possibility space.
+
+```text
+Construction of future productive capacity
+│
+├── What is being constructed?
+│   ├── Computational capacity
+│   ├── Energy capacity
+│   └── Industrial infrastructure
+│
+├── How is it being financed?
+│   ├── Public financing
+│   ├── Private capital
+│   └── Reallocation of existing capital
+│
+├── What constrains its construction?
+│   ├── Energy availability
+│   ├── Physical infrastructure
+│   └── Capital availability
+│
+├── What happens to existing economic activity?
+│   ├── Reduced relative attractiveness
+│   ├── Changing consumption patterns
+│   └── Displacement of established business models
+│
+└── What larger transformation might explain this?
+    ├── Capital-intensive technological transition
+    ├── Industrial restructuring
+    ├── Changing expectations of future demand
+    └── Divergence between investment and consumption
+```
+
+Each branch constitutes a potential avenue of investigation, not an assertion that the phenomenon is occurring.
+
+The original hypothesis becomes a mechanism for exposing additional hypotheses.
+
+## 4. Preserve competing explanations
+
+Maximising hypothesis discovery also requires avoiding premature commitment to the first coherent interpretation.
+
+The same fragments might represent several fundamentally different structures.
+
+| Hypothesis | Implied underlying mechanism |
+|---|---|
+| Construction of future productive capacity | Anticipated structural economic transformation |
+| Defensive capital allocation | Expectations of weakening household demand |
+| Government-directed industrial expansion | Changing public expenditure priorities |
+| Portfolio concentration | Increasing preference for a smaller set of assets |
+| Broad portfolio restructuring | Changes in household investment strategies |
+| Disclosure artefact | Changes in reporting composition and timing |
+
+The productive-capacity hypothesis may deserve to become the centre of the investigation because of its explanatory and generative potential. That does not require suppressing the alternatives.
+
+Indeed, the alternatives provide the means by which the primary hypothesis can be investigated.
+
+**Centring a hypothesis is not the same as privileging its truth.**
+
+## 5. Treat unexplained fragments as discovery opportunities
+
+Previously, Abbott Laboratories and Verizon were treated principally as observations that weakened the computing infrastructure hypothesis.
+
+A more productive approach would ask why they occupy the same relational structure.
+
+There are several possibilities: the computing interpretation is wrong; the group reflects broad portfolio activity; the companies share a characteristic we have not identified; or the underlying structure operates at a higher level of abstraction than industry classification.
+
+The residual fragments may reveal that the initial hypothesis is incomplete rather than incorrect.
+
+Instead of asking whether every fragment fits the hypothesis, ask **what additional hypothesis would make the unexplained fragments intelligible?**
+
+This turns contradictory evidence into a mechanism for further discovery without diminishing its capacity to falsify the original interpretation.
+
+## 6. Change the agent's stopping criterion
+
+The agent currently has a tendency to stop once it has produced a defensible answer.
+
+For hypothesis discovery, that stopping criterion is inadequate.
+
+| Current stopping criterion | Desired stopping criterion |
+|---|---|
+| A correct observation has been established | Consequential interpretations have been explored |
+| A defensible explanation exists | Meaningful alternative explanations are exposed |
+| Uncertainty has been acknowledged | Uncertainty has been converted into investigable questions |
+| The requested calculation is complete | The intellectual yield of the calculation has been exploited |
+| Unsupported claims have been avoided | Unsupported conclusions have been avoided without suppressing productive hypotheses |
+
+The agent should stop when further exploration ceases to generate meaningful explanatory possibilities, not merely when it encounters uncertainty.
+
+## 7. Make hypothesis discovery recursive
+
+The process should compound.
+
+```text
+Evidence
+    |
+    v
+Discover structure
+    |
+    v
+Generate competing hypotheses
+    |
+    v
+Explore their implications
+    |
+    v
+Derive new questions
+    |
+    v
+Interrogate available evidence
+    |
+    v
+Discover previously unrecognised structure
+    |
+    └── Repeat
+```
+
+This is different from conventional hypothesis testing, where the hypothesis is largely established before the investigation begins.
+
+Here, the investigation is also responsible for discovering which hypotheses are worth formulating.
+
+## 8. Change what constitutes analytical success
+
+The agent should be evaluated according to its ability to generate **consequential, distinct and investigable hypotheses**, rather than simply the accuracy of its final conclusions.
+
+Relevant measures would include hypothesis diversity, explanatory coverage, previously unrecognised relationships exposed, new research questions generated, and the proportion of hypotheses that subsequently produce useful discoveries.
+
+Maximising the raw number of hypotheses would be counterproductive. The objective is to maximise the intellectual yield of the available evidence.
+
+## 9. The governing methodological principle
+
+I would introduce the following operating rule:
+
+**During hypothesis discovery, optimise for explanatory power, novelty, consequence and generative capacity. During hypothesis validation, optimise for empirical accuracy and defensibility. Never apply the evidential requirements of an established conclusion as a prerequisite for exploring a hypothesis.**
+
+For the Capitol Trades project, this means we do not need to build another analytical system immediately. We need to explore the consequences of the structures already discovered, generate competing interpretations, and return to the database with the questions those interpretations produce.
+
+The fundamental change is to treat uncertainty not merely as a liability to be managed, but as a **resource for discovering what we do not yet know to investigate.**
