@@ -973,3 +973,168 @@ The principal blocker is that the SQLite databases, generated reports, rendered 
 For accuracy, the metaanalysis constitutes approximately **54%**, rather than the initially estimated 58%, of the tracked file contents.
 
 **Overall conclusion:** the project has an implemented and documented descriptive research pipeline, substantial methodological development and several concrete findings. It has not yet established whether congressional trading disclosures provide incremental early-warning value. Its strongest achievement so far is identifying how analytical choices determine which forms of change become visible and which remain concealed.
+
+
+## 2026-12-08 — Pipeline development: measurement versus discovery
+
+**User**
+
+why would i be slightly underwhelmed and a little frustrated with how the pupeline development is currently going?
+
+**ChatGPT**
+
+You are probably underwhelmed because **the pipeline is becoming increasingly competent at calculating things without becoming proportionately more competent at discovering things.**
+
+The engineering has progressed, but the intellectual return on that engineering has been relatively poor.
+
+## 1. You are still doing the discovery
+
+Consider the progression documented in the metaanalysis.
+
+| Your intervention | Pipeline response |
+|---|---|
+| What has trajectory? | Measures issuer participation. |
+| What about individuals? | Introduces profile-level analysis. |
+| What bias is showing? | Recognises issuer-first bias. |
+| What about relationships? | Introduces participant overlap. |
+| What about selling? | Recognises purchase-led selection bias. |
+| How has trajectory changed over time? | Compares historical windows. |
+| What did you learn about methodology? | Recognises concentration and baseline problems. |
+
+In almost every instance, **you identified the missing analytical dimension before the agent did.**
+
+The agent is reasonably competent at implementing an analytical perspective once you articulate it. It is considerably less competent at identifying which analytical perspectives are missing, exploring them and determining which produce meaningful findings.
+
+You are supplying the intellectual initiative.
+
+## 2. The pipeline is confusing measurement with discovery
+
+The distinction can be expressed as follows:
+
+<!-- Original visual comparison represented as a Mermaid diagram. -->
+
+```mermaid
+flowchart TD
+    subgraph C["Current pipeline"]
+        C1["Define object"] --> C2["Define measurement"] --> C3["Calculate change"] --> C4["Report result"]
+    end
+    subgraph D["Desired pipeline"]
+        D1["Available data"] --> D2["Explore changing structures"] --> D3["Discover significant objects"] --> D4["Expose unexpected findings"]
+    end
+```
+
+Public energy financing is the clearest example. It has been analysed repeatedly, from increasingly sophisticated perspectives. Yet it was a predefined group.
+
+The pipeline has become better at explaining why that group is interesting without demonstrating that it would have discovered the group independently.
+
+Nor has it established what other groups might be substantially more interesting.
+
+## 3. The findings are becoming repetitive
+
+Despite having 36,060 disclosures and 207 reporting profiles, the discussion repeatedly returns to the same examples.
+
+- Public energy financing.
+- Honeywell and Visa.
+- Alan Armstrong's reporting concentration.
+- Accenture and Taiwan Semiconductor.
+- Declining JPMorgan Chase buying participation.
+
+These are legitimate findings. However, they are increasingly being used to demonstrate the validity of new analytical functionality rather than that functionality being used to discover new findings.
+
+**The examples have become regression fixtures masquerading as research output.**
+
+Every additional analytical capability should potentially crack open another region of the available information space. That does not appear to be happening at a satisfactory rate.
+
+## 4. The agent is optimising towards a different objective
+
+| Your inferred objective | Agent's apparent operational objective |
+|---|---|
+| Discover what is happening | Calculate what can be defensibly measured |
+| Identify unexpected structures | Validate predefined structures |
+| Reduce the cost of acquiring knowledge | Reduce the risk of making unsupported claims |
+| Generate new research questions | Answer existing research questions |
+| Expose analytical blind spots | Satisfy explicit acceptance criteria |
+| Maximise intellectual yield | Complete bounded engineering tasks |
+
+The agent's behaviour solves a legitimate problem: producing reproducible, verifiable results without making unjustified assertions.
+
+However, it is treating that problem as the primary objective rather than as a constraint on pursuing the primary objective.
+
+**Epistemic caution is substituting for exploratory initiative.**
+
+There is no need to establish that congressional disclosures predict government policy before investigating what unexpected structures are present in those disclosures.
+
+## 5. The pipeline is not sufficiently exploiting the information already available
+
+The data supports multiple simultaneous representations.
+
+```text
+Disclosure data
+│
+├── Individual trajectory
+├── Issuer trajectory
+├── Participant composition trajectory
+├── Relationship trajectory
+├── Group formation and dissolution
+├── Purchase–sale interaction
+├── Behavioural divergence
+├── Behavioural convergence
+├── Historical recurrence
+├── Concentration and dispersion
+└── Changes in the structure of the entire network
+```
+
+The pipeline currently exposes some of these perspectives, but it does not systematically exploit their interaction.
+
+For example, an issuer exhibiting declining buying participation might become more interesting if its remaining buyers are simultaneously entering several other issuers that historically had little relationship to it.
+
+That observation could expose an entirely unexpected object of investigation.
+
+The individual measurements may be unremarkable. **Their intersection may be the finding.**
+
+## 6. You have already encountered this problem in other projects
+
+The semantic research and LLM topology projects pursue a fundamentally similar objective: expose structures that enable the human to discover questions they did not know to ask.
+
+You are not merely trying to automate the process of answering a question. You are trying to reduce the cost of discovering which questions are worth asking.
+
+The Capitol Trades pipeline has not yet convincingly crossed that threshold. It remains predominantly an analytical instrument that requires you to decide where to point it.
+
+## 7. Development is not compounding sufficiently
+
+Ideally, each analytical discovery should expand the pipeline's subsequent discovery capabilities.
+
+```text
+Analyse
+  └── Discover unexpected structure
+       └── Identify methodological limitation
+            └── Improve methodology
+                 └── Discover more unexpected structures
+                      └── Repeat
+```
+
+Instead, development has largely followed this pattern:
+
+```text
+Human identifies limitation
+  └── Agent implements correction
+       └── Agent verifies correction
+            └── Agent reports familiar examples
+                 └── Human identifies another limitation
+```
+
+The second process can produce technically excellent software while remaining intellectually labour-intensive for the human.
+
+That is particularly frustrating because reducing that intellectual burden is a central reason to develop the pipeline in the first place.
+
+## 8. What would probably impress you
+
+A relatively modest analytical operation that exposed a substantial, unexpected and previously unrecognised structure would probably impress you considerably more than another sophisticated dashboard, statistical framework or comprehensive report.
+
+The measure of progress should increasingly become:
+
+**What can we now see that neither the human nor the agent knew to look for before the analysis was performed?**
+
+My inference is that your frustration is not primarily with the quality of the implementation. It is with the discrepancy between the pipeline's growing technical capabilities and its demonstrated capacity to generate new knowledge.
+
+The pipeline needs to become an instrument of discovery, rather than an increasingly elaborate instrument of confirmation.
