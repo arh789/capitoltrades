@@ -2222,3 +2222,487 @@ This means the engineering task is fundamentally one of **information representa
 Its success should ultimately be measured by how much it reduces the cost of discovering consequential hypotheses.
 
 The precise implementation remains to be determined through exploratory research. We should not assume that every analytical operation listed above requires a permanent pipeline component until its usefulness has been demonstrated.
+
+
+## 2026-12-08 — Computational requirements and optimal means of calculation
+
+**User**
+
+given this
+
+---
+
+```text
+RAW DATA
+│
+├── Objects
+├── Attributes
+└── Relationships
+          │
+          ▼
+ANALYTICAL TRANSFORMATION
+│
+├── Trajectories
+├── Changes in trajectories
+├── Changing relationships
+├── Structural formation
+├── Structural dissolution
+└── Structural reorganisation
+          │
+          ▼
+INSPECTABLE REPRESENTATIONS
+│
+├── What is changing?
+├── How is it changing?
+├── What else is changing alongside it?
+├── What constitutes the changing structure?
+└── What evidence supports these observations?
+          │
+          ▼
+ENGINEERING BOUNDARY
+          │
+          ▼
+AGENTIC RESEARCH
+```
+
+---
+
+and given the contents of the database, what now needs to be calculated, and what is the optimal means to calculate it?
+
+**ChatGPT**
+
+**The most productive approach is to represent the database as a temporal, multidimensional network, then calculate how the structure of that network changes over time.**
+
+The fundamental calculation should no longer be the trajectory of an individual issuer. It should be the changing state of objects, attributes and relationships from which individual trajectories, collective trajectories and emergent structures can be derived.
+
+I have reopened the SQLite database and performed a computational feasibility test. The scale of the dataset makes this considerably simpler than it might initially appear.
+
+## 1. What we have to work with
+
+| Database attribute | Count |
+|---|---:|
+| Disclosures | 36,306 |
+| Reporting profiles, by displayed name | 208 |
+| Issuers, by displayed name | 3,066 |
+| Purchases | 18,498 |
+| Sales | 17,670 |
+| Exchanges | 121 |
+| Receipts | 17 |
+| Ownership classifications | 6 |
+| Transaction magnitude bands | 10 |
+| Distinct displayed transaction dates | 820 |
+
+Each disclosure is already an instance of a relationship between a reporting profile and an issuer, qualified by several attributes.
+
+```text
+Disclosure
+│
+├── Reporting profile
+│   ├── Political party
+│   ├── Chamber
+│   ├── State
+│   └── Reported ownership
+│
+├── Issuer
+│   ├── Name
+│   └── Ticker, where available
+│
+├── Transaction
+│   ├── Type
+│   ├── Magnitude
+│   └── Reported price
+│
+└── Time
+    ├── Transaction date
+    ├── Publication date
+    └── Disclosure delay
+```
+
+The engineering opportunity is to expose the changing relationships between these dimensions without prematurely determining which relationships matter.
+
+## 2. The fundamental computational representation
+
+Construct a series of **sparse incidence matrices** representing relationships between reporting profiles and issuers at successive points in time.
+
+Each row represents a reporting profile. Each column represents an issuer. Each cell represents an observed relationship during a specified time window.
+
+**Illustrative profile–issuer matrix**
+
+Toggle the period to observe how relationships can change whilst total participation remains constant.
+
+<!-- Original interactive matrix represented as two tables. The original caption and displayed metrics are retained. -->
+
+Earlier period
+
+| | A | B | C | D | E |
+|---|---:|---:|---:|---:|---:|
+| Profile 1 | 1 | 0 | 0 | 0 | 0 |
+| Profile 2 | 1 | 1 | 0 | 0 | 0 |
+| Profile 3 | 0 | 1 | 1 | 0 | 0 |
+| Profile 4 | 0 | 0 | 1 | 1 | 0 |
+| Profile 5 | 0 | 0 | 0 | 1 | 1 |
+| Profile 6 | 0 | 0 | 0 | 0 | 1 |
+
+Later period
+
+| | A | B | C | D | E |
+|---|---:|---:|---:|---:|---:|
+| Profile 1 | 1 | 1 | 1 | 0 | 0 |
+| Profile 2 | 0 | 0 | 0 | 0 | 1 |
+| Profile 3 | 0 | 0 | 0 | 1 | 0 |
+| Profile 4 | 1 | 1 | 1 | 0 | 0 |
+| Profile 5 | 0 | 0 | 0 | 1 | 0 |
+| Profile 6 | 0 | 0 | 0 | 0 | 1 |
+
+| Metric | Earlier period | Later period |
+|---|---:|---:|
+| Participants | 6 | 6 |
+| Relationships | 10 | 10 |
+| Shared buyers of A, B and C | 0 | 2 |
+
+This representation exposes structural changes that aggregate counts cannot.
+
+Separate matrices should represent purchases, sales, transaction counts and transaction magnitude. Publication date and transaction date should provide two separate temporal perspectives.
+
+The binary participation matrix is particularly important because it prevents a prolific reporting profile from manufacturing additional participants through repeated transactions.
+
+## 3. What needs to be calculated
+
+### A. Object-level trajectories
+
+For every reporting profile, issuer and relevant attribute classification, calculate:
+
+| Calculation | What it exposes |
+|---|---|
+| Transaction frequency | Activity intensity |
+| Distinct connected objects | Breadth of activity |
+| Share of total activity | Relative participation |
+| Purchase and sale participation | Directional differentiation |
+| Transaction magnitude distribution | Changes in financial scale |
+| Participant composition | Who constitutes the activity |
+| Concentration | Dependence on particular participants |
+| Historical deviation | Departure from established behaviour |
+
+Each measurement should become a time series rather than a single score.
+
+**Optimal means:** SQLite aggregation, NumPy and sparse matrix row and column operations.
+
+### B. Changes in trajectories
+
+Once the time series exist, calculate their changing characteristics.
+
+**Different forms of trajectory**
+
+<!-- Original schematic plots represented by their plotted SVG coordinates; these are illustrative, not database measurements. -->
+
+| Form | First series (x,y) | Second series (x,y) |
+|---|---|---|
+| Acceleration | (5,65), (35,61), (65,50), (95,32), (125,5) | |
+| Deceleration | (5,65), (35,34), (65,16), (95,8), (125,5) | |
+| Reversal | (5,55), (35,30), (65,5), (95,26), (125,55) | |
+| Emergence | (5,65), (35,65), (65,65), (95,40), (125,5) | |
+| Divergence | (5,35), (35,35), (65,35), (95,18), (125,5) | (5,35), (35,35), (65,35), (95,48), (125,65) |
+| Convergence | (5,5), (35,13), (65,25), (95,35), (125,35) | (5,65), (35,57), (65,45), (95,35), (125,35) |
+
+The required calculations include absolute change, relative change, rate of change, acceleration, persistence, reversal, recurrence and deviation from historical ranges.
+
+These should be calculated for relationships as well as individual objects.
+
+**Optimal means:** NumPy array differencing, rolling-window calculations and descriptive statistics. Complex time-series forecasting is unnecessary at this stage.
+
+### C. Changing relationships
+
+This is where sparse matrix multiplication becomes particularly valuable.
+
+From a single reporting-profile–issuer matrix, two additional networks can be calculated.
+
+```mermaid
+flowchart TD
+    B["Reporting profiles × Issuers<br/>Original participation matrix B"]
+    I["Issuer × Issuer<br/>BᵀB<br/>Number of shared reporting profiles"]
+    P["Profile × Profile<br/>BBᵀ<br/>Number of shared issuers"]
+    B --> I
+    B --> P
+```
+
+Repeating these calculations across successive time windows exposes:
+
+| Relationship | Information exposed |
+|---|---|
+| Issuer–issuer | Companies becoming increasingly connected |
+| Profile–profile | Reporting profiles exhibiting increasingly similar behaviour |
+| Purchase–purchase | Shared purchasing relationships |
+| Sale–sale | Shared selling relationships |
+| Purchase–sale | Differentiated activity across issuers |
+| Owner–issuer | Changes associated with reported ownership categories |
+| Magnitude–issuer | Relationships specific to larger or smaller transactions |
+
+Cross-multiplying the purchase and sale matrices also exposes directional relationships that same-side comparisons cannot.
+
+**Optimal means:** SciPy sparse matrix multiplication, supplemented by Python sets or bitsets to recover exact participant membership.
+
+### D. Structural formation, dissolution and reorganisation
+
+Compare the networks at successive points in time.
+
+<!-- Original network diagram represented in Mermaid. -->
+
+```mermaid
+graph LR
+    A --- B
+    A --- C
+    B --- C
+    D --- E
+    D --- F
+    E --- F
+    B --- D
+    C --- F
+    A -.- F
+    linkStyle 0,1,2,3,4,5 stroke:#888888,stroke-width:2px
+    linkStyle 6,7 stroke:#36865d,stroke-width:3px
+    linkStyle 8 stroke:#c17b62,stroke-width:2px,stroke-dasharray:5 4
+```
+
+- New relationship: B–D, C–F
+- Persistent relationship: A–B, A–C, B–C, D–E, D–F, E–F
+- Dissolved relationship: A–F
+
+Illustrative structural reorganisation between two observation windows.
+
+For each relationship, calculate its previous state, current state, change in strength, change in membership and historical persistence.
+
+For groups of relationships, expose:
+
+- Formation and dissolution of communities.
+- Increasing or decreasing internal connectivity.
+- Merging and splitting of previously distinct groups.
+- Emergence or disappearance of bridging relationships.
+- Changes in the objects occupying central positions.
+
+Pairwise relationships alone are insufficient. Three companies might share buyers pairwise without any buyer participating in all three. Exact group membership must remain retrievable.
+
+**Optimal means:** sparse matrix differencing, set intersections, connected-component analysis and, where useful, weighted community detection. Higher-order shared membership can be investigated using bitsets or closed frequent-itemset mining.
+
+Community detection should provide an additional representation, not an authoritative classification of the data.
+
+### E. Temporal synchronisation
+
+The previous Warner Bros Discovery finding illustrates why the pipeline also needs to calculate temporal relationships.
+
+| Calculation | Information exposed |
+|---|---|
+| Shared issuer and transaction date | Synchronous activity |
+| Shared issuer and publication date | Synchronous disclosure |
+| Transactions within short intervals | Near-synchronous behaviour |
+| Disclosure delay distribution | Separation of activity from visibility |
+| Recurring temporal relationships | Repeated behavioural patterns |
+
+These calculations distinguish sustained structural movement from concentrated events.
+
+**Optimal means:** SQLite grouping and indexed date-range queries. No dedicated graph or time-series engine is required.
+
+### F. Intersections between forms of change
+
+This is potentially the highest-yield analytical operation.
+
+The pipeline needs to make it possible to identify instances where different measurements change together, or apparently contradict one another.
+
+| Intersection | Potential discovery |
+|---|---|
+| Stable participation + increasing connectivity | Internal structural consolidation |
+| Declining participation + rising transaction magnitude | Changing financial concentration |
+| Stable relationship strength + complete membership turnover | Replacement of the constituent actors |
+| Increasing buying + declining selling | Directional asymmetry |
+| Increasing overlap + weak trade-date overlap | Disclosure-driven convergence |
+| Community formation + changing financing activity | Potentially related economic developments |
+
+However, the pipeline should not hard-code these particular combinations as the only interesting ones.
+
+The underlying measurements need compatible identifiers and temporal coordinates so that the agent can intersect them in ways not anticipated during pipeline development.
+
+**Optimal means:** joined analytical tables, vectorised filtering and sparse network queries.
+
+## 4. Computational feasibility — measured against the actual database
+
+I constructed the binary participation matrices and calculated both issuer–issuer and profile–profile networks for eleven non-overlapping three-month windows, separating purchases and sales.
+
+| Metric | Value |
+|---|---:|
+| Disclosures processed | 34,821 |
+| Network snapshots | 22 |
+| Issuer-pair observations | 1,555,574 |
+| Matrix calculation time | 0.078 s |
+
+The measured duration covers sparse matrix construction and multiplication after data extraction and date parsing. It excludes normalisation, further analysis, storage and report generation.
+
+The calculation also exposed an interesting structural observation.
+
+**Issuer pairs sharing at least one reporting buyer**
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | Connected issuer pairs |
+|---|---:|
+| May 24 | 34290 |
+| Aug 24 | 50290 |
+| Nov 24 | 58255 |
+| Feb 25 | 46136 |
+| May 25 | 61918 |
+| Aug 25 | 103891 |
+| Nov 25 | 73962 |
+| Feb 26 | 78291 |
+| May 26 | 77934 |
+| Aug 26 | 243972 |
+| Nov 26 | 45342 |
+
+The number of connected issuer pairs increased more than threefold in the summer of 2026 before contracting by approximately 81% in the following window.
+
+Given the previous findings concerning prolific reporting profiles, this may reflect portfolio breadth rather than economically meaningful convergence. Nevertheless, it illustrates how a relatively trivial calculation exposes an additional object for investigation: **the changing connectivity of the entire disclosure network.**
+
+It also illustrates why raw connectivity must be accompanied by concentration and membership measurements.
+
+## 5. How relationships should be measured
+
+A raw shared-participant count should not be the only representation of relationship strength.
+
+| Measure | Purpose |
+|---|---|
+| Shared participant count | Absolute relationship strength |
+| Jaccard similarity | Overlap relative to combined membership |
+| Cosine similarity | Overlap adjusted for the size of both participant sets |
+| Directional overlap | Whether one object's participants form a subset of another's |
+| Membership turnover | Whether the same participants constitute the relationship |
+| Degree-adjusted overlap | Whether connectivity exceeds that expected from participant activity and issuer popularity |
+| Leave-one-profile-out change | Dependence on an individual participant |
+
+These should remain separate measurements rather than being compressed into a composite relationship score.
+
+The database contains substantial concentration: Ro Khanna's reporting profile alone accounts for approximately 37.1% of raw disclosure rows.
+
+A network constructed without accounting for such concentration could primarily represent the portfolios of prolific reporting profiles rather than broader patterns of behaviour.
+
+## 6. Optimal computational toolset
+
+| Tool | Function | Status |
+|---|---|---|
+| SQLite | Canonical evidence store, joins and indexed retrieval | Essential |
+| NumPy | Time-series calculations and vectorised transformations | Essential |
+| SciPy Sparse | Network construction, multiplication and structural differencing | Essential |
+| Python sets and bitsets | Exact membership, turnover and higher-order relationships | Essential |
+| pandas | Normalisation and inspectable analytical tables | Useful |
+| NetworkX | Selected network measurements and community discovery | Conditional |
+| igraph / Leiden | More extensive community analysis | Conditional |
+| Graph database | Persistent graph infrastructure | Unnecessary at current scale |
+| Embedding models | Semantic interpretation of discovered objects | Optional research tool |
+| LLM | Hypothesis discovery and semantic interpretation | Research layer |
+
+The computational bottleneck is not the size of the database. It is selecting representations that expose the greatest amount of useful information without overwhelming the researcher.
+
+## 7. What needs to be persisted
+
+The most important engineering decision is determining which analytical representations should exist as reusable outputs.
+
+```text
+Analytical outputs
+│
+├── Normalised disclosure table
+│   └── Original evidence and stable identifiers
+│
+├── Object time series
+│   ├── Participation
+│   ├── Breadth
+│   ├── Magnitude
+│   └── Concentration
+│
+├── Temporal incidence matrices
+│   ├── Reporting profile × issuer
+│   ├── Purchase relationships
+│   └── Sale relationships
+│
+├── Relationship measurements
+│   ├── Strength
+│   ├── Similarity
+│   ├── Membership
+│   └── Persistence
+│
+├── Structural change register
+│   ├── New relationships
+│   ├── Dissolved relationships
+│   ├── Strengthening and weakening
+│   ├── Membership replacement
+│   └── Group formation and reorganisation
+│
+└── Evidence retrieval
+    ├── Constituent objects
+    ├── Supporting disclosures
+    ├── Historical states
+    └── Alternative temporal perspectives
+```
+
+Given the measured performance, there is little justification for permanently storing every possible projection, intersection or network measurement.
+
+Persist the fundamental representations and the frequently used calculations. Generate specialised representations on demand.
+
+## 8. Important methodological constraints
+
+Direct inspection of the database identified several constraints that the engineering must accommodate.
+
+| Observed limitation | Required treatment |
+|---|---|
+| 4,799 disclosures lack a ticker | Do not use tickers as the sole issuer identifier |
+| Some issuer names have inconsistent tickers | Preserve original identifiers and record reconciliation decisions |
+| Transaction values are reported in ranges | Preserve intervals rather than invent exact values |
+| Four publication dates use relative labels | Resolve against capture context or flag uncertainty |
+| Only one collection snapshot exists | Do not claim contemporaneous historical observation |
+| Reported owner is a category | Do not assume it identifies a particular decision-maker |
+| No complete holdings records | Do not infer net exposure or portfolio positions |
+| Recent transaction dates may have incomplete reporting | Distinguish missing observations from inactivity |
+
+The database was inspected read-only and remains unmodified.
+
+## 9. What should actually be implemented next?
+
+I would reduce the immediate engineering task to four computational stages.
+
+```mermaid
+flowchart TD
+    A["1. Normalisation<br/>Construct a canonical disclosure table with reconciled identities, dates, ownership categories, transaction types and value intervals."]
+    B["2. Temporal representation<br/>Construct sparse incidence matrices at monthly resolution, permitting aggregation into alternative observation windows."]
+    C["3. Structural calculations<br/>Calculate object trajectories, relational projections, changes in relationships, participant turnover, concentration and network reorganisation."]
+    D["4. Inspectable outputs<br/>Expose the resulting structures in machine-queryable form, with access to their constituent relationships and original evidence."]
+    E["Engineering boundary<br/>Agentic research begins here."]
+    A --> B --> C --> D --> E
+```
+
+Retain exact dates beneath the monthly representations. When aggregating binary monthly matrices into longer windows, take their union rather than summing monthly participation counts.
+
+The choice of monthly resolution and sparse incidence matrices is my proposed engineering approach, not an established user requirement. The network calculations have been benchmarked, but the comparative intellectual yield of different community detection and structural discovery methods remains to be established.
+
+## 10. The central engineering insight
+
+The pipeline does not need to contain a separate analytical subsystem for every conceivable research question.
+
+A relatively small number of fundamental mathematical representations can generate a very large number of analytical perspectives.
+
+```text
+Normalised evidence
+        │
+        ▼
+Temporal sparse incidence matrices
+        │
+        ├── Object trajectories
+        ├── Relationship trajectories
+        ├── Changes in trajectories
+        ├── Network topology
+        ├── Membership turnover
+        ├── Structural formation
+        ├── Structural dissolution
+        └── Structural reorganisation
+                │
+                ▼
+        Agentic hypothesis discovery
+```
+
+**The optimal engineering solution is not necessarily to calculate everything. It is to construct the smallest set of intermediate representations from which almost anything relevant can be calculated cheaply.**
+
+That would maximise the agent's freedom to discover hypotheses whilst minimising infrastructure, computational cost and analytical assumptions imposed during pipeline development.
