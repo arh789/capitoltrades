@@ -1,16 +1,43 @@
 """Portable, read-only analysis of a Capitol Trades collector snapshot."""
 import argparse
+from contextlib import closing
 from dataclasses import dataclass
+from datetime import datetime
 from functools import lru_cache
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import sqlite3
 
 import numpy as np
 import pandas as pd
 from scipy import sparse
 
-from trajectory import parse_date, read_snapshot
+def parse_date(display):
+    cleaned = " ".join(display.split()).replace("Sept ", "Sep ")
+    try:
+        return datetime.strptime(cleaned, "%d %b %Y").date()
+    except ValueError:
+        return None
+
+
+def read_snapshot(path):
+    """Read and verify the latest complete collection in one read transaction."""
+    uri = path.resolve().as_uri() + "?mode=ro"
+    with closing(sqlite3.connect(uri, uri=True)) as db:
+        db.row_factory = sqlite3.Row
+        db.execute("BEGIN")
+        run = db.execute("SELECT * FROM collection_runs ORDER BY id DESC LIMIT 1").fetchone()
+        if not run or run["status"] != "successful" or run["page_limit"] is not None:
+            raise ValueError("A successful full collection is required")
+        records = db.execute("SELECT trade_id, detail_url, payload FROM trades ORDER BY trade_id")
+        rows = [(trade_id, (url, payload)) for trade_id, url, payload in records]
+
+    digest = sha256(json.dumps(rows, ensure_ascii=False).encode()).hexdigest()
+    if digest != run["sample_sha256"] or len(rows) != run["advertised"] or len(rows) != run["distinct_ids"]:
+        raise ValueError("Source does not match full-run snapshot; use a matching preserved database")
+    return rows, dict(run)
 
 
 @lru_cache(maxsize=256)
