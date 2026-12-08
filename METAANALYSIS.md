@@ -6041,3 +6041,147 @@ CAPITOL TRADES
 The file documents a progressive expansion of economic understanding accompanied by a progressive compression of the methodology required to acquire it.
 
 This is a qualitative semantic map of the journal, not an embedding-derived network. I also identified two sections titled *Supervised research: structural discovery and hypothesis analysis*; they have been treated as one thematic branch rather than separate methodological developments.
+
+
+## 2026-12-08 — Portfolio publication lessons from Dan John and CreepyTok
+
+**User**
+
+inspect the portfolio site dan john and creepytok pages. if an additional page on this thread were to be made, what rules and lessons do these two existing pages teach?
+
+**ChatGPT**
+
+The [Dan John page](https://decrepitfilth.art/art/dan-john-youtube-playlist-semantic-network-analysis) provides the stronger editorial and layout precedent, whilst the [CreepyTok page](https://decrepitfilth.art/art/tiktok-video-analysis-with-python) provides the stronger precedent for explaining how human-supervised questioning produces a transferable analytical methodology.
+
+A Capitol Trades page should combine these strengths rather than reproduce the metaanalysis chronologically.
+
+## 1. What the existing pages teach
+
+| Design principle | Dan John | CreepyTok |
+|---|---|---|
+| Reader's entry point | A tangible benefit: reducing 382 videos to five | A recognisable creative production problem |
+| Central discovery | An implicit programme-generating grammar | A recurring operation across different video subjects |
+| Analytical progression | Objects → relationships → underlying framework | Comparison → semantic structure → production rule |
+| Compression | Minimum sufficient viewing set | Transferable creative rule |
+| Human supervision | Selection, interpretation and methodological correction | Iterative questioning and contrastive analysis |
+| Evidence | Interactive network and source-linked records | Contrasting examples and direct video inspection |
+| Technical credibility | Executable code paired with results | Documented pipeline and measured proof of concept |
+
+Both pages demonstrate that the technical work matters because of **what it makes discoverable**, not because of its computational sophistication. [Original citation references: turn555906view1, turn573810view0, turn573810view2]
+
+## 2. Rules for the Capitol Trades page
+
+| Rule | Application |
+|---|---|
+| Lead with the discovery | Present the inferred economic structure before explaining the pipeline. |
+| Establish scale immediately | Show disclosure counts, reporting profiles, analytical observations and temporal coverage. |
+| Separate subject from purpose | Congressional trading is the subject; discovering consequential structures is the transferable methodology. |
+| Preserve the strongest intellectual turning points | Show how attention moved from trajectories to concentration, asymmetry and contradiction. |
+| Demonstrate rather than describe | Use actual transaction patterns, historical comparisons and supporting disclosures. |
+| Make methodological corrections visible | Explain why the initial approach missed important structures and how human questioning corrected it. |
+| Separate engineering from interpretation | Show the computational instrument, agentic investigation and human judgement as distinct functions. |
+| End with methodological compression | Demonstrate how a lengthy investigation yielded three high-value analytical questions. |
+| Preserve inspectability | Provide appropriate data extracts, code, methodology and supporting evidence. |
+
+## 3. The principal editorial lesson
+
+The Dan John page explicitly reverses the research chronology, presenting the discovery before documenting the experiments that produced it. CreepyTok shows how successive questions transformed a descriptive analysis into a reusable operation. [Original citation references: turn573810view3, turn573810view0]
+
+Capitol Trades should follow the same logic.
+
+<!-- Original side-by-side visual converted to a Markdown table. -->
+
+| Research chronology | Publication hierarchy |
+|---|---|
+| Collect disclosures | Economic insight |
+| ↓ | ↓ |
+| Develop pipeline | Supporting evidence |
+| ↓ | ↓ |
+| Discover fragments | Discovery methodology |
+| ↓ | ↓ |
+| Economic insight | Engineering and reproducibility |
+
+The metaanalysis is the record of acquiring knowledge. The page should be an efficient means of transferring that knowledge.
+
+## 4. The equivalent intellectual product
+
+<!-- Original visual cards converted to Markdown. -->
+
+**Dan John**
+
+**382 videos → 5 videos**
+
+Discover the underlying programme-design grammar.
+
+**CreepyTok**
+
+**100 videos → 1 generative operation**
+
+Make the viewer reinterpret what they are seeing.
+
+**Capitol Trades**
+
+**36,306 disclosures → 3 analytical questions**
+
+Concentration · Asymmetry · Contradiction
+
+Discover the larger economic structure represented by changing financial behaviour.
+
+This is the strongest connection between the three projects: **expansion of the analytical space followed by compression of the resulting understanding.**
+
+## 5. Proposed page structure
+
+```text
+CAPITOL TRADES
+│
+├── Opening
+│   ├── Compelling economic question
+│   ├── Core discovery
+│   └── Dataset scale
+│
+├── What emerged
+│   ├── Concentration
+│   ├── Asymmetry
+│   ├── Contradiction
+│   └── Inferred economic structure
+│
+├── Explore the evidence
+│   ├── Capital allocation
+│   ├── Winners and losers
+│   └── Changing trajectories
+│
+├── How the discovery was made
+│   ├── Initial analytical limitations
+│   ├── Human interventions
+│   ├── Methodological turning points
+│   └── Three-question compression
+│
+├── Engineering
+│   ├── Computational pipeline
+│   ├── Codex–ChatGPT–human relationship
+│   └── Reusable analytical representations
+│
+└── Research artefacts
+    ├── Code
+    ├── Data
+    ├── Methodological record
+    └── Research boundaries
+```
+
+## 6. What makes this page distinctive?
+
+The Dan John project demonstrates **structural discovery within a corpus**.
+
+CreepyTok demonstrates **the extraction of generative rules from contrasting observations**.
+
+Capitol Trades demonstrates **the discovery of consequential hypotheses through concentration, asymmetry and contradiction between changing structures**.
+
+That is its distinctive contribution to the wider portfolio.
+
+I would adopt the Dan John page's discovery-first hierarchy, navigable sections and deferred technical evidence, without automatically replicating its network explorer. The presentation should be determined by the economic relationships we need to expose.
+
+This assessment is based on the published page content and documented interactive functionality, rather than a rendered desktop and mobile visual audit.
+
+**The page should demonstrate a research methodology through an economic investigation, rather than simply present an economic investigation that happened to use Python and AI.**
+
+<!-- Archival note: original chat citation identifiers are retained; their underlying source URLs were not available during this archival operation. The two published page links above remain usable. -->
