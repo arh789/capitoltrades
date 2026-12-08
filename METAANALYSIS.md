@@ -5853,3 +5853,191 @@ what is in each box?
 - Aggregate economic growth versus broad structural economic deterioration.
 
 **Concentration reveals where capital is going. Asymmetry reveals what is being favoured and what is being abandoned. Contradiction reveals the underlying economic tensions.**
+
+
+## 2026-12-08 — Semantic map of the accumulated metaanalysis
+
+**User**
+
+semantically map the metaanalysis file
+
+**ChatGPT**
+
+The current [METAANALYSIS.md](https://github.com/arh789/capitoltrades/blob/main/METAANALYSIS.md) contains 5,856 lines. Its semantic structure centres on two interconnected problems: **discovering emerging economic phenomena and engineering an instrument that facilitates their discovery.**
+
+```text
+CAPITOL TRADES
+│
+├── CENTRAL RESEARCH QUESTION
+│   └── Where is government attention moving
+│       before that direction is widely recognised?
+│
+├── ENGINEERING
+│   │
+│   ├── Raw evidence
+│   │   ├── Reporting profiles
+│   │   ├── Issuers
+│   │   ├── Transactions
+│   │   ├── Ownership
+│   │   ├── Financial magnitude
+│   │   └── Temporal information
+│   │
+│   ├── Analytical transformation
+│   │   ├── Temporal sparse matrices
+│   │   ├── Object trajectories
+│   │   ├── Relationship trajectories
+│   │   ├── Membership turnover
+│   │   └── Structural reorganisation
+│   │
+│   └── Engineering boundary
+│       ├── Correctness
+│       ├── Composability
+│       ├── Reproducibility
+│       └── Observability
+│
+├── METHODOLOGICAL DEVELOPMENT
+│   │
+│   ├── Identified biases
+│   │   ├── Issuer-first selection
+│   │   ├── Purchase-led interpretation
+│   │   ├── Predefined objects
+│   │   ├── Aggregation
+│   │   ├── Defensibility
+│   │   ├── Premature completion
+│   │   └── Overengineering
+│   │
+│   ├── Resolution
+│   │   ├── Separate engineering from research
+│   │   ├── Separate discovery from validation
+│   │   ├── Preserve the possibility space
+│   │   └── Retain human control over scope
+│   │
+│   └── Division of responsibility
+│       ├── Codex ──── Computational instrument
+│       ├── ChatGPT ── Hypothesis discovery
+│       └── Human ──── Strategic judgement
+│
+├── ANALYTICAL METHODOLOGY
+│   │
+│   ├── Trajectory
+│   │   ├── Emergence
+│   │   ├── Persistence
+│   │   ├── Acceleration
+│   │   ├── Reversal
+│   │   └── Dissolution
+│   │
+│   ├── Concentration
+│   │   └── Where is capital accumulating?
+│   │
+│   ├── Asymmetry
+│   │   └── What is favoured relative to what?
+│   │
+│   └── Contradiction
+│       └── What underlying tensions emerge?
+│
+├── EMPIRICAL FRAGMENTS
+│   │
+│   ├── Positive disclosure patterns
+│   │   ├── Government debt
+│   │   ├── Municipal financing
+│   │   ├── Essential resources
+│   │   ├── Essential services
+│   │   └── Selected technological infrastructure
+│   │
+│   ├── Negative disclosure patterns
+│   │   ├── Restaurants
+│   │   ├── Retail
+│   │   ├── Household consumption
+│   │   ├── Financial intermediation
+│   │   └── Selected corporate incumbents
+│   │
+│   └── Systemic changes
+│       ├── Contracting investment breadth
+│       ├── Increasing selectivity
+│       ├── Financial concentration
+│       └── Defensive allocation
+│
+├── EMERGING ECONOMIC STRUCTURE
+│   │
+│   ├── Economic necessity
+│   │   ├── Energy
+│   │   ├── Water
+│   │   ├── Healthcare
+│   │   ├── Education
+│   │   └── Transportation
+│   │
+│   ├── Commercial profitability
+│   │   ├── Effective demand
+│   │   ├── Household purchasing power
+│   │   ├── Corporate earnings
+│   │   └── Private investment returns
+│   │
+│   └── Structural tensions
+│       ├── Production vs consumption
+│       ├── Necessity vs profitability
+│       ├── Investment vs risk appetite
+│       ├── Public debt vs private activity
+│       └── Aggregate growth vs economic health
+│
+├── CENTRAL ECONOMIC HYPOTHESIS
+│   │
+│   └── Concentrated economic expansion
+│       alongside broad structural deterioration
+│       │
+│       ├── Narrowing sources of growth
+│       ├── Weakening commercial opportunities
+│       ├── Defensive capital allocation
+│       └── Increasing dependence on the state
+│           ├── Financing
+│           ├── Essential service provision
+│           ├── Infrastructure
+│           └── Investment risk underwriting
+│
+├── HISTORICAL ANALOGIES
+│   ├── Late Roman Empire
+│   ├── Habsburg Spain
+│   ├── Dutch Republic
+│   ├── Late Qing China
+│   ├── Soviet Union
+│   ├── Japan
+│   └── Contemporary China
+│
+└── RECURSIVE INVESTIGATION
+    ├── Ingest new evidence
+    ├── Recalculate trajectories
+    ├── Examine concentration
+    ├── Examine asymmetry
+    ├── Examine contradiction
+    ├── Reconstruct emerging structures
+    ├── Revise hypotheses
+    └── Investigate government attention
+```
+
+## Semantic evolution
+
+| Epoch | Dominant object of interest |
+|---|---|
+| 1 | Congressional transactions |
+| 2 | Objects with trajectory |
+| 3 | Changing relationships |
+| 4 | Emerging structural change |
+| 5 | Consequential hypotheses |
+| 6 | Separation of engineering and research |
+| 7 | Economic differentiation |
+| 8 | Economic necessity versus commercial profitability |
+| 9 | Aggregate growth versus structural economic deterioration |
+| 10 | Methodological compression through concentration, asymmetry and contradiction |
+
+## The two semantic centres
+
+**Economic:**
+
+> The economy may continue growing in aggregate whilst becoming increasingly concentrated, less commercially attractive across broad sectors, and more dependent on public financing to sustain essential functions.
+
+**Methodological:**
+
+> Trajectory is the foundational measurement. Concentration, asymmetry and contradiction are the mechanisms through which that measurement acquires explanatory value.
+
+The file documents a progressive expansion of economic understanding accompanied by a progressive compression of the methodology required to acquire it.
+
+This is a qualitative semantic map of the journal, not an embedding-derived network. I also identified two sections titled *Supervised research: structural discovery and hypothesis analysis*; they have been treated as one thematic branch rather than separate methodological developments.
