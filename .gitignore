@@ -1,0 +1,21 @@
+# Captured disclosures and derived SQLite data (kept locally)
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+
+# Generated dashboard, reports and manifests
+/dashboard.html
+/profile_changes.md
+/trajectory_run.json
+/profile_changes_run.json
+
+# Notebook, Python and local environment state
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example

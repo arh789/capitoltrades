@@ -1,0 +1,672 @@
+**Can publicly disclosed congressional trades help us identify where government attention is moving before that direction is widely recognised?** That’s the project’s central question. Pelosi was the starting point; the thing we’re trying to identify is **the next policy area worth watching**, not the next politician or stock.
+
+The key distinction is between **early government attention** and **broad public recognition**. Suppose a committee has quietly begun discussing a supply-chain issue. Several congressional households then disclose unusual trades in companies exposed to it. Weeks later, the issue receives sustained national coverage. The trades didn’t precede government attention—but they may have helped an observer recognise its **significance** early. That would count, *if the disclosures added something the committee record and existing coverage didn’t already tell us*.
+
+The first test should therefore be: **standing on a particular date, would we have put a different issue on the watchlist because of the trades?** Compare two watchlists built from information available that day: one using public policy activity and news alone, the other adding disclosed trades. Start the clock when a disclosure became publicly available, not when the trade occurred. Then compare which list identified later increases in policy attention earlier, including false alarms and important developments both lists missed.
+
+That changes what success looks like. **A stock need not rise, a politician need not outperform, and no misconduct need be established.** Success is that the disclosures repeatedly help us notice an emerging government priority sooner than we otherwise would.
+
+**Trajectory is a change in behaviour over time relative to a baseline.** A stock that appears in 100 disclosures every quarter is highly active but may have no trajectory. A group of issuers that goes from one reporting profile to five, across several dates, may have an emerging trajectory despite far fewer trades.
+
+The first question is **what is moving**: one reporting profile’s behaviour, participation in one issuer, or participation across issuers exposed to the same issue. Ten purchases by one profile can establish a change in *that profile’s* behaviour. They do not establish that interest is spreading across Congress.
+
+| Factor | What to measure | What it distinguishes |
+|---|---|---|
+| **Direction and magnitude** | Changes in distinct buyers, distinct sellers, and total participating profiles across comparable periods. Keep buys and sells separate. | More buying, more selling, or more activity on **both** sides. The last can matter for detecting attention without implying agreement. |
+| **Change relative to normal** | Compare an issuer or group with its own history and with its share of all active reporting profiles. Report the count alongside the percentage. | An issuer gaining participation versus simply appearing in a busy filing period. A rise from one profile to two is a doubling, but still only one additional profile. |
+| **Breadth and concentration** | Count distinct profiles, issuers, and trade dates. Check whether the pattern survives removing the most active profile. | A widespread shift versus repeated trades by one filer, or a single corporate event affecting many holders. |
+| **Persistence and pace** | Identify when the change first appeared, whether it continued, accelerated, reversed, or disappeared. Check that moving the window boundary doesn’t erase it. | An emerging or sustained trajectory versus a one-off spike or an arbitrary quarter-end effect. |
+| **Novelty** | Distinguish new participants from returning ones, and an issuer new to a profile from one it trades routinely. | Interest spreading to new participants versus habitual activity. “New” means *not previously observed in this dataset*, not necessarily a first-ever trade. |
+| **Timing and visibility** | Compare the **trade date** with the **disclosure date**. Use the latter as the available proxy for when an observer could act on the signal. | Behaviour that changed together versus old, unrelated trades that merely became visible together. |
+
+The energy-financing example shows why these factors belong together. Across four windows, distinct buyer profiles rose **0 → 2 → 4 → 5**. In the final two windows, their share of all profiles reporting purchases rose from **4/70 (5.7%) to 5/48 (10.4%)**. Yet the number of issuers bought **fell from three to two**. The precise finding is therefore: **buying spread to a larger share of reporting profiles but concentrated in fewer issuers**. Calling that simply “rising interest in energy” loses the most useful part of the observation.
+
+For the project’s central question, there is one further test that **the trade data alone cannot answer**: *when the pattern first became visible, would it have changed the watchlist compared with what public hearings, agency notices, corporate announcements, and news already indicated?* A pattern can be a genuine **trading trajectory** and still have no value as an **early signal of government attention**. Both judgments should be reported separately.
+
+The core calculation is **how participation in an issuer or issue changes over time, relative both to its own history and to overall trading activity**. Trade counts alone won’t tell us that. Forty trades from one profile and one trade each from forty profiles are different trajectories.
+
+I’d calculate the following for **every issuer and every predefined issue group**, across the full available history. Use completed calendar months as the base unit, then combine them into three-month windows where monthly counts are sparse. Define the issue groups before ranking them; otherwise we risk constructing a theme around whichever trades already look interesting.
+
+| Calculation | How to calculate it | What it tells us |
+|---|---|---|
+| **1. Participation** | Count distinct buying profiles, selling profiles, and profiles on either side. For an issue group, count a profile once even if it traded several related issuers. Keep raw trade counts alongside these. | Is activity spreading across people, or is one person trading more often? |
+| **2. Share of activity** | `Buyer share = distinct profiles buying the object ÷ distinct profiles buying anything in the same period`. Calculate seller share separately. | Is the object gaining attention relative to the rest of the dataset? |
+| **3. Direction and pace** | Calculate the change in profile count and the **percentage-point change** in share from the previous window. Across successive windows, check whether that change is growing, shrinking, or reversing. | Is participation rising, falling, accelerating, or merely high and stable? |
+| **4. Departure from baseline** | Compare current count and share with their distribution in **earlier windows only**. Record prior active windows and the last time a comparable level occurred. Report “insufficient history” rather than treating a new issuer as historically inactive. | Is this genuinely unusual for the object, a recurring pattern, or its first observable appearance? |
+| **5. Breadth, novelty, and concentration** | Count newly observed, returning, and no-longer-active profiles; distinct issuers and trade dates; and the fraction of rows attributable to the largest filer. Recalculate without that filer. | Did the pattern broaden, or would it disappear if one filer or one instrument were removed? |
+| **6. Persistence and visibility** | Record the first window meeting a stated alert rule, how long it persists, and whether the classification survives a shifted window boundary. Calculate `publication date − trade date` and compare the pattern on both clocks. | Was this sustained behaviour, one burst, or several old trades disclosed together? When could an observer actually have noticed it? |
+
+**The energy-financing example shows why the calculations must stay separate.** Buyer profiles went from **4 to 5**, while all active buying profiles fell from **70 to 48**. Buyer share therefore rose from **5.7% to 10.4%**, or **+4.7 percentage points**. But the number of issuers bought fell from **3 to 2**. The defensible label is **“rising buyer participation, narrowing issuer breadth.”** A single “momentum score” would hide that distinction.
+
+For a complete result, the output should be **one row per trajectory episode**, not one anecdote per theme: the object, dates, direction, baseline, peak, breadth, and reason it qualified or was flagged. Apply the same rules to every eligible object. Keep **one-off spike**, **no material movement**, and **insufficient evidence** distinct. For the watchlist, use publication date as the proxy for public visibility; don’t backdate an alert to the trade date or count a later confirmation as something known earlier.
+
+Finally, **identifying a trading trajectory and testing the project’s central question require different calculations**. The database can tell us *what changed and when it became visible*. To establish early-warning value, we must also calculate **how much earlier an issue was flagged by a watchlist using disclosures than by one using public information alone**, and count false alerts and missed developments in both. Without that comparison, we have a movement worth investigating—not evidence that the trades anticipated government attention.
+
+Use the existing SQLite database and pandas to **replay the disclosures one month at a time**. At each month-end, ask: *using only what had been disclosed by then, which issuers or issues had gained or lost participation, relative to their own history?* Repeating that calculation across the full dataset produces a list of episodes rather than a handful of examples.
+
+### 1. Build the dated trade table
+
+The [database](</D:/Sync/Python Projects/web scraping/capitoltrades/capitoltrades.sqlite>) has 36,306 records: 18,498 buys, 17,670 sells, 121 exchanges, and 17 receipts. Extract one row per `trade_id` with the reporting profile, reported owner, issuer, transaction type, trade date, and publication date. Keep exchanges and receipts separate from discretionary buys and sells; a `BUY` or `SELL` label alone also doesn’t rule out a corporate action.
+
+Use **publication date** for the watchlist and **trade date** for a second view of when behaviour occurred. The source stores display text, including values like `Today`. Resolve those only when the capture date and site timezone establish the date; otherwise flag them. Don’t silently substitute trade date. The backfill is a retrospective snapshot, so publication date is a proxy for public availability, not proof of the precise moment a record first appeared.
+
+### 2. Calculate participation using sets, not sums of monthly counts
+
+For each issuer or **predefined** issue group, take two adjacent, non-overlapping windows—say, the latest three completed months and the three before them. For each window, build the set of profiles reporting a buy in that object. Separately build the set reporting **any** buy across the dataset. Repeat for sells.
+
+| Measure | Calculation |
+|---|---|
+| Buyer count | Number of distinct profiles in the object’s buyer set |
+| Buyer share | Object’s buyer count ÷ number of distinct profiles buying anything in the same window |
+| Direction | Current buyer share minus previous buyer share, in percentage points; report the change in count alongside it |
+| Who entered or left | Set differences: `current − previous` and `previous − current`. An entrant is *first observed* only if absent from **all** earlier windows. |
+| Breadth and concentration | Count distinct issuers and trade dates; calculate the largest filer’s fraction of rows. Remove that filer and recalculate the trend. |
+| Disclosure lag | For each dated trade, `publication date − trade date`. Compare the distribution of lags and the result on the two clocks. |
+
+The deduplication matters: someone buying two related issuers in each of three months is **one buyer** for that issue group over the window, not six. Likewise, a profile that both bought and sold belongs to both directional sets but is counted only once in total participation.
+
+### 3. Turn those measurements into episodes
+
+For each month-end, compare the measurements with **earlier history only**. Record the first departure from baseline, whether it persists, its peak, and when it reverses. Require a minimum history and enough distinct participants before assigning a label; otherwise report *insufficient evidence*. Set those rules before ranking results, and check whether the finding survives shifting the window boundary. Overlapping three-month windows share observations, so three consecutive flags are not three independent confirmations.
+
+The output is **one row per object per episode**: `object | direction | first observable alert | prior → current count and share | participants entering/leaving | issuer breadth | peak | status`. The existing energy example gives a useful check on the implementation: it should reproduce **4/70 → 5/48 buyers (+4.7 percentage points), while issuer breadth fell from 3 to 2**. If it reports simply “energy activity rose,” the calculation has discarded information we need.
+
+### 4. Test whether the trajectory was useful
+
+This last calculation requires evidence **outside** the trade database. Replay two watchlists on the same dates with the same number of available slots: one using public policy activity and news alone, one adding the trade signals. For issues both lists correctly flag before a predefined public-recognition event, calculate:
+
+`extra lead time = date first flagged without trades − date first flagged with trades`
+
+A positive result means the disclosures helped identify that issue earlier. Report separately the issues **only one list caught**, the false alerts, and the developments both missed. Evaluate on a later period not used to choose the rules. That answers the project’s question: not merely *“did trading move?”* but *“would seeing that movement have changed where we looked, early enough to matter?”*
+
+I’d build **one offline Python analysis script** beside [collect_trades.py](</D:/Sync/Python Projects/web scraping/capitoltrades/collect_trades.py>). The collector’s job is finished once it has preserved the disclosures. The new script’s job is to answer: **“At each month-end, using only disclosures available by then, what changed enough to warrant attention?”** It should never open Chrome, refresh data, or modify the source database.
+
+The proposed command would be:
+
+```powershell
+python trajectory.py run --db capitoltrades.sqlite --out trajectory.sqlite
+```
+
+I’d implement it in five stages.
+
+### 1. Turn the stored disclosures into a dated trade table
+
+Open the source SQLite database read-only, verify the successful full-run manifest and input hash, and unpack the JSON payload into pandas. Keep one row per `trade_id`, with the reporting profile, reported owner, issuer, transaction type, trade date, and publication date.
+
+Two details matter here. **The reporting politician is not necessarily the owner**, so those stay separate. And **publication date is not trade date**: an April purchase disclosed in November can enter the November watchlist, never the April one. Flag unresolved dates rather than guessing. Because the initial collection is a backfill, label its replay *reconstructed from displayed publication dates*, not a record of what our system actually observed on those historical days.
+
+### 2. Define the objects before looking for winners
+
+Run the same calculations at two levels:
+
+- **Every issuer** enters automatically. No hand-picked shortlist.
+- **Every defined policy issue** enters through a small, versioned issuer-to-issue mapping. An issuer can belong to more than one issue. Unmapped issuers remain in the issuer analysis, and the report states how much of the dataset the issue mapping covers.
+
+This is the step that prevents a repeat of the energy-financing mistake: a theme discovered by looking at the results can be recorded as a hypothesis, but it cannot then be presented as though the pipeline had independently predicted it.
+
+### 3. Replay every completed month-end
+
+At each cutoff, take the most recent three completed months and the three immediately before them. Build **sets of distinct reporting profiles** from the underlying rows in each window; don’t sum monthly unique counts. A person appearing in all three months still counts once.
+
+For each issuer or issue, calculate:
+
+| Measure | Python operation or rule |
+|---|---|
+| Buying and selling participation | Group by object and side; count unique profiles. Take the union of buyer and seller sets for total participation. |
+| Relative movement | Divide object buyers by all active buyers in that window. Subtract the prior window’s share in percentage points. Repeat for sellers. Keep raw counts alongside shares. |
+| Entrants, exits, and novelty | Compare current and prior sets. An entrant is *first observed* only if absent from all earlier windows for that object and side. |
+| Breadth and concentration | Count distinct issuers, profiles, and trade dates. Recalculate the change after removing the largest contributing profile from **both** windows. |
+| Timing | Compare trade-date and publication-date patterns; calculate disclosure lags. This distinguishes trades occurring together from old trades reported together. |
+
+Create a row even when a previously active object has **zero** current trades. Otherwise a decline from seven buyers to zero disappears from the output precisely when it becomes interesting. Keep zero observed activity distinct from missing data or insufficient history.
+
+### 4. Convert measurements into an episode register
+
+I would keep the measurements and the decision rules separate. A versioned rule should specify how much history is required, how many distinct profiles constitute support, what change counts as unusual against an **earlier-only** baseline, and what ends an episode. These thresholds are research choices, not facts; test them on an earlier period and freeze them before evaluating a later one.
+
+The first qualifying month opens an episode. Later months update its peak, breadth, and status rather than generating duplicate alerts. Store the **first alert date** separately from any **later confirmation date**. Overlapping windows can describe persistence but do not constitute independent confirmations.
+
+The useful outputs in `trajectory.sqlite` would be:
+
+- `monthly_metrics`: every eligible object at every cutoff, including quiet periods.
+- `episodes`: one row per movement, with its first alert, peak, direction, evidence, status, and contributing trade IDs available for inspection.
+- `analysis_runs`: source hash, mapping and rule versions, date coverage, exclusions, and completion status.
+
+**The acceptance test is already in hand.** The energy-financing group must reproduce **4/70 → 5/48 buying profiles, +4.7 percentage points, while issuer breadth falls from three to two**. A second test should insert a synthetic late disclosure and prove that it cannot change any watchlist dated before publication. The first establishes that the arithmetic works; the second establishes that the historical replay is honest.
+
+### 5. Test the research question separately
+
+The first four stages can identify **trading trajectories** now. They cannot, by themselves, establish that a trajectory anticipated government attention. For that, add a separately dated dataset of public policy activity, news, and predefined recognition events. Replay two equal-sized watchlists: **public evidence alone** versus **the same evidence plus trade signals**. Compare lead time, additional issues caught, misses, and false alerts on a held-out period.
+
+**What I’d build first:** stages 1–4, plus the two acceptance tests. The first deliverable should be a complete, inspectable register of **what moved, when an observer could have noticed, and why it was flagged**. That is useful on its own and gives the eventual early-warning test something concrete to evaluate.
+
+I used **descriptive statistics and fixed screening rules**, not a predictive model. The dashboard measures how disclosed trading participation changed; it does not estimate the probability that government attention will follow.
+
+| Tool | What it measures |
+|---|---|
+| Rolling three-month comparisons | At each month-end, compares the latest three months with the preceding three. It counts distinct reporting profiles separately for buys and sells, so ten buys by one filer still count as one buyer. |
+| Participation shares | Divides an issuer’s or group’s distinct buyers by **all active buying profiles** in that window, and likewise for sellers. It reports both the raw counts and the percentage-point change. |
+| Historical median | Compares the current share with the median of earlier, non-overlapping three-month windows. This distinguishes “up since last quarter” from “above its own historical baseline.” |
+| Breadth and concentration | Counts issuers, entrants and exits, measures how much activity came from the busiest filer, and recalculates the share change with that filer removed from both windows. |
+| Timing and persistence | Measures the median delay between trade and disclosure, tracks how the share change evolves, and records when a movement first qualifies and when it stops. The replay uses publication dates so a late filing cannot create an earlier alert. |
+
+**The alert thresholds are research choices, not significance tests.** For example, with sufficient history, a rising flag requires at least three profiles in one of the windows, a current share above the historical median, and a rise of at least two percentage points. The buyer or seller count must also increase by at least two—or by one if the share rises at least four points. [Classification rules](</D:/Sync/Python Projects/web scraping/capitoltrades/trajectory.py:67>)
+
+The energy-financing example shows why the raw counts matter: **4/70 → 5/48** was a **4.7 percentage-point rise**, but only **one net additional buyer**. The pool of active buyers also shrank, and the number of issuers bought fell from three to two. The supported finding is *a larger share of reporting buyers, concentrated in fewer issuers*.
+
+I used Python’s standard library (`statistics.median`, sets and `Counter`) with SQLite. No regression model, hypothesis test, confidence interval or multiple-testing correction was used. The **99 November flags are therefore 99 candidates to inspect**, not 99 statistically significant discoveries.
+
+## 2026-12-08 — Statistical alternatives, selection pressures and whose trajectory is measured
+
+**User**
+
+what other tools could you have used? what options didn't you consider at all?
+
+**Codex**
+
+The most important tool I left out was a **benchmark for ordinary trading behaviour**. The dashboard tells us that 99 issuer-or-issue movements crossed a rule in November. It does not tell us whether 99 is unusually many, whether the particular issuers are unusual, or whether we would see much the same pattern from routine trading and filing schedules.
+
+### Other statistical tools I could have used
+
+| Tool | What it would tell us |
+|---|---|
+| **Fixed-cohort comparison** | Recalculate participation using only profiles active in **both** windows. In energy financing, buying went from 4 of 70 to 5 of 48. Did participation also rise among the same continuing filers, or did the changing pool of filers account for much of the rise? This is the first check I’d run on that example. |
+| **Randomised replay** | Shift each filer’s disclosure batches together across comparable dates, keeping the trades in each batch intact, then rerun the **whole** dashboard many times. Compare November’s 99 flags, the largest share changes, and episode lengths with what emerges when filers’ timing is no longer aligned. That tests for unusual alignment, not policy foresight. |
+| **Hierarchical modelling** | Estimate changes across issuers while allowing sparse issuers to borrow information from the wider dataset. A rise from one buyer to three would carry more uncertainty than a similarly sized percentage-point rise supported by dozens of buyers. This would give us uncertainty estimates rather than only pass/fail labels. [Stan’s partial-pooling example](https://mc-stan.org/learn-stan/case-studies/pool-binary-trials.html) |
+| **Change-point detection** | Look for the onset of a sustained shift without assuming that adjacent three-month windows are the right lens. For an early-warning dashboard, the important version uses only data available at each date; finding a convincing break *after seeing the full series* is an easier task. |
+
+### Options missing from the original design
+
+Looking back at the [project notes](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md>), **comparing public information alone against public information plus trades was already considered**. What was missing were other ways to define *what is moving*:
+
+- **Discover the issue instead of naming it in advance.** The dashboard can flag individual issuers, but it can recognise a shared theme only if we supplied the basket. A filer–issuer network could surface several otherwise unremarkable issuers repeatedly attracting the same new filers. We could then investigate what connects them, while checking that the overlap isn’t simply due to prolific filers or popular stocks. This is the biggest conceptual omission: **if the aim is to notice an unexpected government priority, requiring us to name it first limits what we can discover.** [Research on distinguishing unusual overlap in two-part networks](https://doi.org/10.1371/journal.pone.0269137)
+- **Look for rotation, not just rising totals.** Five buyers before and five after looks flat. If four previous buyers left and four different buyers arrived, the participant count conceals a substantial change. The pipeline already calculates entrants and exits, but turnover alone cannot trigger an alert. With dated committee assignments, we could also test whether the incoming profiles share a relevant responsibility.
+- **Try to disprove the policy interpretation.** Compare a flagged issue with similar issuers outside it, and check dated earnings, corporate actions or sector-wide moves. If the comparison group moved at the same time, the trade pattern may be genuine while the *government-attention explanation* is weak.
+
+**My priority would be the fixed-cohort check and the randomised replay first.** Both can use the existing database, and they answer the immediate question: *which current flags survive a credible alternative explanation?* Network discovery comes next because it answers a different, more ambitious question: *what might be moving that we never thought to put on the watchlist?*
+
+**User**
+
+given the choices made in the pipeline given the options available, what selection pressures does this reveal?
+
+**Codex**
+
+The strongest inference is that **I gave more weight to producing a finding we could verify than to discovering a pattern we didn’t already know how to describe**. The pipeline is good at answering “Why was this issuer flagged in November?” Its design was not selected by asking “Which method would have drawn our attention to an unexpected policy issue earliest?”
+
+The clearest evidence is the difference between **what earns a flag** and **what merely gets displayed afterward**:
+
+- **Net participation wins over participant identity.** If five buyers become five different buyers, the pipeline records the turnover but cannot flag it on that basis. If four buyers become five while the overall buying pool shrinks enough, it can flag that. The design treats *how many* as decisive and *who changed* as context—even though who changed might matter more to the political question.
+- **Predefined issues win over unexpected relationships.** Every issuer is screened, but several issuers can register as one issue only if we grouped them beforehand. That protects against inventing a theme after seeing the trades. It also means that several individually modest movements could collectively tell the most interesting story and never appear together on the dashboard.
+- **Magnitude wins over rarity or usefulness.** Qualifying movements are ranked by absolute percentage-point change. They are not ranked by how unlikely they are under ordinary filing behaviour, how much earlier they appeared than public news, or whether they would change what an analyst investigates. The first item on the screen is the largest qualifying shift—not necessarily the most informative one.
+
+There was also a selection pressure in **how I defined successful engineering**. Reproducing **4/70 → 5/48** and proving that a late disclosure cannot alter an earlier view gave us two clear pass/fail tests. Those were good choices: they establish correct arithmetic and an honest historical replay. But a pipeline could pass both tests perfectly **and never identify a government priority early**. The public-information-only comparison was [explicitly deferred](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md:139>), not passed.
+
+So the revealed preference was **auditability first, discovery second, predictive value still untested**. That was defensible for a first build. The risk is letting the dashboard redefine the research question: treating what is easiest to count and explain as what is most worth noticing.
+
+**User**
+
+what changes if we consider each individual a discrete entity within the dataset?
+
+**Codex**
+
+The question changes from **“Which issuers are attracting more buyers?”** to **“Which reporting profiles are changing their behaviour, relative to their own history—and where do those changes converge?”** The current pipeline knows who the filers are, but the things it flags are issuers and predefined issues. A person contributes to a count; their own trajectory cannot trigger an alert.
+
+The November public-energy-financing result shows why that matters. I checked the underlying disclosures:
+
+| Buying participation | June–August 2026 | September–November 2026 | Change |
+|---|---:|---:|---:|
+| Among everyone reporting buys in each window | 4 of 70 (5.7%) | 5 of 48 (10.4%) | +4.7 percentage points |
+| Among the **same 40 profiles** reporting buys in both windows | 4 of 40 (10.0%) | 5 of 40 (12.5%) | +2.5 percentage points |
+
+Following the individuals reveals what “one net additional buyer” conceals: **three continued buying in the group, two bought in it for the first time observed in this dataset, and one reported other purchases but no energy-financing purchase in the later window.** The increase survives the fixed-cohort check, but it is smaller. Neither newcomer was simply a newly active filer; both had already been reporting purchases elsewhere.
+
+Three things then become visible that an issuer ranking can miss:
+
+- **A first mover.** One profile departing from years of routine behaviour can be worth watching *before* enough other buyers appear to trigger an issuer alert. Conversely, a prolific filer making another routine purchase may add little information.
+- **Turnover without growth.** Five buyers can remain five while the people involved change completely. If the question is where political attention may be moving, *who entered and who left* can matter more than whether the total rose.
+- **Convergence across different issuers.** Several profiles might each depart from their own routines into different companies exposed to the same issue. No single stock needs to stand out. The object worth investigating is then the **shared direction of those individual changes**.
+
+I would keep both views. **Use the person-level view to detect departures; use the issuer and issue views to test whether those departures converge.** That changes the selection pressure: a signal earns attention because it is unusual *for the people involved*, not merely because an aggregate crossed a threshold.
+
+The observable entity is still a **reporting profile**, not necessarily the person who chose the trade: the disclosed owner may be self, spouse or joint. And distinct profiles are not automatically independent evidence of government attention; several households can respond to the same public news.
+
+**User**
+
+what trajectory are you principally tracking? the individual member of congress? their representative? the company they are buying / holding / selling?
+
+**Codex**
+
+**Of the three, the company is closest.** More precisely, the pipeline tracks **how many distinct congressional reporting profiles disclose buying or selling a given issuer over time**. It also tracks predefined groups of issuers, such as public energy financing. A “rising buy” flag means buying participation increased—not that the company’s price rose or that members now hold more of it.
+
+- **The member of Congress** identifies the reporting profile. The current dashboard counts that profile once per issuer, side and time window. It does not assign the member a personal trajectory.
+- **The owner or representative** is a separate question. The disclosure may identify the owner as self, spouse or joint; that does not establish who made the investment decision. The pipeline does not track a decision-maker or adviser.
+- **Holdings** are not measured. We observe disclosed buys and sells. No later sale in the dataset is not proof of continued ownership.
+
+My previous answer proposed **reversing the viewpoint**: instead of asking *“Who is moving into this issuer?”*, ask *“Where is this reporting profile moving relative to its own history?”* Both follow the same relationship from opposite ends. The current pipeline implements the first. The larger research question is whether several profiles changing direction together can reveal an emerging policy issue; that is not yet a measured outcome.
+
+## 2026-12-08 — Issuer-first bias and the problem it solves
+
+**User**
+
+what bias in your choices is now showing?
+
+**Codex**
+
+I showed an **issuer-first bias**: I treated companies as distinct entities with histories, but treated congressional filers as interchangeable units to count. That was a design choice, not something the data required.
+
+The clearest evidence is how I answered your question about individuals. I kept the energy-financing group fixed and asked, *“Which people account for its rise from four buyers to five?”* I did **not** start with each filer and ask, *“What changed in this person’s disclosures, and where does following that change lead—even if no issuer was flagged?”* I used the individual view to explain a result my dashboard had already selected. I didn’t give it an equal chance to discover a different result.
+
+That choice has a concrete consequence: five familiar buyers replaced by five entirely different buyers can register as no movement, while four buyers becoming five can earn a flag. The rule privileges **how many** over **who changed**. For a question about where *political* attention may be moving, the identity and responsibilities of the people entering or leaving may be more informative than the net count.
+
+The deeper bias is **anchoring on what I had already built**. The mistake wasn’t starting with issuers; that gives us a useful baseline. It was letting that baseline decide what counted as a trajectory in the first place. We have evidence that the issuer view works as designed. We do **not** yet have evidence that it is the best vantage point for your question.
+
+**User**
+
+what problem does that bias solve
+
+**Codex**
+
+The issuer-first bias solves a **comparison problem**: how do you turn thousands of disclosures from people with different trading habits into a watchlist without choosing a politician first or guessing anyone’s motive? Hold the issuer fixed and ask the same question each month: *Are more or fewer distinct profiles reporting purchases or sales?* That gives a reproducible answer and prevents ten purchases by one household from looking like ten households taking an interest.
+
+The anchoring solves a different problem **for me**: it gives me a clear test for when my work is done. I can verify that four buyers became five. I can’t verify from that count whether those five are the people whose changing behaviour would have told you something early. By treating the count as the main result, I can finish the engineering task while leaving the harder research question unresolved.
+
+The trade-off is precise: **treating filers alike makes their activity comparable, but your hypothesis is that differences between filers may carry the signal.** The bias helps answer “Is participation spreading?” It becomes a liability when the more informative question is “Who changed direction first, even though participation hasn’t spread yet?”
+
+## 2026-12-08 — Network discovery, the research question and the limits of the disclosure data
+
+**User**
+
+expand on 
+
+Network discovery comes next because it answers a different, more ambitious question: *what might be moving that we never thought to put on the watchlist?*
+
+**Codex**
+
+The current watchlist asks, **“Is participation changing in something we already know to track?”** Network discovery asks, **“Which people and issuers are becoming connected in a way they weren’t before?”** The difference is that a relationship can have a trajectory even when none of the individual companies does.
+
+Consider a hypothetical example—not a finding from the database:
+
+| Issuer | Profiles reporting purchases in the earlier window | Profiles reporting purchases in the later window |
+|---|---|---|
+| An electrical-equipment manufacturer | D, E | A, B |
+| A regional utility | F, G | B, C |
+| An engineering contractor | H, I | C, A |
+
+From the issuer dashboard, **every company went from two buyers to two buyers**. None qualifies for a rising-buy alert. There were six profile–issuer links before and six afterward. Even the total number of links tells you nothing changed.
+
+But look at *who bought what*. Previously, no buyer appeared against two of these issuers. Now **each pair of issuers shares a buyer**. Three profiles that were absent from this group now connect all three companies. Buying hasn’t spread to more people; fewer people are buying across more of the same names. **What moved was the overlap, not the volume.**
+
+That gives an analyst a question they didn’t need to formulate in advance: *Why are these three companies now appearing together in disclosures from these profiles?* Perhaps they share exposure to grid upgrades. Perhaps the households use similar investment strategies. Perhaps the overlap is ordinary for filers who buy dozens of securities. **“Grid upgrades” is a hypothesis to investigate after detecting the pattern—not a label the algorithm discovered, and not evidence of government intent.**
+
+For this project, I’d make a candidate earn its place on the watchlist in three ways:
+
+1. **Unusual for the people involved.** Is buying across these issuers a departure from each profile’s own disclosed history, or something those profiles routinely do? An infrequent filer entering two unfamiliar issuers can warrant a closer look than a prolific filer buying both again.
+2. **Unusual given how popular the issuers are.** If two companies are widely traded, shared buyers are expected. Compare the observed overlap with networks that preserve how many issuers each profile buys and how many buyers each issuer attracts. This separates “these names often appear together” from “these names appear together *more than those activity levels would lead us to expect*.” [Neal, Domagalski & Sagan describe this comparison.](https://arxiv.org/abs/2105.13396)
+3. **Visible early enough to have mattered.** Replay by **disclosure date**, record the first date the pattern was detectable, and keep the original membership—not the tidier cluster visible months later. Then ask what hearings, agency notices, corporate announcements or news already explained it on that date. A genuine trading pattern that merely echoes an established public story is not an early-warning success.
+
+This also puts the energy-financing example in perspective. We verified that participation changed **inside a basket we had already named**. The more demanding test is to remove that label and ask: *Would the disclosure relationships themselves have led us to investigate those issuers together? When? And what other groups would the same method have surfaced that came to nothing?* Rediscovering the known example would be useful; counting the false leads is what tells us whether the method deserves our attention.
+
+So the object I’d put on the watchlist is initially **neither a politician, a company, nor a policy prediction**. It’s a dated observation: *these profiles have begun disclosing trades across these issuers in a pattern that is unusual for both.* That gives us something specific to investigate before we decide what it means.
+
+**User**
+
+restate the question the project seeks to answer
+
+**Codex**
+
+**Can publicly disclosed congressional trades help us identify where government attention is moving before that direction is widely recognised?**
+
+The practical test is whether, using only what was public on a given date, adding trade disclosures to policy records and news would have put an emerging issue on the watchlist **earlier than those sources alone**.
+
+**User**
+
+how well is the current pipeline addressing that question? what are its strengths? what are its weaknesses? what has it failed to consider or take advantage of?
+
+what now wants to emerge?
+
+**Codex**
+
+**The pipeline is good at identifying changes in disclosed trading. It has not yet tested whether those changes help us recognise an emerging government priority earlier.** Those are different achievements. The first is useful; we don’t yet have evidence for or against the second.
+
+### What it does well
+
+It gives us a credible baseline. It screens every observed issuer, separates purchases from sales, counts distinct reporting profiles rather than treating repeat trades as independent people, and preserves the disclosures behind each result. It replays by **publication date**, not just trade date, so a purchase disclosed in November cannot create an April alert. The historical replay is still a reconstruction from a backfill, not a record of what we actually saw each day.
+
+The energy-financing example shows the value of that foundation. The headline increase was **4.7 percentage points**. Following the same 40 active buying profiles across both windows reduced it to **2.5 points**. A rise remained, but the changing population accounted for part of its apparent size. The pipeline preserved enough evidence to challenge its own headline.
+
+### What it misses—even with the data it already has
+
+I checked the November results for a concrete blind spot. Comparing June–August with September–November 2026:
+
+| Issuer | Profiles reporting sales | What changed underneath | Dashboard result |
+|---|---:|---|---|
+| Honeywell | 4 → 4 | All four earlier sellers were replaced by four different sellers | No alert |
+| Visa | 4 → 4 | All four earlier sellers were replaced by four different sellers | No alert |
+| NVIDIA | 8 → 8 | Four sellers continued; four left and four entered | No alert |
+
+These aren’t hypothetical. I found **14 November issuer-and-side results** with at least three profiles in each window, unchanged counts, some turnover, and no alert. That does **not** mean the dashboard missed 14 policy signals. It means it missed 14 opportunities to ask whether *who changed* mattered. The identities were in the data; the rule gave them no say over what reached the watchlist.
+
+There are two further limits:
+
+- **It can recognise only four issues by name.** Their baskets cover **1,406 of 36,060** replayed transactions, or **3.9%**. The remaining transactions are still screened by issuer, but the pipeline cannot propose that several of those issuers belong together. Nor does it test whether an apparent cluster is unusual given how often those profiles trade and how popular those issuers are.
+- **It has no independent measure of success on the research question.** The 99 November flags are a workload, not a hit rate. There is no dated comparison with what hearings, agency activity and news already showed; no measured lead time; and no count of emerging priorities the trading screen missed entirely. That comparison was [explicitly planned](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md:139>), but it hasn’t been run.
+
+### What now wants to emerge
+
+**A watchlist that can discover its own candidates—and a fair test of whether they deserved attention.** I would keep the issuer dashboard as the benchmark, not replace it.
+
+The next discovery step is to start from **a reporting profile changing its own behaviour**. Follow that change across issuers. Ask whether other profiles with different histories begin to overlap, whether that overlap is unusual, and whether ordinary explanations such as a filing batch or market-wide move account for it. The output should be a dated observation with supporting disclosures. A policy label comes **after** the pattern is found, not before.
+
+But I would build the evaluation alongside discovery. Define separately **when government attention increased** and **when that increase became widely recognised**. Then, on dates not used to design the rules, give two watchlists the same number of slots: one uses public policy records and news; the other adds the trade patterns. Compare what each caught, how early, what it missed, and which false leads occupied a slot.
+
+That last constraint matters. A trade pattern earns its place not merely because it is unusual, but because **knowing it would have changed where we looked, early enough to matter, without displacing a better lead**. That is the standard the current pipeline makes possible to test, but does not yet meet.
+
+**User**
+
+what forms of analysis does the pipeline now need to carry out? what tools does it need to use to achieve this?
+
+**Codex**
+
+The pipeline needs to answer three questions in sequence: **Who changed behaviour? Did those changes converge on something unexpected? Would noticing that convergence have identified a policy issue earlier than public information alone?** Each requires a different analysis. I’d keep the current issuer dashboard as the benchmark rather than replace it.
+
+### What can be analysed with the existing disclosures
+
+| Analysis | What it should calculate | Tools |
+|---|---|---|
+| **1. Individual trading histories** | At each historical cutoff, compare each reporting profile with its own earlier activity: first-observed versus routine issuers, shifts in buying and selling, and changes in the mix of issuers. Keep the reported owner separate from the filer. Mark sparse history as *unknown*, not *unusual*. | **SQLite + Python sets or pandas**. The existing evidence table already contains the profile, owner, issuer, side, trade date and publication date. |
+| **2. Participation and turnover** | Calculate who entered, stayed and left. Compare all active filers with a fixed cohort active in both windows. Flag composition changes separately from count changes: four sellers replaced by four different sellers is **complete turnover**, not growth and not inactivity. | **SQL joins and Python set operations**. No new statistical library is needed. |
+| **3. Network discovery over time** | For each cutoff and trade side, construct a filer-by-issuer table. Compare windows to find issuers beginning to share filers, profiles beginning to overlap across several issuers, and groups forming or dissolving. Save the **first detectable date, original members and disclosure IDs** before assigning a policy label. | **[SciPy sparse arrays](https://docs.scipy.org/doc/scipy/reference/sparse.html)**. In a binary table `B`, `B.T @ B` counts shared filers between issuers; `B @ B.T` counts shared issuers between filers. No graph database is needed. |
+| **4. Tests against ordinary trading behaviour** | Ask how much overlap would occur if prolific filers remained prolific and popular issuers remained popular, but the connections differed. Replay the **whole screen** under those conditions. Separately test whether a candidate disappears after removing one filer, one disclosure batch, or shifting the window boundary. | **NumPy simulations, constrained network randomisation and SQLite** to preserve results. The [fixed-degree network approach](https://arxiv.org/abs/2105.13396) provides a benchmark for overlap; it does not test policy foresight. |
+
+**The first acceptance test is already in the data.** Honeywell and Visa each went from four reporting sellers to four entirely different reporting sellers. The new pipeline should detect both turnovers. But the two issuers shared **two sellers before and two after**. It should therefore **not** claim their overlap strengthened. That distinction is why turnover and network convergence need separate measures.
+
+### What requires new evidence
+
+**5. Build an independent timeline of government attention and public recognition.** These are two different clocks. A committee may begin discussing an issue months before it receives sustained coverage. For each issue, record dated evidence of government activity and, separately, a predefined marker of wider recognition. Start with a small, manually checked event table in SQLite: issue, event type, event date, first public availability, source and rationale. The [Congress.gov API](https://github.com/LibraryOfCongress/api.congress.gov) is one source for legislative records; a consistently sampled news archive is needed for the recognition side. Build the event list independently of the trade alerts, or the evaluation will omit developments the trades missed.
+
+**6. Run a historical watchlist comparison.** At each cutoff, give two lists the same number of slots: **public policy and news alone** versus **the same evidence plus trade signals**. Freeze the rules before evaluating a later period. Measure days gained when both lists catch an issue, issues caught by only one list, false leads, and developments both miss. Use **Python, SQLite and the existing month-end replay**. A complex forecasting model is not necessary to answer whether the trades add value.
+
+**What I’d build next:** the individual-history and turnover report first, while defining the independent policy-event table in parallel. Then add network discovery and its randomised benchmark. That order matters: without the discovery work, the pipeline can only find issues we thought to name; without the independent timeline, it can find increasingly interesting patterns without ever learning whether they helped.
+
+**User**
+
+where are you now starting to over engineer a solution rather than limit analysis to just what the collected data can infer?
+
+**Codex**
+
+I started overengineering when I turned **“Which relationships changed in the disclosures?”** into **“Build a system to discover and validate early warnings of government policy.”** The first question can be answered with the database we have. The second is the project’s motivation, but it doesn’t have to become the next engineering task.
+
+Honeywell and Visa show exactly where to stop. Between the two windows, each issuer had four reporting sellers, and all four profiles changed. The issuers shared two sellers before and two afterward. **The evidence supports complete turnover at each issuer, but no increase in the number of sellers they shared.** That is a useful finding the dashboard missed. It takes a set comparison to establish it—not a graph engine, a simulation, or a policy narrative.
+
+I blurred three distinct needs:
+
+- **Describing change** is warranted now: follow each reporting profile over time; identify first-observed, recurring and returning activity; compare who entered, stayed or left; and check whether the same profiles began appearing across different issuers.
+- **Calling a change statistically unusual** is a stronger claim. A randomised comparison might help if an observed pattern raises a specific question that counts and individual histories cannot settle. It is not a prerequisite for reporting what changed.
+- **Claiming the change anticipated government attention** requires independent, dated policy and news evidence. Proposing those datasets and a backtest was reasonable as a future research design; presenting them as things the current pipeline *now needs* was the scope error.
+
+The proportionate next step is **one descriptive report from the existing SQLite database**, using the current replay windows: *which profiles changed what they disclosed buying or selling, when did that become visible, and where did those changes overlap?* Show the supporting trades. If the overlap stayed flat, say so. If a credible pattern emerges but its meaning is unknown, leave it as an open question.
+
+The stopping rule is simple: **don’t add another tool until there is a specific finding it would help distinguish from a plausible alternative.**
+
+## 2026-12-08 — Profile-change report: scope, results and observed trajectories
+
+**User**
+
+what now is the inferred task? what would indicate a successful outcome? what would indicate a failed outcome? what would indicate movement out of scope? what steps need to take place next?
+
+**Codex**
+
+**Inferred task:** Produce one descriptive report from the existing Capitol Trades database that answers: **Which reporting profiles changed what they disclosed buying or selling, when did that change become visible, and where did their activity begin or cease to overlap?** Start from the profiles, not from issuers the dashboard has already flagged. The broader question about government attention motivates the work; it is not something this report can prove.
+
+**What success looks like:** The report covers every eligible profile and comparison window, not just interesting examples. It distinguishes a change in **how many** people participated, a change in **who** participated, and a change in **which issuers shared participants**. Each reported finding can be traced to disclosure dates and trade IDs. A useful acceptance check is Honeywell and Visa: the report should show complete seller turnover at each issuer, **but no increase in shared sellers**—two before and two after. A finding of no change is a valid result.
+
+**What failure looks like:** Reproducing the issuer leaderboard under a new name; presenting a few anecdotes as a dataset-wide result; counting repeat trades as additional people; or treating “not observed in this window” as proof someone stopped holding an asset. An earlier result must not change because a trade was disclosed later.
+
+**What would move out of scope:** Collecting policy or news data, building a graph engine or another dashboard, or introducing statistical models before there is a specific observation they would clarify. Calling an overlap *coordination*, *foreknowledge* or *evidence of government attention* would also exceed what the disclosures support.
+
+**Next steps:**
+
+1. Verify the preserved database against its successful run manifest. Reuse the existing month-end cutoffs and adjacent three-month windows, keeping buys and sells separate.
+2. Use SQL and Python sets to reconstruct each profile’s disclosed issuer history at each cutoff. Distinguish **first observed in this dataset**, **continuing**, **returning after a gap**, and **not observed in the current window**. Keep the filer distinct from the reported owner.
+3. Compare those histories across profiles and issuers. Record who entered, stayed or left, and where shared participation increased, decreased or stayed flat—even when the total count did not move.
+4. Check the results against the Honeywell/Visa example and the publication-date cutoff. Deliver one report with coverage, findings and supporting trade IDs.
+
+**Stop when the report can show what changed, when, and who was involved.** If the evidence cannot explain *why*, leave that as an open question rather than expanding the pipeline.
+
+**User**
+
+proceed
+
+**Codex**
+
+[Open the congressional disclosure changes report](</D:/Sync/Python Projects/web scraping/capitoltrades/profile_changes.md>). It covers **207 reporting profiles, 36,060 disclosures and 30 comparable month-ends**, from June 2024 through November 2026.
+
+The clearest result is that **a change in the number of participants and a change in their identities can tell different stories**. Comparing June–August with September–November 2026:
+
+- **Honeywell and Visa:** Each had four reporting sellers in both windows, but all four changed at each issuer. The number of profiles reporting sales of **both** companies also stayed flat at two. The shared profiles changed from **Ro Khanna and Tommy Tuberville** to **Harriet Hageman and Pete Sessions**. That is complete turnover without increased overlap.
+- **Accenture and Taiwan Semiconductor:** Here, buying overlap actually increased, from **one shared profile to four**. Ro Khanna’s profile continued; Gil Cisneros, Harriet Hageman and Michael McCaul joined. The report links the disclosures for both issuers behind each observation.
+- **Concentration and timing:** Alan Armstrong’s profile accounted for **619 of 1,202** buying relationships observed in the prior window but not the current one (**51.5%**). Separately, all **169** included disclosures from Harriet Hageman’s profile in the current window were published on **25 November**. Neither observation establishes a change in holdings or that the trades happened together.
+
+I verified all **4,613 eligible profile/month rows**, reconciled all 60 monthly buy/sell comparisons with the existing replay, and independently reproduced the November overlap counts. The late-disclosure check passed. No new data was collected, and the existing dashboard was unchanged.
+
+**User**
+
+how does the pipeline now help you identify what now has trajectory?
+
+**Codex**
+
+The pipeline now lets me distinguish **a sustained direction, a recent jump, and a change in who is involved**. The old dashboard could flag an issuer because participation moved in the latest window. The new report lets me follow that movement backward, identify the reporting profiles behind it, and check whether the same people are appearing across different issuers.
+
+Here’s what that shows through **November 2026**. Each number below is a count of distinct reporting profiles in one of four **non-overlapping** three-month windows ending in February, May, August and November 2026. That avoids mistaking the same disclosure appearing in successive rolling windows for fresh evidence.
+
+| What is being tracked | Feb → May → Aug → Nov | What I’d conclude |
+|---|---:|---|
+| Buyers in the **public-energy-financing group** | **0 → 2 → 4 → 5** | The clearest sustained rise among these examples. Its share of active buying profiles also rose: **0% → 3.6% → 5.7% → 10.4%**. But issuer breadth fell from three to two in the last window: participation broadened across filers, not across issuers. |
+| Buyers of **JPMorgan Chase** | **9 → 3 → 2 → 1** | A sustained decline in both buyer count and share. Amazon (**8 → 5 → 4 → 2**) and Visa (**6 → 3 → 2 → 1**) showed the same direction. This is declining *disclosed buying participation*, not evidence of liquidation. |
+| Issuers for which **Ro Khanna’s profile reported sales** | **391 → 357 → 289 → 256** | A person-level trajectory the issuer dashboard doesn’t directly show: the profile reported sales across a progressively narrower set of issuers. It does not tell us the dollar value sold or who made the decisions. |
+| Profiles reporting purchases of **both Accenture and Taiwan Semiconductor** | **2 → 2 → 1 → 4** | A recent increase in overlap, **not yet a sustained rise**. Four is worth inspecting; the earlier windows explain why I wouldn’t call it an established trend. |
+| Profiles reporting sales of **both Honeywell and Visa** | **1 → 1 → 2 → 2** | The latest overlap count was flat, but **both shared sellers changed**. What moved was the membership, not the breadth. |
+
+One result sharpens the interpretation: **no individual issuer had both its buyer count and its share of active buyers increase at every step across these four windows.** That was a descriptive check across all issuers, not a built-in alert rule. The energy-financing group did meet it. So the sustained buying trajectory visible under this particular test is at the **group level**; the recent Accenture–Taiwan Semiconductor increase is a **relationship to watch**, not equivalent evidence.
+
+That’s the practical gain: I can now say **what is moving, at which level, for how long, and who accounts for it**. The [profile-change report](</D:/Sync/Python Projects/web scraping/capitoltrades/profile_changes.md>) lets you trace those distinctions to the disclosures. What it establishes is a trajectory in reported activity—not where government attention is heading.
+
+## 2026-12-08 — Hidden assumptions in identifying objects with trajectory
+
+**User**
+
+what hidden assumptions are you making about how objects with trajectory are being identified?
+
+**Codex**
+
+The biggest hidden assumption is that **I know what a trajectory will look like before I look for it**. I chose an object, a measure and a timescale—say, an issuer, its number of distinct buyers, and four three-month windows—and then asked which objects moved. That identifies trajectories *of that measure*. It does not identify everything in the data that has a trajectory.
+
+Five choices matter here:
+
+| Hidden assumption | What it can hide |
+|---|---|
+| **The object is already named.** I start with a filer, an issuer, a pair or one of four predefined groups. | Several filers could gradually shift toward related but different issuers. No individual issuer or pair need stand out, and the relevant group might not be one we defined. |
+| **A count represents the behaviour of interest.** Each distinct filer contributes one, regardless of who entered, who left or how often they reported. | Honeywell and Visa had **two shared sellers in both windows**, but neither original seller remained. The overlap count was stationary; its membership changed completely. Counting is not wrong—it answers only one of those questions. |
+| **A trajectory should be smooth and visible at my chosen cadence.** In my last answer, I favoured three consecutive changes in the same direction. That was my reporting convention, not a built-in discovery rule. | A sudden shift that holds, a reversal, or gradual movement interrupted by one flat quarter can all matter. Requiring four windows also means the earliest stage of a movement can *never* qualify as sustained, however informative it later proves. |
+| **The disclosure record is a faithful clock.** I use publication date because that is when an observer could see the record. | All 169 included disclosures from Harriet Hageman’s profile in the latest window were published on one day. That dates a change in **public visibility**; it does not date 169 simultaneous decisions. A reporting profile is not necessarily the decision-maker, either. |
+| **What is easiest to rank is most worth mentioning.** The report selects some examples by largest change, and I selected others because they illustrated a contrast. | A prolific filer can move many issuer pairs at once. A modest first departure by an otherwise consistent filer may rank nowhere. The largest movement is not necessarily the earliest or most informative one. |
+
+There’s a further distinction I blurred: **recognising a trajectory retrospectively is not the same as identifying it while it is emerging.** The energy-financing sequence **0 → 2 → 4 → 5** looks sustained from November. At the first **0 → 2**, we had two newly observed buyers—not knowledge of the next two windows. And because the basket was named retrospectively, reproducing its history does not show that we would have selected it then.
+
+So I would narrow my earlier conclusion. **“No individual issuer’s buyer count and share rose at every step across those four windows”** is supported. **“No individual issuer had an upward trajectory”** is not. The useful discipline is to say *what changed, for which object, by which measure, and as of when*—and never let “didn’t pass my screen” quietly become “wasn’t moving.”
+
+## 2026-12-08 — Reporting ties, purchase and sale bias, and the limits of holdings inference
+
+**User**
+
+do any changes need to be considered for the pipeline?
+
+**Codex**
+
+Yes. I’d change **how the report selects and describes findings**, not how the pipeline collects disclosures or counts participation.
+
+**1. Show ties instead of presenting one example as the standout.** This is the clearest change to make now. In November, the largest increase in shared buying profiles was **+3**, reached by three issuer pairs:
+
+| Issuer pair | Shared buying profiles |
+|---|---:|
+| Accenture / Taiwan Semiconductor | 1 → 4 |
+| Microsoft / Taiwan Semiconductor | 1 → 4 |
+| Marvell Technology / Microsoft | 0 → 3 |
+
+The [current ranking rule](</D:/Sync/Python Projects/web scraping/capitoltrades/profile_changes.py:132>) breaks ties using the larger participation count, then keeps the first remaining pair it encounters. That’s why the report showed Accenture / Taiwan Semiconductor but not Microsoft / Taiwan Semiconductor, despite identical figures. I’d show all ties when there are few; when there are many, report how many tied and label the displayed case **one example**. This matters because naming just one pair can invite a company-specific explanation the ranking doesn’t support.
+
+**2. Give each highlighted finding its recent history, not a universal trajectory label.** Print the exact measure, unit, and counts across the last four non-overlapping windows where available. “Shared buying profiles: **2 → 2 → 1 → 4**” lets the reader see a recent jump. “Distinct issuers sold in one profile: **391 → 357 → 289 → 256**” shows a sustained narrowing. Those are different units and different claims. Four windows are useful context, not an eligibility test that makes reversals, plateaus or new activity disappear.
+
+**3. Surface membership changes alongside count changes.** The pipeline already calculates flat overlap with changed participants; it doesn’t need a new model. The report should routinely show **prior count, current count, and how many of the same profiles remained**. For Honeywell / Visa, **2 → 2; retained: 0** says more than either “flat” or “complete turnover” alone. I’d keep that case as a regression check, while selecting fresh examples by the same rule on later snapshots.
+
+I would **leave the collector, replay windows and existing alert thresholds alone**. The demonstrated problem is not that the counts are wrong. It’s that the summary can make **one tied example look unique, a recent jump look sustained, or a flat count look like nothing changed**. All three can be corrected with data the pipeline already has. No files were changed.
+
+**User**
+
+are you biasing decisions on what is being purchased rather than what is being held or sold?
+
+**Codex**
+
+**Yes—in my interpretation more than in the calculation.** The pipeline applies the same participation rules to disclosed purchases and sales. But I repeatedly used buying as the main example of *emerging attention*. That gave purchases more weight in the story than the evidence warrants.
+
+The clearest example is **public energy financing**. Comparing June–August with September–November 2026:
+
+| Disclosed activity | Earlier window | Later window |
+|---|---:|---:|
+| Profiles reporting purchases in the group | 4 of 70 active buyers | 5 of 48 |
+| Profiles reporting sales in the group | 0 of 70 active sellers | 3 of 55 |
+
+I emphasised the rise from four buyers to five. I should also have emphasised that **selling participation went from absent in the earlier window to three profiles in the later one**. The defensible headline is that *more profiles disclosed activity on both sides*, not that congressional households were accumulating these assets. Counts of buyers and sellers don’t tell us net exposure.
+
+**Holdings are a different blind spot.** A household that holds an asset throughout both windows without trading it is invisible to this analysis. A recorded purchase with no later observed sale does not prove continued ownership; a recorded sale does not prove a full exit. The database describes transactions, not portfolios.
+
+The correction is simple: **whenever I highlight an issuer or group, check and report the other side over the same dates, even if it is flat or zero.** Give emerging selling the same consideration as emerging buying, and say *“holdings unknown”* rather than turning an absence of trades into a claim about what someone owns.
+
+## 2026-12-08 — Explicit findings for purchases, sales and holdings
+
+**User**
+
+what explicit findings does the pipeline need to make to avoid this problem?
+
+**Codex**
+
+The pipeline needs to make **selling a way for an issuer to earn a mention in its own right**, not merely something checked after buying has drawn attention. Then, whichever side triggered the mention, it should report both sides over the same dates.
+
+The public-energy-financing example shows why. I checked the underlying disclosures:
+
+| Finding | June–August 2026 | September–November 2026 |
+|---|---:|---:|
+| Profiles disclosing purchases | 4 of 70 active buyers (5.7%) | 5 of 48 (10.4%) |
+| Profiles disclosing sales | 0 of 70 active sellers (0%) | 3 of 55 (5.5%) |
+| Bought only / sold only / did both **within the group** | 4 / 0 / 0 | 2 / 0 / 3 |
+| Distinct participating profiles | 4 | 5 |
+
+The finding I previously missed is that **all three later sellers also reported purchases within the group**. Five buyers and three sellers therefore means **five distinct profiles, not eight**. Three earlier buyers continued, two entered and one did not report another purchase in the later window. The defensible headline is: **participation broadened by one profile, while activity changed from purchases only to purchases and sales.** It is not evidence that the group accumulated or reduced its holdings.
+
+I’d require four explicit findings for every highlighted issuer or group:
+
+1. **Why it was selected.** Did buying, selling, or a change in *who participated* trigger the mention? Apply the same selection rule to purchases and sales, including cases where only selling changed.
+2. **What each side did.** State the dates, distinct buyers and sellers, their respective active-profile denominators, and whether each rose, fell or stayed flat. Say **“zero disclosed sales”** when coverage is available and none were observed; say **“unknown”** when coverage is missing.
+3. **Who accounts for the change.** Report buy-only, sell-only and both, plus who entered, remained or was no longer observed. For a group, buying and selling may involve different issuers; for a reporting profile, they may involve different reported owners.
+4. **What we know about holdings.** With these transaction records, **holdings and net exposure are unknown**. “No later sale observed” is not “still held”; “sale observed” is not “fully exited.” Establishing what was held requires dated position evidence, not a new scoring rule.
+
+A simple acceptance test: **an issuer with zero disclosed purchases and rising seller participation must be able to appear in the report, with the selling trajectory as its headline and holdings explicitly marked unknown.**
+
+## 2026-12-08 — Standing instruction: append every prompt and final response in this chat
+
+**User**
+
+add that to metaanalysis. from here on. add all prompts and responses to metaanalysis
+
+**Codex**
+
+Saved the buy/sell findings to [Capitol Trades’ METAANALYSIS.md](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md>). From now on, I’ll append every user prompt and my final response from this chat verbatim, in order, without you needing to ask again.
+
+## 2026-12-08 — How disclosure trajectories changed over time
+
+**User**
+
+inspect the data. how has trajectory changed over time?
+
+**Codex**
+
+Disclosed trading broadened in 2025, but the apparent second expansion in mid-2026 was much more concentrated. By September–November 2026, fewer profiles were reporting purchases **and** sales, and both sides covered fewer issuers. The important exception was public energy financing, where participation broadened even as overall participation fell.
+
+I checked the preserved disclosures across 11 non-overlapping three-month windows from March 2024 through November 2026. Here are the same-season comparison and the intervening 2026 windows. A profile can appear on both sides; “either” counts it once.
+
+| Disclosure window | Buying profiles | Selling profiles | Profiles on either side | Issuers bought | Issuers sold |
+|---|---:|---:|---:|---:|---:|
+| Sep–Nov 2024 | 48 | 49 | 62 | 526 | 501 |
+| Sep–Nov 2025 | 57 | 63 | 79 | 757 | 838 |
+| Dec 2025–Feb 2026 | 62 | 63 | 79 | 673 | 668 |
+| Mar–May 2026 | 56 | 64 | 83 | 706 | 592 |
+| Jun–Aug 2026 | 70 | 70 | 95 | 1,037 | 630 |
+| Sep–Nov 2026 | 48 | 55 | 68 | 535 | 510 |
+
+**The turning point looks different depending on what you count.** From spring to summer 2026, the number of buying profiles genuinely rose from **56 to 70**. But the jump in distinct issuers bought, **706 → 1,037 → 535**, gives a misleading impression of how widely those buyers expanded. Excluding Alan Armstrong’s reporting profile, the same series is **706 → 650 → 520**. In other words, *more profiles reported buying in summer, but the rest of the dataset collectively covered fewer issuers*. The autumn narrowing remains visible with or without that profile. Selling breadth also fell in autumn, from **630 to 510** issuers.
+
+Three examples show why the aggregate alone is not enough. These sequences use the four non-overlapping windows ending in February, May, August and November 2026:
+
+| Object | Buying profiles | Selling profiles | What changed |
+|---|---|---|---|
+| Public-energy-financing group | **0 → 2 → 4 → 5** | **0 → 0 → 0 → 3** | Buying participation rose through all four windows. By autumn, all three sellers also reported purchases within the group: five distinct participants, not eight. This became two-sided activity, not evidence of accumulation. |
+| JPMorgan Chase | **9 → 3 → 2 → 1** | **2 → 3 → 4 → 3** | Buying narrowed throughout; selling did not decline in parallel. The supported finding is fewer reporting buyers, not households liquidating positions. |
+| Profiles trading both Honeywell and Visa | **0 → 1 → 2 → 1** | **1 → 1 → 2 → 2** | Autumn buying overlap narrowed. Selling overlap stayed at two, but **neither shared seller was the same person as in summer**. A flat count concealed complete turnover. |
+
+**My reading:** September–November 2026 was much closer to the same period in 2024 than to 2025 in the number of issuers traded. But it was not simply a return to the old pattern: participation shifted between issuers, some groups drew activity on both sides, and even stable counts could represent different people. These are trajectories in **reported transactions by publication date** through November—not changes in holdings, net exposure or government attention. The [profile-change report](</D:/Sync/Python Projects/web scraping/capitoltrades/profile_changes.md>) links the underlying disclosures.
+
+## 2026-12-08 — Methodological lessons from the historical comparison
+
+**User**
+
+what did you learn regarding methodology from that last response
+
+**Codex**
+
+I learned to **test the interpretation of a change, not just verify the count**. The rise from 706 to 1,037 issuers with disclosed purchases was real. What needed testing was the phrase *“buying broadened.”*
+
+The most useful check was to **recount distinct issuers with the largest contributor removed**. Without Alan Armstrong’s profile, the series went from 706 to 650. The full dataset gained 331 issuers while the other profiles collectively covered 56 fewer. Simply subtracting all 619 issuers in his disclosures would have been wrong: some were also bought by other profiles. The defensible finding is that **more profiles reported buying, but the expansion in issuer coverage depended on one profile**. Removing him was a sensitivity check, not a reason to discard his disclosures.
+
+Three other lessons follow:
+
+- **Use two time comparisons.** Adjacent, non-overlapping windows show when direction changed. The same months in earlier years show whether the endpoint is exceptional. September–November 2026 narrowed relative to summer, yet its issuer counts were close to September–November 2024. That supports “a recent contraction,” not “a long-term decline.”
+- **Check membership and both trade sides before naming the movement.** Honeywell and Visa retained two shared sellers but none of the same people. Energy financing had five buyers and three sellers, but all three sellers were among the buyers. In the first case, a flat count hid turnover; in the second, adding the counts would have invented three participants.
+- **Distinguish an example from a discovery.** I called energy financing *the* important exception. I established that this predefined group moved against the aggregate, not that it was the only or most important group to do so. *One verified exception* was the stronger wording because it was the claim I could defend.
+
+The rule I’d carry forward: **before calling something a trajectory, state what moved, relative to when, who accounted for it, and which part of the conclusion survives a change of baseline or cohort.** If the answer changes under that check, the difference is often the finding.
+
+## 2026-12-08 — Semantic map of the Capitol Trades metaanalysis
+
+**User**
+
+semantically map the metaanalysis file
+
+**Codex**
+
+The [Capitol Trades metaanalysis](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md>) asks two connected questions: **Can congressional trade disclosures help us notice an emerging government priority before it is widely recognised?** And **how does our choice of what to count determine which changes we notice at all?** The first motivates the project. The second is where the file has produced its strongest findings.
+
+```mermaid
+flowchart TD
+    D["Public disclosure: a profile reports a purchase or sale"]
+    D -->|Start with the issuer| I["Who began or stopped reporting trades in it?"]
+    D -->|Start with the profile| F["What changed relative to its own history?"]
+    D -->|Compare issuers| N["Where did the same participants appear or disappear?"]
+    I --> T["Candidate trajectory"]
+    F --> T
+    N --> T
+    T -->|Check both sides, dates, cohort and baseline| C["A defensible claim about reported behaviour"]
+    C -.-> W["Would this have put a policy issue on the watchlist earlier?"]
+    P["What policy records and news already showed that day"] -.-> W
+```
+
+Three examples from the [historical comparison](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md:585>) explain why the branches matter:
+
+| What appears to have moved | What a different view reveals |
+|---|---|
+| **Breadth:** issuers with disclosed purchases rose from 706 to 1,037 between spring and summer 2026. | Excluding Alan Armstrong’s reporting profile, the count **fell from 706 to 650**. More profiles reported buying, but the expansion in issuer coverage depended on one profile. |
+| **Continuity:** Honeywell and Visa had two shared selling profiles in each of two successive windows. | **Neither profile carried over.** The count was stable; the participants changed completely. |
+| **Direction:** public energy financing attracted five buying profiles and three selling profiles in autumn 2026. | All three sellers were also buyers within the group. That is **five participants, not eight**, and a shift to two-sided trading—not evidence that holdings increased. |
+
+The recurring pattern in the dialogue is **“What did this way of counting make invisible?”** Starting with issuers can hide a change in one filer’s behaviour. Starting with purchases can hide a selling-led change. Starting with predefined policy groups can verify a group you already suspected, but cannot establish that it was the only or strongest exception. The [profile-change report](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md:411>) addresses the first problem; the others remain checks on how findings are selected and described.
+
+**The dotted links are the unanswered part.** The file demonstrates changes in reported relationships—not holdings, motives, coordination or government priorities. Its [proposed test](</D:/Sync/Python Projects/web scraping/capitoltrades/METAANALYSIS.md:5>) is to reconstruct two equal-sized watchlists as of the same date: one using policy records and news alone, the other adding disclosures **only once public**. Did the second list identify an issue earlier, what did it displace, and how often was it wrong? That is the difference between finding an interesting trading pattern and showing it was useful.
