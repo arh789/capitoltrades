@@ -37,7 +37,7 @@ def parse_date(s):
     except ValueError:
         return None
 
-def load(path):
+def read_snapshot(path):
     with closing(sqlite3.connect(path.resolve().as_uri()+"?mode=ro", uri=True)) as c:
         c.row_factory=sqlite3.Row
         c.execute("BEGIN")
@@ -48,6 +48,10 @@ def load(path):
         digest=sha256(json.dumps(rows,ensure_ascii=False).encode()).hexdigest()
         if digest!=run["sample_sha256"] or len(rows)!=run["advertised"] or len(rows)!=run["distinct_ids"]:
             raise ValueError("Source does not match full-run snapshot; use a matching preserved database")
+    return rows, dict(run)
+
+def load(path):
+    rows, run = read_snapshot(path)
     trades=[]; excluded=Counter()
     for k,(url,raw) in rows:
         s=json.loads(raw); pub=parse_date(s["published_display"]); td=parse_date(s["traded_display"])

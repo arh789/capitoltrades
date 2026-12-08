@@ -9,6 +9,7 @@
 /profile_changes.md
 /trajectory_run.json
 /profile_changes_run.json
+/analysis_verification.json
 
 # Notebook, Python and local environment state
 .ipynb_checkpoints/
