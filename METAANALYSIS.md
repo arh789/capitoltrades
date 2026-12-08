@@ -6404,3 +6404,32 @@ The page should not merely explain how three analytical questions extracted insi
 It should also demonstrate **how we discovered that those were the three questions worth asking.**
 
 That distinction fundamentally changes the intellectual purpose of the page.
+
+
+## 2026-12-08 — Information required to build the portfolio page
+
+**User**
+
+what information do you now need to build the page
+
+**ChatGPT**
+
+**No further conceptual information is required from you.** The three intellectual contributions and their relationship are now sufficiently defined.
+
+I need to establish the following implementation details:
+
+| Information required | Source |
+|---|---|
+| Existing page architecture and reusable components | Portfolio GitHub repository |
+| Layout, typography and responsive design conventions | Dan John and CreepyTok implementations |
+| Navigation, metadata, tagging and internal linking conventions | Portfolio repository |
+| Established editorial and UX rules | Portfolio and semanticseo.xyz metaanalysis files |
+| Strongest evidence supporting each of the three intellectual contributions | Capitol Trades metaanalysis |
+| Which calculations and visualisations best communicate the discoveries | Existing analytical results |
+| Which technical artefacts can be made publicly accessible | Repository visibility and publication constraints |
+
+I can obtain this information independently.
+
+The remaining editorial decisions concern the title, opening narrative, relative prominence of the three contributions and presentation of supporting evidence. These can be resolved in a first version for your review.
+
+**The conceptual design is sufficiently mature. What remains is source inspection, editorial selection and implementation.**
