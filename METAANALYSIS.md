@@ -6343,3 +6343,64 @@ The page therefore needs to communicate three independently valuable things:
 - **What we learned about how to discover better ways of investigating complex phenomena.**
 
 The third is arguably the most distinctive contribution to the portfolio. It demonstrates human-supervised AI not merely as a means of acquiring knowledge, but as a means of **discovering more effective mechanisms for acquiring knowledge.**
+
+
+## 2026-12-08 — Revised portfolio page structure: three intellectual outcomes
+
+**User**
+
+how does that information change the page
+
+**ChatGPT**
+
+It changes the page from **a case study demonstrating a research methodology into a case study demonstrating the discovery of a research methodology.**
+
+Previously, the proposed structure subordinated methodology emergence to the explanation of how the economic findings were obtained. It now deserves equal prominence.
+
+## Revised page structure
+
+<!-- Original visual layout converted to Markdown. -->
+
+### 1. What was discovered
+
+The economic findings.
+
+Concentrated economic expansion, structural deterioration and increasing dependence on public financing.
+
+---
+
+### 2. The methodology
+
+The compression of sixteen research questions into three analytical operations.
+
+Concentration · Asymmetry · Contradiction
+
+---
+
+### 3. How the methodology emerged
+
+The intellectual interaction between the human and the agents.
+
+Bias identification, methodological correction, engineering boundaries, productive questioning and progressive compression.
+
+---
+
+**Supporting technical evidence**
+
+Pipeline, data, calculations, source code and metaanalysis.
+
+## What materially changes
+
+| Previous emphasis | Revised emphasis |
+|---|---|
+| Demonstrating analytical capability | Demonstrating methodological discovery |
+| Human supervision as quality control | Human supervision as a generative intellectual mechanism |
+| Methodology as a means | Methodology as a discovery in its own right |
+| Economic findings as the principal outcome | Three independently valuable intellectual outcomes |
+| Pipeline development as technical history | Pipeline development as evidence of how methodological understanding evolved |
+
+The page should not merely explain how three analytical questions extracted insights from 36,306 disclosures.
+
+It should also demonstrate **how we discovered that those were the three questions worth asking.**
+
+That distinction fundamentally changes the intellectual purpose of the page.
