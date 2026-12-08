@@ -5816,3 +5816,40 @@ The important methodological finding is that we could potentially reduce sixteen
 Trajectory is the foundational measurement. **Concentration, asymmetry and contradiction are the mechanisms through which that measurement acquires explanatory value.**
 
 This suggests substantial methodological compression with relatively little loss of core insight.
+
+
+## 2026-12-08 — Three analytical boxes: concentration, asymmetry and contradiction
+
+**User**
+
+there are three boxes: concentration, asymmetry, contradiction. 
+
+what is in each box?
+
+**ChatGPT**
+
+### Concentration
+
+- Government debt and municipal financing.
+- Energy procurement and essential infrastructure.
+- Selected technological infrastructure.
+- Large transactions among relatively few reporting profiles.
+- Narrowing breadth of corporate investment.
+
+### Asymmetry
+
+- Public debt buying versus corporate equity selling.
+- Essential services versus discretionary consumption.
+- Selected technology beneficiaries versus established corporate incumbents.
+- Contractual income versus commercial earnings.
+- Increasing financial magnitude of selected transactions versus declining participation.
+
+### Contradiction
+
+- Expanding productive capacity versus weakening effective demand.
+- Increasing investment requirements versus defensive capital allocation.
+- Economic necessity versus deteriorating commercial viability.
+- Confidence in public debt versus weakening confidence in the private economy that supports public revenues.
+- Aggregate economic growth versus broad structural economic deterioration.
+
+**Concentration reveals where capital is going. Asymmetry reveals what is being favoured and what is being abandoned. Contradiction reveals the underlying economic tensions.**
