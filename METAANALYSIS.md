@@ -2120,3 +2120,105 @@ Pipeline development should therefore be driven by discoveries and by limitation
 The pipeline reduces the cost of discovery. The agent explores the resulting possibility space. The human determines which discoveries warrant further pursuit.
 
 **The pipeline is complete when it adequately facilitates the research, not when it performs the research in its entirety.**
+
+## 2026-12-08 — Defining the engineering task
+
+**User**
+
+what is the engineering task?
+
+**ChatGPT**
+
+**The engineering task is to transform raw congressional trade disclosures into a representation of changing structures that maximises the agent's capacity for hypothesis discovery.**
+
+The pipeline does not need to determine which economic phenomenon is emerging. It needs to make the evidence from which such phenomena can be inferred readily accessible.
+
+## 1. What the pipeline needs to expose
+
+| Analytical operation | Required output |
+|---|---|
+| Identify objects | Issuers, reporting profiles, owners, instruments and transactions |
+| Identify relationships | Connections between objects |
+| Calculate trajectories | How objects and relationships change over time |
+| Calculate changes in trajectories | Acceleration, deceleration, reversal and divergence |
+| Identify structural changes | Formation, dissolution and reorganisation of relationships |
+| Identify intersections | Where multiple forms of change converge |
+| Preserve context | Historical baselines, transaction magnitude, timing and supporting disclosures |
+
+These operations should be applied systematically across the dataset, rather than exclusively to objects already identified as interesting.
+
+## 2. What the pipeline must not decide
+
+The engineering task does not require the pipeline to determine:
+
+- Which economic interpretation is most interesting.
+- Which phenomenon explains the observed structural changes.
+- Which hypotheses deserve investigation.
+- Which economic or political consequences might follow.
+- Which research questions the human should pursue.
+
+These are research functions. Incorporating them into the pipeline risks encoding the assumptions that the research is intended to challenge.
+
+## 3. The required transformation
+
+```text
+RAW DATA
+│
+├── Objects
+├── Attributes
+└── Relationships
+          │
+          ▼
+ANALYTICAL TRANSFORMATION
+│
+├── Trajectories
+├── Changes in trajectories
+├── Changing relationships
+├── Structural formation
+├── Structural dissolution
+└── Structural reorganisation
+          │
+          ▼
+INSPECTABLE REPRESENTATIONS
+│
+├── What is changing?
+├── How is it changing?
+├── What else is changing alongside it?
+├── What constitutes the changing structure?
+└── What evidence supports these observations?
+          │
+          ▼
+ENGINEERING BOUNDARY
+          │
+          ▼
+AGENTIC RESEARCH
+```
+
+## 4. What constitutes a successful engineering outcome?
+
+The agent should be able to inspect the pipeline's outputs and discover consequential structures **without having to know in advance which objects, relationships or economic domains to investigate.**
+
+The agent should also be able to move between abstraction levels and trace a discovered structure back to its constituent objects and original disclosures.
+
+## 5. What constitutes a failed engineering outcome?
+
+A pipeline that produces accurate calculations but:
+
+- Requires the researcher to nominate objects of interest beforehand.
+- Conceals structural changes through aggregation.
+- Privileges particular forms of trajectory.
+- Produces rankings without exposing relationships.
+- Requires substantial additional computation for routine exploratory questions.
+- Encodes economic interpretations into its discovery criteria.
+
+Such a pipeline may be technically correct whilst failing to adequately facilitate research.
+
+## 6. The governing engineering principle
+
+**Maximise the observability of structural change whilst minimising the analytical decisions imposed upon the researcher.**
+
+This means the engineering task is fundamentally one of **information representation and retrieval**, rather than economic interpretation or prediction.
+
+Its success should ultimately be measured by how much it reduces the cost of discovering consequential hypotheses.
+
+The precise implementation remains to be determined through exploratory research. We should not assume that every analytical operation listed above requires a permanent pipeline component until its usefulness has been demonstrated.
