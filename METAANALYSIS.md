@@ -1445,3 +1445,163 @@ The most productive finding from this exercise is that **a trajectory need not m
 The computing and consumer-business groups illustrate this. Aggregate participation is relatively stable or declining, whilst relationships within those groups are becoming more concentrated.
 
 That is information the original issuer-centred analysis was poorly positioned to discover.
+
+
+## 2026-12-08 — Methodological lessons from independent trajectory analysis
+
+**User**
+
+in relation to methodology, what did you learn from your last response?
+
+**ChatGPT**
+
+The most important methodological lesson is that **the object of analysis need not exist before the analysis begins. It can emerge from the analysis of change.**
+
+Previously, the pipeline predominantly identified objects and then measured their trajectories. The last analysis began to demonstrate the value of identifying trajectories and then determining what objects they constitute.
+
+## 1. Trajectory exists at multiple structural levels
+
+| Analytical level | What can have trajectory |
+|---|---|
+| Individual | A reporting profile's behaviour |
+| Entity | Participation in an issuer |
+| Relationship | Shared participation between issuers |
+| Community | Formation or dissolution of connected groups |
+| Composition | Replacement of participants without changing their number |
+| Temporal | Synchronisation of transaction activity |
+| Financial | Changes in the magnitude of disclosed transactions |
+| Systemic | Changes in the structure of the entire dataset |
+
+These are not independent analytical categories. Their intersection is potentially more informative than any individual measurement.
+
+## 2. Structural change can occur without aggregate change
+
+The computing infrastructure group demonstrated this particularly well.
+
+**Participation versus convergence**
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | Total distinct buyers | Buyers shared across all five issuers |
+|---|---:|---:|
+| Feb | 13 | 0 |
+| May | 15 | 0 |
+| Aug | 14 | 0 |
+| Nov | 13 | 3 |
+
+Aggregate participation remained essentially unchanged, but the internal relationships changed substantially.
+
+This means conventional measures of growth, decline and momentum are insufficient.
+
+**The topology of participation can change without its magnitude changing.**
+
+## 3. Different representations expose different objects
+
+The same database produced fundamentally different findings depending on how it was represented.
+
+| Representation | Object exposed |
+|---|---|
+| Issuer × reporting profile | Changing participation |
+| Issuer × issuer | Emerging relationships |
+| Reporting profile × reporting profile | Behavioural convergence |
+| Issuer × transaction date | Synchronised transactions |
+| Reporting profile × transaction magnitude | Changes in larger disclosed commitments |
+| Publication date × trade date | Delayed visibility |
+
+The methodological implication is that the pipeline should not prematurely commit to a single representation of the data.
+
+Changing the representation is itself a discovery mechanism.
+
+## 4. Contradictions are particularly valuable
+
+Several of the more interesting findings emerged where two measurements appeared to contradict one another.
+
+- Stable buying participation but increasing buyer convergence.
+- Declining aggregate selling participation but stable participation in larger sales.
+- Increasing disclosed buying activity but substantially weaker convergence when measured by actual trade date.
+- Increasing selling participation concentrated around a single transaction date.
+
+Rather than resolving these contradictions into a composite score, the pipeline should expose them.
+
+**An apparent contradiction between two valid measurements often reveals an additional structural dimension.**
+
+## 5. Discovery must be separated from semantic interpretation
+
+The computing infrastructure group appears thematically coherent. However, the same three reporting profiles also connected Abbott Laboratories and Verizon.
+
+This exposes a bias in my own analysis: I preferentially selected relationships that formed a recognisable economic narrative.
+
+I cannot yet establish whether the technology group represents a particularly meaningful convergence or whether I extracted a semantically coherent subset of much broader portfolio activity.
+
+The methodology should therefore distinguish:
+
+```text
+Discover statistical relationships
+              |
+              v
+Establish full structural membership
+              |
+              v
+Inspect alternative explanations
+              |
+              v
+Identify possible semantic coherence
+              |
+              v
+Formulate a research question
+```
+
+Semantic coherence should help interpret discovered structures, not determine which relationships are permitted to constitute them.
+
+## 6. A trajectory and an event are different objects
+
+The Warner Bros Discovery finding exposed another methodological distinction.
+
+Six reporting profiles selling on the same transaction date constitutes an exceptional synchronous event within the analysed dataset. It does not, by itself, constitute a sustained trajectory.
+
+The pipeline needs to distinguish emergence, acceleration, persistence, recurrence, synchronisation, reversal and dissolution rather than treating every significant change as a trajectory.
+
+An event can nevertheless initiate a trajectory or explain an apparent one.
+
+## 7. Sensitivity analysis is a discovery tool
+
+Removing Harriet Hageman's filing and separating transaction dates from publication dates materially changed the computing infrastructure finding.
+
+Rather than treating sensitivity analysis solely as a means of validating or invalidating a finding, it can be used to **decompose the finding into its constituent causes**.
+
+The change in the result reveals which reporting profiles, filing batches and temporal boundaries are responsible for its apparent structure.
+
+The objective is not necessarily to find a result that survives every transformation. It is to understand why the result changes under each transformation.
+
+## 8. Exploratory analysis should precede pipeline development
+
+The last response exposed several analytical dimensions without requiring new permanent infrastructure.
+
+This suggests a different development methodology:
+
+```text
+Raw data
+│
+├── Construct alternative representations
+├── Identify changes within each representation
+├── Compare changes across representations
+├── Examine contradictions and intersections
+├── Discover unexpected objects
+├── Establish what produces those objects
+│
+└── Only then develop reusable pipeline components
+```
+
+Previously, the development process was substantially driven by hypothesising which analytical capabilities might be useful and then implementing them.
+
+The preferable sequence is to establish their usefulness empirically through exploration before committing resources to their implementation.
+
+## 9. The methodological principle that now emerges
+
+**Do not optimise the pipeline to identify objects with trajectory. Optimise it to identify structural change from which objects with trajectory can emerge.**
+
+This changes the fundamental unit of discovery from the entity to the change in the relationships between entities.
+
+The remaining weakness in my last analysis is that I still manually selected and interpreted the most interesting structures. I have not established that the examples represent the strongest structures in the entire possibility space, nor demonstrated that the underlying discovery process is sufficiently systematic.
+
+Resolving that weakness is likely to produce considerably greater methodological value than adding further measurements to the existing issuer dashboard.
