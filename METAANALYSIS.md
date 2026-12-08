@@ -6779,3 +6779,45 @@ The second structure is particularly important because it is **not necessarily f
 This distinction caused the economic hypothesis to evolve from **future productive capacity versus existing economic activity** towards **economic necessity versus commercial profitability**.
 
 The disclosures indicate selective financial participation in these areas; they do not directly measure how much new productive capacity is being constructed.
+
+
+## 2026-12-08 — AI-related productive capacity and the potential displacement of labour
+
+**User**
+
+what are the components of that new productive capacity most centrally associated with?
+
+**ChatGPT**
+
+**Artificial intelligence and the automation of economic activity.**
+
+The components of new productive capacity converge around the infrastructure required to develop, deploy and commercialise AI.
+
+```text
+NEW PRODUCTIVE CAPACITY
+|
++-- Computational capacity
+|   +-- NVIDIA
+|   +-- TSMC
+|   `-- Marvell
+|
++-- Deployment infrastructure
+|   +-- Microsoft
+|   `-- Cloud computing
+|
++-- Integration into existing economic activity
+|   +-- Accenture
+|   +-- Enterprise automation
+|   `-- Business process transformation
+|
+`-- Supporting resource requirements
+    +-- Electricity
+    +-- Energy procurement
+    `-- Physical infrastructure
+```
+
+The emerging structure is not simply technological expansion. It is potentially **the expansion of productive capacity through reducing dependence on human labour**.
+
+This makes the contradiction between expanding productive capacity and weakening effective demand particularly consequential. Labour is simultaneously a production cost and a mechanism through which purchasing power is distributed throughout the economy.
+
+The disclosures support the association with AI-related infrastructure. Labour displacement and its consequences for effective demand remain inferred mechanisms rather than measured outcomes.
