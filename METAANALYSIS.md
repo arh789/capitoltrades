@@ -6433,3 +6433,308 @@ I can obtain this information independently.
 The remaining editorial decisions concern the title, opening narrative, relative prominence of the three contributions and presentation of supporting evidence. These can be resolved in a first version for your review.
 
 **The conceptual design is sufficiently mature. What remains is source inspection, editorial selection and implementation.**
+
+
+## 2026-12-08 — Portfolio design rules, revised task definition and publication structure
+
+**User**
+
+inspect the portfolio site github repo. there is a new file containing design rules that can help as guidance. inspect it.
+
+**ChatGPT**
+
+I located the relevant design rules in [src/sites/semantic-seo/metaanalysis.md](https://github.com/arh789/my-portfolio/blob/codex/semanticseo-site/src/sites/semantic-seo/metaanalysis.md), on the `codex/semanticseo-site` branch.
+
+The governing principle is:
+
+> Give the reader a visual cue whenever their task changes.
+
+## Established rules and their application
+
+| Design rule | Application to Capitol Trades |
+|---|---|
+| Group content that needs to be understood together. | Give each of the three intellectual contributions a distinct chapter. |
+| Give colour a functional meaning. | Distinguish economic evidence, methodological emergence and implementation. |
+| Reveal detail in the order the reader needs it. | Present discoveries before supporting calculations and code. |
+| Give atmosphere the space that reading permits. | Preserve the portfolio's visual identity without compromising readability. |
+| Make interactions predictable. | Clearly distinguish expandable evidence, navigation and downloadable artefacts. |
+| Keep claims close to the means of examining them. | Position quantitative evidence alongside the relevant economic interpretation. |
+| Preserve orientation across viewport sizes. | Maintain chapter identity and accessible navigation on mobile and desktop. |
+
+## The most important implication
+
+The three intellectual contributions require different reader activities and therefore different visual treatments.
+
+| Chapter | Reader's activity | Design treatment |
+|---|---|---|
+| **What the methodology discovered** | Understanding economic findings | Evidence chapter with charts and comparisons |
+| **The methodology** | Understanding a transferable analytical operation | Three clearly bounded components: concentration, asymmetry and contradiction |
+| **Methodology emergence** | Following an intellectual discovery process | Sequential research states, human interventions and methodological turning points |
+| Supporting implementation | Examining reproducibility | Separately bounded technical material |
+
+The design rules reinforce the need to **derive the visual structure from the intellectual structure**, rather than impose a uniform article template.
+
+I also inspected `AGENTS.md`, which requires preserving existing design conventions, using minimal implementation changes and regenerating the site's discovery files when adding publications.
+
+**Inspection limitation:** I found the documented design rules on the Semantic SEO branch, but no new standalone design-rules file on any of the three visible repository branches. If you have created another file locally, it may not yet have been pushed.
+
+---
+
+**User**
+
+that was the correct file
+
+**ChatGPT**
+
+The design rules are now established. The governing principle for the new page will be **give the reader a visual cue whenever their task changes**.
+
+The three intellectual contributions will determine the page's structure, with supporting evidence and implementation details progressively accessible.
+
+No further design guidance is required before implementation.
+
+---
+
+**User**
+
+what now is the inferred task? what would a successful outcome look like? what would a failed outcome look like? what would indicate movement out of scope? what steps need to take place next
+
+**ChatGPT**
+
+## 1. Inferred task
+
+Build a new research publication within `decrepitfilth.art` communicating three independently valuable intellectual discoveries:
+
+| Contribution | Intellectual value |
+|---|---|
+| **Methodology** | Concentration, asymmetry and contradiction between trajectories as a compressed analytical method. |
+| **Methodology emergence** | How human-supervised investigation exposed agent biases and enabled a previously unspecified methodology to emerge. |
+| **Economic discovery** | The potential coexistence of concentrated economic expansion, structural economic deterioration and increasing dependence on public financing. |
+
+The page must communicate all three without subordinating one to another.
+
+Its visual structure should follow the established design principle: **give the reader a visual cue whenever their task changes.**
+
+## 2. Successful outcome
+
+The reader understands the three contributions without needing to read the entire metaanalysis, whilst retaining access to sufficient evidence to examine them independently.
+
+| Reader activity | Required design treatment |
+|---|---|
+| Understanding the economic discovery | Coherent evidence chapter with quantitative comparisons |
+| Understanding the methodology | Three clearly bounded analytical components |
+| Understanding how the methodology emerged | Sequential intellectual turning points and human interventions |
+| Examining the engineering | Separately accessible implementation and reproducibility material |
+
+The page should achieve intellectual compression without sacrificing consequential information, integrate naturally with the portfolio and remain navigable across desktop and mobile.
+
+## 3. Failed outcome
+
+- Reducing the project to an economic analysis or a Python demonstration.
+- Treating methodology emergence as incidental development history.
+- Underrepresenting the intellectual contribution of human supervision.
+- Reproducing the chronological conversation rather than reconstructing its significant turning points.
+- Separating claims from their supporting evidence.
+- Presenting economic hypotheses as established facts.
+- Using visual distinctions that serve decoration rather than reader comprehension.
+- Requiring excessive reading to acquire the three core insights.
+
+## 4. Movement out of scope
+
+The task does not authorise additional economic research, pipeline development, redesign of existing publications, new frameworks, unnecessary interactive functionality or publication of private research artefacts.
+
+Nor should I substitute my own research priorities for the three intellectual contributions you have explicitly identified.
+
+The objective is to communicate the knowledge already acquired.
+
+## 5. Execution sequence
+
+```text
+STATE VERIFICATION
+│
+├── Inspect Capitol Trades metaanalysis
+├── Inspect established publication design rules
+├── Inspect Dan John and CreepyTok implementations
+├── Inspect shared portfolio components
+└── Establish available supporting evidence
+          │
+          ▼
+EDITORIAL CONSTRUCTION
+│
+├── Identify the three core contributions
+├── Extract their strongest supporting evidence
+├── Identify indispensable intellectual turning points
+├── Remove repetition and redundant explanation
+└── Establish publication hierarchy
+          │
+          ▼
+VISUAL CONSTRUCTION
+│
+├── Identify reader activities
+├── Identify transitions between activities
+├── Establish functional visual boundaries
+├── Construct supporting visualisations
+└── Implement responsive navigation
+          │
+          ▼
+IMPLEMENTATION
+│
+├── Reuse existing components where appropriate
+├── Construct the publication
+├── Configure metadata and internal links
+└── Regenerate site discovery artefacts
+          │
+          ▼
+VERIFICATION
+│
+├── Fidelity to the metaanalysis
+├── Preservation of all three contributions
+├── Editorial compression
+├── Functional visual hierarchy
+├── Desktop and mobile usability
+├── Navigation and link integrity
+└── Production build
+          │
+          ▼
+HUMAN REVIEW
+```
+
+## 6. Governing principle
+
+**The intellectual structure determines the editorial structure. The editorial structure determines the visual structure. The visual structure determines the implementation.**
+
+The necessary conceptual and design guidance is now available. The remaining decisions concern implementation rather than research direction.
+
+The deliverable is a complete, verified first-version publication ready for your review, without deploying it to the live website before your approval.
+
+---
+
+**User**
+
+outline the structure of the page as an ascii tree diagram
+
+**ChatGPT**
+
+```text
+CAPITOL TRADES
+|
++-- INTRODUCTION
+|   |
+|   +-- Original research question
+|   +-- Scale of investigation
+|   |   +-- 36,306 trade disclosures
+|   |   +-- 208 reporting profiles
+|   |   `-- 3,066 issuers
+|   |
+|   `-- Three intellectual discoveries
+|       +-- What was discovered
+|       +-- The methodology
+|       `-- How the methodology emerged
+|
++-- 1. WHAT WAS DISCOVERED
+|   |
+|   +-- Economic hypothesis
+|   |   +-- Concentrated economic expansion
+|   |   +-- Broad structural deterioration
+|   |   `-- Increasing dependence on public financing
+|   |
+|   +-- Supporting evidence
+|   |   +-- Changing participation
+|   |   +-- Narrowing corporate investment breadth
+|   |   +-- Concentration in public debt
+|   |   +-- Diverging sector trajectories
+|   |   `-- Economic functions being financed
+|   |
+|   +-- Structural interpretation
+|   |   +-- Economic necessity vs commercial viability
+|   |   +-- Productive capacity vs effective demand
+|   |   `-- Aggregate growth vs structural deterioration
+|   |
+|   `-- Evidential boundaries
+|
++-- 2. THE METHODOLOGY
+|   |
+|   +-- Foundation: measuring trajectories
+|   |   +-- Direction
+|   |   +-- Magnitude
+|   |   +-- Breadth
+|   |   `-- Changing composition
+|   |
+|   +-- Three analytical operations
+|   |   |
+|   |   +-- Concentration
+|   |   |   `-- Where is activity accumulating?
+|   |   |
+|   |   +-- Asymmetry
+|   |   |   `-- Which trajectories are diverging?
+|   |   |
+|   |   `-- Contradiction
+|   |       `-- What underlying tensions do they reveal?
+|   |
+|   +-- Methodological compression
+|   |   `-- Sixteen questions reduced to three
+|   |
+|   `-- Transferability beyond economic analysis
+|
++-- 3. HOW THE METHODOLOGY EMERGED
+|   |
+|   +-- Initial research objective
+|   |
+|   +-- First engineering attempt
+|   |   +-- Predetermined analytical categories
+|   |   +-- Restricted discovery space
+|   |   `-- Optimisation for defensibility
+|   |
+|   +-- Human intervention
+|   |   +-- Identification of agent biases
+|   |   +-- Correction of inferred objectives
+|   |   +-- Separation of discovery and validation
+|   |   `-- Redefinition of engineering requirements
+|   |
+|   +-- Expansion of the possibility space
+|   |   +-- Composable analytical representations
+|   |   +-- Previously unobservable relationships
+|   |   `-- Emergence of new research questions
+|   |
+|   +-- Discovery of consequential structures
+|   |   +-- Human questioning
+|   |   +-- Agent interpretation
+|   |   +-- Identification of explanatory relationships
+|   |   `-- Correction of interpretative biases
+|   |
+|   +-- Compression of the possibility space
+|   |   +-- Identification of productive questions
+|   |   +-- Elimination of redundant questions
+|   |   `-- Emergence of the methodology
+|   |
+|   `-- Implications
+|       +-- Human supervision as intellectual discovery
+|       +-- AI as an instrument of methodological discovery
+|       `-- Engineering for unspecified intellectual outcomes
+|
++-- 4. TECHNICAL IMPLEMENTATION
+|   |
+|   +-- Data acquisition
+|   +-- Analytical architecture
+|   +-- Intermediate representations
+|   +-- Verification
+|   +-- Division of responsibilities
+|   |   +-- Codex: engineering
+|   |   +-- ChatGPT: investigation
+|   |   `-- Human: strategic and intellectual direction
+|   |
+|   `-- Permitted reproducibility artefacts
+|
+`-- CONCLUSION
+    |
+    +-- Knowledge acquired
+    +-- Method of acquiring knowledge
+    `-- Method of discovering how to acquire knowledge
+```
+
+The three principal chapters receive equal editorial status but different visual treatments:
+
+- **Chapter 1:** grouped evidence, charts and economic interpretation.
+- **Chapter 2:** three bounded, reusable analytical operations.
+- **Chapter 3:** sequential research states and intellectual turning points.
+
+Technical implementation remains subordinate to the three intellectual contributions. The proposed reading order begins with the economic discovery because it establishes the value of understanding the subsequent methodology and its emergence.
