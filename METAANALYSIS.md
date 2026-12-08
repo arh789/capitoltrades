@@ -684,3 +684,13 @@ Git is set up in the [local Capitol Trades folder](</D:/Sync/Python Projects/web
 The [initial commit, `27af563`](https://github.com/arh789/capitoltrades/commit/27af563bc12cbd3243fa6d25fec9901bb0a9acae), contains the collector, analysis scripts, tests, Selenium notebook, dashboard template, README and metaanalysis. This setup exchange is also recorded in the project notes.
 
 **The historical disclosure data is not backed up by Git.** The SQLite databases, generated dashboard, reports and run manifests remain on disk. To reproduce this exact historical dataset from a fresh clone, keep a separate backup of `capitoltrades.sqlite`; a new scrape may return different records.
+
+## 2026-12-08 — Commit and push
+
+**User**
+
+commit and push
+
+**Codex**
+
+Committed and pushed the journal update to [arh789/capitoltrades on `main`](https://github.com/arh789/capitoltrades/commits/main/). No code changes were pending. I verified that local and remote `main` match and the working tree is clean.
