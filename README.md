@@ -10,9 +10,19 @@ Repeat with the same database to test deduplication. Use an explicit `--full --p
 
 `trades` stores one row per detail-link ID. The JSON payload preserves listing values, including source-formatted dates, owner and size. Relative publication labels may change without a disclosure correction; `trade_revisions` records observed payload changes, not verified corrections. Old trades are never removed just because they disappear from the public listing. `collection_runs` is the run manifest; a limited successful run does not mean the historical window is complete. Failed collection publishes no trade changes. For an initial backfill, use a separate database from the pilot.
 
-## Portable Python research interface
+## Generate results for ChatGPT locally
 
-Put `disclosure_analysis.py` on the Python import path in the analysis session. Supply the path to the uploaded collector database, `capitoltrades.sqlite`. Those two files are sufficient. SQLite is part of Python. The other dependencies are NumPy, SciPy and pandas. The interface opens the source read-only, reconciles the latest full collection with its recorded row count and SHA-256, and constructs an in-memory evidence table. Load it once per session.
+Run the export with Python 3.11 or newer and NumPy, SciPy, and pandas installed.
+
+```sh
+python -B export_analysis.py capitoltrades.sqlite --out outputs/capitoltrades_chatgpt.zip
+```
+
+The ZIP contains a SQLite results database and `START_HERE.txt` with the table guide. It includes precomputed issuer and profile history, pair changes for purchases and sales on both date bases, exact membership, and linked disclosure evidence. Upload the ZIP to the research chat for inspection. The export writes a sibling `.run.json` manifest with the source and output hashes. Use a bundle whose manifest status is `successful` and whose ZIP hash matches.
+
+## Local Python research interface
+
+Use `disclosure_analysis.py` with the local collector database, `capitoltrades.sqlite`, for additional calculations. SQLite is part of Python. The other dependencies are NumPy, SciPy and pandas. The interface opens the source read-only, reconciles the latest full collection with its recorded row count and SHA-256, and constructs an in-memory evidence table.
 
 ```sh
 python -m pip install numpy scipy pandas

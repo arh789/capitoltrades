@@ -6,6 +6,7 @@
 
 # Generated verification manifest
 /analysis_verification.json
+/outputs/
 
 # Notebook, Python and local environment state
 .ipynb_checkpoints/
