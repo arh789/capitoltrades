@@ -18,7 +18,9 @@ Run the export with Python 3.11 or newer and NumPy, SciPy, and pandas installed.
 python -B export_analysis.py capitoltrades.sqlite --out outputs/capitoltrades_chatgpt.zip
 ```
 
-The ZIP contains a SQLite results database and `START_HERE.txt` with the table guide. It includes precomputed issuer and profile history, pair changes for purchases and sales on both date bases, exact membership, and linked disclosure evidence. Upload the ZIP to the research chat for inspection. The export writes a sibling `.run.json` manifest with the source and output hashes. Use a bundle whose manifest status is `successful` and whose ZIP hash matches.
+The ZIP contains the SQLite results, the `START_HERE.txt` table guide, and `results_manifest.json` with the source snapshot, row counts, and SQLite hash. The results include precomputed issuer and profile history, pair changes for purchases and sales on both date bases, exact membership, and linked disclosure evidence. Upload the ZIP to the research chat for inspection and verification of the SQLite file.
+
+The sibling `.run.json` records overall run status and the hash and size of the completed ZIP. Use a bundle whose sidecar status is `successful` and whose ZIP hash matches. Keep the sidecar for checking the archive as a whole.
 
 ## Local Python research interface
 

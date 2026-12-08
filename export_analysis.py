@@ -53,6 +53,9 @@ contain the actual results of the local run. SQL can inspect and filter them
 directly. The original collector database and project Python files are
 optional for further local analysis.
 
+results_manifest.json records the source snapshot, coverage and SHA-256 of
+the SQLite file in this ZIP.
+
 Start with metadata and windows. issuer_history and profile_history contain
 participation, frequency, concentration and reported value bounds, at one-
 and three-month resolution. The share column uses the active members on that
@@ -220,6 +223,23 @@ def create_results(target, snapshot, source_hash):
         return counts
 
 
+def write_results_archive(bundle, results, run):
+    """Package the verified results and the metadata needed to check them."""
+    if run["steps"]["compute_and_verify"] != "successful":
+        raise ValueError("SQLite results have not been verified")
+    keys = ("started", "source", "source_sha256", "snapshot_hash", "source_rows", "rows", "sqlite_sha256")
+    manifest = {key: run[key] for key in keys}
+    manifest.update(status="successful", results_file=results.name)
+    with ZipFile(bundle, "w", compression=ZIP_DEFLATED) as archive:
+        archive.write(results, results.name)
+        archive.writestr("START_HERE.txt", GUIDE)
+        archive.writestr("results_manifest.json", json.dumps(manifest, indent=2) + "\n")
+    with ZipFile(bundle) as archive:
+        bad_file = archive.testzip()
+        if bad_file:
+            raise ValueError(f"Archive integrity check failed for {bad_file}")
+
+
 def export(database, output):
     database, output = database.resolve(), output.resolve()
     if database == output or output.suffix.lower() != ".zip":
@@ -254,13 +274,7 @@ def export(database, output):
             run["steps"]["compute_and_verify"] = "successful"
             record()
             bundle = temp / "results.zip"
-            with ZipFile(bundle, "w", compression=ZIP_DEFLATED) as archive:
-                archive.write(results, results.name)
-                archive.writestr("START_HERE.txt", GUIDE)
-            with ZipFile(bundle) as archive:
-                bad_file = archive.testzip()
-                if bad_file:
-                    raise ValueError(f"Archive integrity check failed for {bad_file}")
+            write_results_archive(bundle, results, run)
             run["zip_sha256"] = digest(bundle)
             run["zip_bytes"] = bundle.stat().st_size
             bundle.replace(output)
