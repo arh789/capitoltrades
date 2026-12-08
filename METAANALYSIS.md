@@ -5144,3 +5144,165 @@ That could represent infrastructure financing, defensive capital allocation, inc
 The distinction between these explanations should become a major object of investigation.
 
 **Methodological limitation:** the database does not contain authoritative sector classifications. I manually classified issuers using their names, tickers and known business activities, covering 94.9% of the latest disclosures. The classifications are provisional. This analysis establishes the latest distribution of disclosed activity, not yet its historical sectoral trajectory or changes in actual holdings.
+
+
+## 2026-12-08 — Emerging negative sentiment in disclosed financial activity
+
+**User**
+
+are there areas where a clear emergence of negative sentiment can be inferred?
+
+**ChatGPT**
+
+**Yes. The clearest emerging negative sentiment is towards businesses dependent on household consumption, particularly restaurants and retail.** A second structure is emerging around selected healthcare companies, whilst declining buying participation in banking and payment processing suggests a more sustained withdrawal of interest.
+
+I searched the issuer population for increasing selling participation, declining buying participation and intersections between the two. I then examined the resulting economic groupings against historical participation, continuing reporting profiles and actual transaction dates.
+
+## 1. Areas of emerging negative sentiment
+
+Distinct reporting profiles across selected issuer groups
+
+<!-- Original interactive charts represented as a Markdown table. -->
+
+| Group | Side | Feb | May | Aug | Nov |
+|---|---|---:|---:|---:|---:|
+| Restaurants | Buyers | 4 | 2 | 2 | 3 |
+| Restaurants | Sellers | 7 | 3 | 3 | 8 |
+| Retail and apparel | Buyers | 9 | 5 | 5 | 5 |
+| Retail and apparel | Sellers | 10 | 5 | 7 | 10 |
+| Communications and entertainment | Buyers | 9 | 6 | 6 | 6 |
+| Communications and entertainment | Sellers | 12 | 15 | 8 | 18 |
+| Selected healthcare businesses | Buyers | 8 | 8 | 8 | 3 |
+| Selected healthcare businesses | Sellers | 9 | 5 | 8 | 9 |
+| Banking and payments | Buyers | 11 | 7 | 5 | 1 |
+| Banking and payments | Sellers | 4 | 6 | 7 | 7 |
+
+Four non-overlapping three-month disclosure windows during 2026. Exploratory issuer baskets, not complete sectors.
+
+These groups exhibit different forms of negativity. Restaurants and retail exhibit expanding selling participation. Banking and payments exhibit a sustained disappearance of buying participation.
+
+## 2. Restaurants and household consumption
+
+This is the most convincing emerging negative structure.
+
+| Issuer | Buyers: Aug → Nov | Sellers: Aug → Nov |
+|---|---:|---:|
+| Starbucks | 2 → 0 | 1 → 4 |
+| Chipotle | 1 → 1 | 1 → 4 |
+| Nike | 2 → 2 | 0 → 4 |
+| Costco | 2 → 2 | 2 → 4 |
+| Walmart | 1 → 2 | 3 → 5 |
+| TJX | 1 → 1 | 1 → 3 |
+| Dollar Tree | 1 → 0 | 0 → 2 |
+
+Across eleven selected restaurant, retail and apparel businesses:
+
+| Measurement | Change |
+|---|---:|
+| Distinct sellers | 8 → 13 |
+| Sale disclosures | 36 → 81 |
+| Sellers within the same 35 active selling profiles | 5 → 11 |
+| Sellers measured by actual trade date | 9 → 12 |
+
+Removing Ro Khanna, Pete Sessions and Kevin Hern still leaves increasing selling participation.
+
+The structure is therefore not solely attributable to prolific reporting profiles or delayed disclosures.
+
+**Inferred sentiment:** increasing negativity towards businesses dependent upon household expenditure.
+
+The inclusion of Walmart, Costco, TJX and Dollar Tree suggests that the phenomenon may extend beyond luxury and discretionary consumption into household expenditure more generally.
+
+## 3. Banking and payment processing
+
+This represents a different and potentially more sustained form of negative sentiment: withdrawal of buying interest.
+
+**Distinct reporting buyers**
+
+<!-- Original line chart represented as a Markdown table. -->
+
+| Period | JPMorgan Chase | Visa | Four-company financial group |
+|---|---:|---:|---:|
+| Feb 26 | 9 | 6 | 11 |
+| May 26 | 3 | 3 | 7 |
+| Aug 26 | 2 | 2 | 5 |
+| Nov 26 | 1 | 1 | 1 |
+
+Group includes JPMorgan, Visa, Mastercard and Morgan Stanley.
+
+Across the four companies, distinct buyers contracted from eleven to one, whilst sellers increased from four to seven.
+
+**Inferred sentiment:** declining relative attractiveness of established financial intermediaries and businesses monetising existing economic transactions.
+
+This potentially connects with the consumer expenditure structure, although bank lending, investment banking and payment processing have different economic exposures.
+
+## 4. Healthcare
+
+| Issuer | Buyers: Aug → Nov | Sellers: Aug → Nov |
+|---|---:|---:|
+| UnitedHealth | 3 → 0 | 3 → 3 |
+| Biogen | 4 → 1 | 2 → 3 |
+| Zoetis | 4 → 2 | 1 → 4 |
+| Revvity | 2 → 0 | 0 → 2 |
+
+Across six selected healthcare businesses, buying participation contracted from eight profiles to three, whilst selling participation increased from eight to nine.
+
+The contraction in buying participation also survives the change from publication dates to transaction dates.
+
+**Inferred sentiment:** increasing negativity towards selected established healthcare businesses. The common underlying mechanism remains less clear than for consumer businesses.
+
+Healthcare reimbursement, regulation, profitability and technological disruption are possible areas of investigation.
+
+## 5. Communications and entertainment
+
+Selling participation across seven selected communications and entertainment companies increased from eight to eighteen reporting profiles.
+
+However, on a transaction-date basis, the increase was only from eleven to twelve.
+
+Warner Bros Discovery also accounts for an exceptional synchronous selling event, whilst Electronic Arts' increased selling participation largely reflects earlier transactions becoming publicly visible.
+
+This structure is interesting, but its interpretation as newly emerging negative sentiment is considerably weaker.
+
+## 6. What larger negative structure is emerging?
+
+```text
+Emerging negative sentiment
+│
+├── Household economic activity
+│   ├── Restaurants
+│   ├── Retail
+│   ├── Apparel
+│   └── Consumer expenditure
+│
+├── Monetisation of economic activity
+│   ├── Payment processing
+│   ├── Banking
+│   └── Financial intermediation
+│
+├── Established service provision
+│   ├── Health insurance
+│   ├── Healthcare businesses
+│   └── Communications
+│
+└── Potential common phenomenon
+    ├── Weakening effective demand
+    ├── Pressure on established profitability
+    ├── Reduced attractiveness of corporate exposure
+    └── Defensive capital allocation
+```
+
+The most interesting aspect is how this negative structure intersects with the previously discovered positive structure.
+
+| Emerging positive structure | Emerging negative structure |
+|---|---|
+| Public financing | Consumer-facing businesses |
+| Government debt instruments | Established corporate exposure |
+| Energy financing | Household expenditure |
+| Selected productive infrastructure | Businesses monetising existing demand |
+
+**The emerging hypothesis is that negative sentiment is concentrating around the existing demand-generating economy, whilst comparatively positive sentiment is concentrating around public debt, financing and selected productive capacity.**
+
+This strengthens the case for investigating defensive capital allocation alongside the hypothesis of state-enabled economic transformation.
+
+**Methodological limitation:** I recalculated participation directly from the exported SQLite disclosure evidence. The economic baskets were selected retrospectively from observed issuer-level changes. They are not exhaustive sector classifications. Selling and declining buying participation are proxies for sentiment, not direct observations of expectations, motives or changes in holdings.
+
+The consumer expenditure structure is the strongest emerging negative hypothesis because it survives several alternative representations of the data.
