@@ -2706,3 +2706,52 @@ Temporal sparse incidence matrices
 **The optimal engineering solution is not necessarily to calculate everything. It is to construct the smallest set of intermediate representations from which almost anything relevant can be calculated cheaply.**
 
 That would maximise the agent's freedom to discover hypotheses whilst minimising infrastructure, computational cost and analytical assumptions imposed during pipeline development.
+
+
+## 2026-12-08 — Pipeline implementation brief for Codex
+
+**User**
+
+concisely state what you need to communicate to codex in order for it to build the pipeline?
+
+**ChatGPT**
+
+## Objective
+
+Build a pipeline that maximises the observability of structural change within congressional trade disclosures whilst minimising the analytical assumptions imposed upon the researcher.
+
+Read `METAANALYSIS.md`, particularly the latest entries defining the engineering task, computational requirements and boundary between engineering and research.
+
+## Implementation
+
+1. **Normalise the evidence.** Establish consistent identifiers, transaction types, ownership categories, value intervals, transaction dates and publication dates. Preserve original disclosures.
+
+2. **Construct temporal sparse incidence matrices.** Represent reporting-profile–issuer relationships at monthly resolution, separating purchases, sales, transaction frequency and magnitude. Support alternative observation windows and both temporal perspectives.
+
+3. **Calculate structural change.** Expose object trajectories, changes in trajectories, relationship strength, membership turnover, concentration, convergence, divergence, structural formation, dissolution and reorganisation.
+
+4. **Expose queryable intermediate representations.** Enable the research agent to intersect measurements, construct alternative representations and retrieve the original evidence without requiring further pipeline development.
+
+## Computational approach
+
+Use SQLite, NumPy, SciPy sparse matrices and Python sets or bitsets. Persist fundamental representations and frequently used calculations. Generate specialised calculations on demand.
+
+Reuse existing functionality where appropriate. Do not introduce unnecessary infrastructure, predefined economic classifications, composite scores or hypothesis-selection rules.
+
+## Success criteria
+
+The research agent must be able to:
+
+- Discover changing structures without nominating objects of interest beforehand.
+- Move between individual, relational and collective representations.
+- Identify intersections between different forms of structural change.
+- Trace every observation to its constituent relationships and original disclosures.
+- Interrogate alternative time windows without introducing future information.
+
+Verify these capabilities against the existing database and documented findings.
+
+## Engineering boundary
+
+The pipeline exposes structural change. The research agent interprets it and discovers hypotheses. The human determines which hypotheses warrant pursuit.
+
+**Build the smallest set of intermediate representations from which the greatest range of relevant analytical perspectives can be calculated cheaply.**
