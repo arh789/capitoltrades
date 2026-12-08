@@ -1605,3 +1605,186 @@ This changes the fundamental unit of discovery from the entity to the change in 
 The remaining weakness in my last analysis is that I still manually selected and interpreted the most interesting structures. I have not established that the examples represent the strongest structures in the entire possibility space, nor demonstrated that the underlying discovery process is sufficiently systematic.
 
 Resolving that weakness is likely to produce considerably greater methodological value than adding further measurements to the existing issuer dashboard.
+
+
+## 2026-12-08 — Larger structure represented by the discovered trajectories
+
+**User**
+
+given the results you have so far discovered from the database, what larger structure do these fragments represent?
+
+**ChatGPT**
+
+The fragments appear to represent **a reorganisation of disclosed financial activity around a narrowing set of participants, increasingly differentiated economic interests and changing relationships between assets.**
+
+The dominant structure is not simply rising interest in technology or declining interest in consumer businesses. It is a change in the **distribution, concentration and composition of activity across the economic landscape.**
+
+## 1. The larger structure
+
+<!-- Original visual structure represented in Mermaid. -->
+
+```mermaid
+flowchart TD
+    A["Reorganisation of disclosed financial activity<br/>Contracting aggregate participation and changing internal relationships"]
+    B["Selective convergence<br/>Semiconductors<br/>Computing infrastructure<br/>Enterprise technology<br/>Public energy financing<br/>Increasing shared buying relationships"]
+    C["Selective contraction<br/>Consumer businesses<br/>Retail and restaurants<br/>Banking and payments<br/>Healthcare incumbents<br/>Shared selling or declining buying participation"]
+    D["Underlying mechanisms<br/>Portfolio restructuring · participant turnover · disclosure timing · transaction synchronisation · changing transaction magnitude"]
+    A --> B
+    A --> C
+    B --- D
+    C --- D
+```
+
+One possible economic interpretation is that the fragments represent a differentiation between businesses involved in **constructing future productive capacity** and businesses dependent on **existing consumption and established economic activity**.
+
+However, this interpretation requires qualification.
+
+## 2. The distinction between expansion and contraction
+
+I returned to the database and calculated both buying and selling participation across the previously identified groups.
+
+<!-- Original charts represented as Markdown tables. -->
+
+**Computing infrastructure**
+
+| Period | Buying profiles | Selling profiles |
+|---|---:|---:|
+| Feb 26 | 13 | 12 |
+| May 26 | 15 | 11 |
+| Aug 26 | 14 | 21 |
+| Nov 26 | 13 | 14 |
+
+Accenture, Microsoft, NVIDIA, Marvell and TSMC
+
+**Consumer-facing businesses**
+
+| Period | Buying profiles | Selling profiles |
+|---|---:|---:|
+| Feb 26 | 12 | 15 |
+| May 26 | 9 | 10 |
+| Aug 26 | 11 | 14 |
+| Nov 26 | 8 | 12 |
+
+Apple, Lowe's, Starbucks, Home Depot, P&G, TJX and Walmart
+
+**Selected established incumbents**
+
+| Period | Buying profiles | Selling profiles |
+|---|---:|---:|
+| Feb 26 | 13 | 7 |
+| May 26 | 12 | 8 |
+| Aug 26 | 6 | 12 |
+| Nov 26 | 2 | 9 |
+
+JPMorgan, Amazon, Visa and UnitedHealth
+
+The strongest distinction is not that computing infrastructure is experiencing expanding aggregate buying participation. It is that **computing infrastructure is retaining buying participation whilst participation in the other groups is contracting.**
+
+Simultaneously, the internal buying relationships within computing infrastructure are becoming more concentrated.
+
+This suggests increasing selectivity rather than general expansion.
+
+## 3. Is this a rotation between economic sectors?
+
+A genuine rotation would be more convincingly demonstrated if the same reporting profiles were buying one group whilst selling the other.
+
+I tested this intersection.
+
+| Reporting profile | Computing issuers bought (of 5) | Consumer issuers sold (of 7) |
+|---|---:|---:|
+| Ro Khanna | 5 | 7 |
+| Harriet Hageman | 5 | 3 |
+| Gil Cisneros | 5 | 1 |
+| Kevin Hern | 0 | 7 |
+| Pete Sessions | 0 | 7 |
+
+There is some intersection, but the purchasing and selling structures are substantially constituted by different people.
+
+Furthermore, Ro Khanna's reporting profile also disclosed purchases in six of the seven consumer-facing companies.
+
+Consequently, describing the larger structure as a straightforward rotation from consumption into technology would be premature.
+
+**What is emerging is differentiation between reporting profiles and between their patterns of activity, rather than a uniform direction across Congress.**
+
+## 4. Three economic domains appear to be differentiating
+
+**Construction of future productive capacity**
+
+Semiconductors, computing infrastructure, enterprise technology and energy financing.
+
+The common characteristic is their potential involvement in expanding the infrastructure upon which future economic activity depends.
+
+**Monetisation of existing economic activity**
+
+Consumer goods, retail, restaurants, payment processing and established corporate incumbents.
+
+The common characteristic is dependence on existing expenditure, transactions and established markets.
+
+**Allocation and financing of capital**
+
+Municipal financing, public energy financing, Treasury securities and private equity.
+
+These objects potentially connect the construction of productive capacity with the mechanisms through which it is financed.
+
+The third domain is particularly interesting because it could provide a conceptual bridge between the other two. It is currently the least developed and most speculative part of the emerging structure.
+
+## 5. The underlying economic hypothesis
+
+The fragments collectively raise the possibility of a divergence between **investment-led economic expansion and consumption-led economic expansion.**
+
+```text
+Economic activity
+│
+├── Investment-led activity
+│   ├── Computing infrastructure
+│   ├── Semiconductor capacity
+│   ├── Energy infrastructure
+│   └── Enterprise transformation
+│
+├── Capital allocation
+│   ├── Public financing
+│   ├── Municipal securities
+│   ├── Private equity
+│   └── Government debt
+│
+└── Consumption-led activity
+    ├── Discretionary expenditure
+    ├── Household consumption
+    ├── Retail distribution
+    ├── Payment processing
+    └── Established service provision
+```
+
+The hypothesis is that disclosed activity is becoming relatively more oriented towards the infrastructure required to construct future economic capacity and less broadly distributed across the businesses monetising existing economic activity.
+
+This would be a considerably more consequential object of investigation than the trajectory of any individual issuer.
+
+It is not yet an established finding.
+
+## 6. What does not fit the structure?
+
+The complete intersection of the three reporting profiles purchasing all five computing companies also includes Abbott Laboratories and Verizon.
+
+Those two companies weaken the thematic interpretation. They suggest that some apparent technological convergence may arise from general portfolio activity rather than a specific preference for computing infrastructure.
+
+Similarly, the synchronous entertainment transactions do not naturally fit the investment-versus-consumption hypothesis. They may represent corporate restructuring or another common transaction mechanism.
+
+These fragments should remain visible rather than being discarded to produce a tidier economic narrative.
+
+## 7. What is the larger object we should now investigate?
+
+The larger object is potentially **a changing hierarchy of economic participation**.
+
+Instead of asking which companies have trajectory, we can now ask:
+
+- Which economic functions are gaining or losing relative participation?
+- Which reporting profiles are driving that differentiation?
+- What connects the financing instruments to the businesses receiving increasing attention?
+- Are these relationships historically unusual or recurring?
+- Does the differentiation persist after controlling for broad portfolio activity and delayed disclosure?
+
+**My strongest supported conclusion is increasing selectivity within a contracting disclosure environment. My more ambitious hypothesis is an emerging differentiation between the construction of future productive capacity and the monetisation of existing economic activity.**
+
+The methodological limitation is that the economic domains are my retrospective interpretation of the discovered fragments, not independently discovered statistical communities. The additional database calculations support the narrower structural conclusion but do not yet establish capital rotation, changes in holdings or government priorities.
+
+The next analytical opportunity is to determine whether this larger economic structure emerges independently when the entire issuer population is examined, rather than constructing a narrative from the fragments already identified.
