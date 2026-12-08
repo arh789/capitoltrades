@@ -6185,3 +6185,111 @@ This assessment is based on the published page content and documented interactiv
 **The page should demonstrate a research methodology through an economic investigation, rather than simply present an economic investigation that happened to use Python and AI.**
 
 <!-- Archival note: original chat citation identifiers are retained; their underlying source URLs were not available during this archival operation. The two published page links above remain usable. -->
+
+
+## 2026-12-08 — Portfolio page: inferred task, success criteria and scope
+
+**User**
+
+what now is the inferred task? what would a successful outcome look like? what would a failed outcome look like? what would indicate movement out of scope? what steps need to take place next?
+
+**ChatGPT**
+
+## 1. Inferred task
+
+Build a new page within `decrepitfilth.art` that uses the Capitol Trades investigation to demonstrate **how human-supervised AI can discover consequential hypotheses from complex datasets and compress the methodology required to acquire those insights.**
+
+The economic investigation is the subject. The transferable research methodology is the principal intellectual contribution.
+
+The page should adopt the established editorial and design principles of the Dan John and CreepyTok pages.
+
+## 2. Successful outcome
+
+The reader should be able to understand:
+
+- The economic structure inferred from 36,306 congressional trade disclosures.
+- The evidence supporting that interpretation.
+- Why the original analytical approach was insufficient.
+- How human supervision changed the engineering and research outcomes.
+- How concentration, asymmetry and contradiction emerged as a compressed discovery methodology.
+- How this methodology could be applied to other research problems.
+
+The page should establish these points efficiently, with progressively accessible supporting evidence and technical detail.
+
+It should integrate naturally with the existing portfolio on desktop and mobile.
+
+## 3. Failed outcome
+
+| Failure | Consequence |
+|---|---|
+| Reproducing the metaanalysis chronologically | Transfers the cost of discovering the insights to the reader. |
+| Leading with pipeline architecture | Conceals the intellectual value behind technical implementation. |
+| Presenting only economic findings | Loses the transferable methodological contribution. |
+| Presenting only methodology | Removes the evidence demonstrating its effectiveness. |
+| Underrepresenting human supervision | Misrepresents how the discoveries were produced. |
+| Excessive verbosity | Dilutes the strongest insights. |
+| Presenting hypotheses as established economic facts | Misrepresents the research outcome. |
+| Inconsistent design | Weakens coherence with the existing portfolio. |
+
+## 4. Movement out of scope
+
+- Conducting additional economic research.
+- Expanding or rebuilding the Capitol Trades pipeline.
+- Redesigning existing portfolio pages.
+- Introducing unnecessary interactive functionality.
+- Developing a general-purpose research platform.
+- Making editorial decisions that materially alter the established research findings.
+- Publishing private repository contents or raw data without authorisation.
+
+The task is to communicate the knowledge already acquired, not to extend the investigation.
+
+## 5. Required execution sequence
+
+```text
+SOURCE MATERIAL
+│
+├── Capitol Trades metaanalysis
+├── Supporting quantitative evidence
+├── Dan John page
+└── CreepyTok page
+          │
+          ▼
+INSPECT EXISTING IMPLEMENTATION
+│
+├── Portfolio repository
+├── Page components
+├── Navigation
+├── Styling conventions
+└── Existing responsive layouts
+          │
+          ▼
+CONSTRUCT PAGE
+│
+├── Select core insights
+├── Establish editorial hierarchy
+├── Write compressed narrative
+├── Construct supporting visualisations
+├── Expose methodological turning points
+└── Provide supporting technical detail
+          │
+          ▼
+VERIFY
+│
+├── Fidelity to source material
+├── Editorial compression
+├── Visual coherence
+├── Desktop and mobile rendering
+├── Navigation and links
+└── Build integrity
+          │
+          ▼
+PRESENT FOR HUMAN REVIEW
+```
+
+## 6. Governing editorial principle
+
+**Lead with what was discovered, demonstrate why it matters, then expose how it was discovered.**
+
+The page should itself embody the methodological principle established through the investigation: substantial expansion of the possibility space followed by compression into a small, intellectually productive structure.
+
+My inferred deliverable is a complete first-version page integrated into the portfolio repository and verified for review. Deployment to the live website should remain a separate decision under your control.
