@@ -2870,3 +2870,476 @@ The most important capability is not any individual calculation. It is **the abi
 Codex needs to build reusable computational primitives, not a fixed sequence of analytical conclusions.
 
 The engineering task is complete when those primitives collectively expose the available structural information at sufficiently low computational and retrieval cost for productive agentic research.
+
+
+## 2026-12-08 — Pipeline pseudocode for Codex
+
+**User**
+
+can you pseudocode the pipeline for codex?
+
+**ChatGPT**
+
+The pipeline should consist of two computational stages: **construct reusable intermediate representations**, then **provide composable operations through which the research agent can interrogate them**.
+
+The second stage should not require rebuilding the first whenever the agent formulates a new research question.
+
+## 1. Pipeline orchestration
+
+```python
+FUNCTION build_pipeline(source_database):
+
+    verify_source_integrity(source_database)
+
+    evidence = extract_disclosures(source_database)
+    evidence = normalise_disclosures(evidence)
+
+    objects = establish_object_registry(evidence)
+    relationships = establish_relationship_registry(evidence)
+
+    temporal_state = construct_temporal_matrices(
+        evidence,
+        objects,
+        resolution = MONTHLY
+    )
+
+    object_metrics = calculate_object_metrics(temporal_state)
+    object_trajectories = calculate_trajectories(object_metrics)
+
+    relationship_metrics = calculate_relationship_metrics(temporal_state)
+    relationship_trajectories = calculate_trajectories(relationship_metrics)
+
+    structural_changes = calculate_structural_changes(temporal_state)
+
+    outputs = {
+        evidence,
+        objects,
+        relationships,
+        temporal_state,
+        object_metrics,
+        object_trajectories,
+        relationship_metrics,
+        relationship_trajectories,
+        structural_changes
+    }
+
+    verify_outputs(outputs)
+
+    persist_outputs(outputs)
+    publish_successful_run_manifest()
+
+    RETURN outputs
+```
+
+## 2. Normalise evidence
+
+```python
+FUNCTION normalise_disclosures(raw_records):
+
+    FOR record IN raw_records:
+
+        preserve_original_record(record)
+
+        normalise_reporting_profile_identity(record)
+        normalise_issuer_identity(record)
+        normalise_transaction_type(record)
+        normalise_owner_category(record)
+
+        parse_transaction_date(record)
+        parse_publication_date(record)
+        calculate_disclosure_delay(record)
+
+        parse_transaction_value_interval(record)
+
+        flag_missing_or_ambiguous_values(record)
+
+        retain_original_disclosure_id(record)
+
+    RETURN normalised_records
+```
+
+Identity reconciliation must preserve uncertainty rather than forcibly merging ambiguous objects. Transaction magnitude must remain an interval.
+
+## 3. Construct temporal representations
+
+```python
+FUNCTION construct_temporal_matrices(evidence, objects, resolution):
+
+    FOR period IN observation_periods:
+
+        FOR time_basis IN [PUBLICATION_DATE, TRADE_DATE]:
+
+            FOR transaction_type IN observed_transaction_types:
+
+                records = filter_evidence(
+                    evidence,
+                    period,
+                    time_basis,
+                    transaction_type
+                )
+
+                matrices = {
+
+                    participation:
+                        sparse_binary_matrix(records),
+
+                    frequency:
+                        sparse_transaction_count_matrix(records),
+
+                    magnitude_lower:
+                        sparse_value_lower_bound_matrix(records),
+
+                    magnitude_upper:
+                        sparse_value_upper_bound_matrix(records)
+                }
+
+                preserve_missing_value_masks()
+                preserve_evidence_references()
+
+                store_temporal_state(
+                    period,
+                    time_basis,
+                    transaction_type,
+                    matrices
+                )
+
+    RETURN temporal_state
+```
+
+All matrices use consistent reporting-profile and issuer identifiers. Longer observation windows are constructed from monthly matrices using the appropriate aggregation operation: union for participation, summation for counts and value bounds.
+
+Historical replay must additionally filter disclosures by publication date so that later disclosures cannot retrospectively enter earlier observable states.
+
+## 4. Calculate object metrics
+
+```python
+FUNCTION calculate_object_metrics(temporal_state):
+
+    FOR period IN temporal_state:
+
+        FOR object IN reporting_profiles AND issuers:
+
+            metrics = {
+
+                transaction_frequency,
+                distinct_connected_objects,
+                buying_participation,
+                selling_participation,
+                combined_participation,
+                relative_participation,
+                transaction_magnitude_distribution,
+                participant_membership,
+                concentration,
+                disclosure_delay_distribution
+            }
+
+            store(object, period, metrics)
+
+    RETURN object_metrics
+```
+
+Apply the same operations to arbitrary subsets defined by ownership, magnitude, political party, chamber, state or other available attributes.
+
+## 5. Calculate relationship networks
+
+```python
+FUNCTION calculate_relationship_metrics(temporal_state):
+
+    FOR period IN temporal_state:
+
+        B = binary_purchase_matrix(period)
+        S = binary_sale_matrix(period)
+
+        networks = {
+
+            issuer_buy_overlap:  transpose(B) @ B,
+            issuer_sell_overlap: transpose(S) @ S,
+            issuer_cross_side:   transpose(B) @ S,
+
+            profile_buy_overlap:  B @ transpose(B),
+            profile_sell_overlap: S @ transpose(S),
+            profile_cross_side:   B @ transpose(S)
+        }
+
+        FOR network IN networks:
+
+            separate_diagonal_metrics(network)
+
+            calculate_shared_membership(network)
+            calculate_jaccard_similarity(network)
+            calculate_cosine_similarity(network)
+            calculate_directional_overlap(network)
+
+            retain_exact_membership_retrieval(network)
+
+        store_relationship_metrics(period, networks)
+
+    RETURN relationship_metrics
+```
+
+Sparse matrix multiplication supplies the initial relational representations. Set operations recover the identities of the participants constituting each relationship.
+
+## 6. Calculate trajectories
+
+The same function should operate on object metrics, relationship metrics and collective structural metrics.
+
+```python
+FUNCTION calculate_trajectories(metrics):
+
+    FOR object_or_relationship IN metrics:
+
+        FOR measurement IN available_measurements:
+
+            series = chronological_values(measurement)
+
+            trajectory = {
+
+                observed_values: series,
+
+                absolute_change:
+                    difference(series),
+
+                relative_change:
+                    relative_difference(series),
+
+                acceleration:
+                    difference(difference(series)),
+
+                historical_deviation:
+                    compare_with_prior_baseline(series),
+
+                persistence:
+                    measure_continuity(series),
+
+                reversals:
+                    identify_direction_changes(series),
+
+                emergence:
+                    identify_first_observed_activity(series),
+
+                recurrence:
+                    identify_returning_activity(series)
+            }
+
+            preserve_coverage_and_uncertainty()
+
+            store_trajectory(trajectory)
+
+    RETURN trajectories
+```
+
+Do not collapse these measurements into a composite trajectory score.
+
+## 7. Calculate structural change
+
+```python
+FUNCTION calculate_structural_changes(temporal_state):
+
+    FOR previous, current IN consecutive_periods:
+
+        previous_edges = get_relationships(previous)
+        current_edges = get_relationships(current)
+
+        changes = {
+
+            formed:
+                current_edges - previous_edges,
+
+            dissolved:
+                previous_edges - current_edges,
+
+            persistent:
+                previous_edges INTERSECT current_edges
+        }
+
+        FOR relationship IN changes.persistent:
+
+            compare_relationship_strength(relationship)
+
+            compare_relationship_membership(relationship)
+
+            calculate_entrants(relationship)
+            calculate_exits(relationship)
+            calculate_retained_members(relationship)
+
+            calculate_membership_turnover(relationship)
+
+        calculate_network_connectivity(previous, current)
+        calculate_network_concentration(previous, current)
+        calculate_connected_components(previous, current)
+        identify_component_merging_and_splitting()
+
+        store_structural_changes(changes)
+
+    RETURN structural_changes
+```
+
+A relationship whose strength remains unchanged but whose membership changes must remain observable.
+
+Community discovery and higher-order group formation should be available as additional operations rather than imposed as the authoritative representation.
+
+## 8. Provide composable research operations
+
+**This is the most important part of the engineering task.** The pipeline must expose functions the research agent can combine to investigate questions that were not anticipated during development.
+
+```python
+RESEARCH_INTERFACE:
+
+    select_objects(criteria)
+
+    select_relationships(criteria)
+
+    select_evidence(criteria)
+
+    construct_matrix(
+        objects,
+        attributes,
+        time_window,
+        time_basis,
+        as_of_date,
+        transaction_type
+    )
+
+    calculate_metrics(selection)
+
+    calculate_trajectories(selection)
+
+    compare_periods(period_a, period_b)
+
+    compare_trajectories(selection)
+
+    intersect_measurements(selections)
+
+    retrieve_shared_members(selection)
+
+    discover_communities(selection, parameters)
+
+    discover_higher_order_relationships(selection)
+
+    calculate_temporal_synchronisation(selection)
+
+    recalculate_without(selection, excluded_objects)
+
+    compare_alternative_windows(selection)
+
+    compare_temporal_perspectives(selection)
+
+    retrieve_supporting_disclosures(selection)
+```
+
+These functions should consume and return compatible, machine-readable representations.
+
+For example, the research agent could compose them as follows:
+
+```python
+# Discover stable participation with increasing connectivity
+
+objects = select_objects(all_issuers)
+
+participation = calculate_trajectories(
+    objects.distinct_buyers
+)
+
+connectivity = calculate_trajectories(
+    objects.shared_buying_relationships
+)
+
+structures = intersect_measurements(
+    participation.is_stable,
+    connectivity.is_increasing
+)
+
+members = retrieve_shared_members(structures)
+
+sensitivity = recalculate_without(
+    structures,
+    dominant_reporting_profiles
+)
+
+evidence = retrieve_supporting_disclosures(structures)
+```
+
+The pipeline does not need to anticipate the economic interpretation of the resulting structure.
+
+## 9. Verification
+
+```python
+FUNCTION verify_outputs(outputs):
+
+    ASSERT source_database_unchanged()
+
+    ASSERT all_disclosures_accounted_for()
+
+    ASSERT stable_object_identifiers()
+
+    ASSERT matrix_counts_match_source_queries()
+
+    ASSERT participation_aggregations_use_distinct_members()
+
+    ASSERT relationship_counts_match_set_intersections()
+
+    ASSERT membership_turnover_is_preserved()
+
+    ASSERT transaction_value_intervals_are_preserved()
+
+    ASSERT missing_values_are_not_treated_as_zero()
+
+    ASSERT historical_replay_contains_no_future_disclosures()
+
+    ASSERT every_observation_has_retrievable_evidence()
+
+    benchmark_computational_operations()
+
+    IF any_required_verification_fails:
+        publish_failed_run_manifest()
+        terminate_without_replacing_valid_outputs()
+```
+
+## 10. Complete architecture
+
+```text
+capitoltrades.sqlite
+        │
+        ▼
+Normalised evidence
+        │
+        ├── Object registry
+        ├── Relationship registry
+        └── Evidence references
+                │
+                ▼
+        Temporal sparse matrices
+                │
+                ├── Object metrics
+                ├── Relationship metrics
+                ├── Trajectories
+                ├── Changes in trajectories
+                └── Structural changes
+                        │
+                        ▼
+            Composable query interface
+                        │
+                        ├── Filter
+                        ├── Compare
+                        ├── Intersect
+                        ├── Decompose
+                        ├── Reconstruct
+                        └── Retrieve evidence
+                                │
+════════════════════════════════════════════
+                ENGINEERING BOUNDARY
+════════════════════════════════════════════
+                                │
+                                ▼
+                        Agentic research
+                                │
+                        Hypothesis discovery
+```
+
+## Implementation constraints for Codex
+
+Reuse the existing collector and any analytical functionality that satisfies these requirements. Use SQLite, NumPy, SciPy sparse matrices and Python sets or bitsets. Persist the fundamental representations; calculate specialised projections on demand.
+
+The pseudocode specifies logical operations, not a requirement to create a separate module, database table or permanent output for every function. Community detection, baseline selection and persistence thresholds remain configurable rather than fixed methodological assumptions.
+
+**The engineering deliverable is a composable analytical instrument through which the agent can interrogate structural change, not a predetermined report describing what has changed.**
