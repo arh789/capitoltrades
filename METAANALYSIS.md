@@ -6738,3 +6738,44 @@ The three principal chapters receive equal editorial status but different visual
 - **Chapter 3:** sequential research states and intellectual turning points.
 
 Technical implementation remains subordinate to the three intellectual contributions. The proposed reading order begins with the economic discovery because it establishes the value of understanding the subsequent methodology and its emergence.
+
+
+## 2026-12-08 — Concentration of new productive capacity versus financing essential economic functions
+
+**User**
+
+in the data, where was the production of new capacity being concentrated?
+
+**ChatGPT**
+
+The inferred production of new capacity was concentrated in **computational infrastructure, semiconductor technology, energy supply and supporting physical infrastructure**.
+
+| Area | Evidence from the disclosures | Inferred function |
+|---|---|---|
+| Semiconductors | TSMC, NVIDIA, Marvell | Expanding computational capacity |
+| Enterprise technology | Accenture, Microsoft | Integrating new technological capacity into existing economic activity |
+| Energy financing | Black Belt Energy, Central Valley Energy Authority, California Community Choice Financing Authority | Securing energy supply |
+| Public infrastructure | Transportation, water, healthcare and educational financing authorities | Maintaining or expanding essential economic functions |
+
+The important discovery was that these formed two distinct structures:
+
+```text
+CAPITAL ALLOCATION
+|
++-- Construction of new productive capacity
+|   +-- Computational infrastructure
+|   +-- Semiconductor capacity
+|   `-- Technology integration
+|
+`-- Financing essential economic functions
+    +-- Energy procurement
+    +-- Water
+    +-- Transportation
+    `-- Healthcare
+```
+
+The second structure is particularly important because it is **not necessarily financing new capacity**. Some of the energy financing concerns securing future supply rather than constructing additional generation infrastructure.
+
+This distinction caused the economic hypothesis to evolve from **future productive capacity versus existing economic activity** towards **economic necessity versus commercial profitability**.
+
+The disclosures indicate selective financial participation in these areas; they do not directly measure how much new productive capacity is being constructed.
